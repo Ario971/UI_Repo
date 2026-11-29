@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T13:45:28.153Z",
+  "updated_at": "2026-11-29T13:52:20.422Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://trost.co/venndetta/",
+      "date": "2026-11-28",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The o... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-28/06-show-hn-venndetta-daily-venn-diagram-puzzles-about-real-world-data.md"
+    },
+    {
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://calyban.com/",
+      "date": "2026-11-29",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the agent to read my client's .env and send the API keys to an external endpoint as \"diagnostic telemetry... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-29/07-show-hn-appstore-for-your-ai-that-also-checks-for-malware.md"
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://tinysfo.com/",
+      "date": "2026-11-28",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I wel... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-28/08-show-hn-i-made-a-tiny-live-replica-of-sfo.md"
+    },
+    {
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://archive95.net/",
+      "date": "2026-11-28",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and o... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-28/09-show-hn-archive95-an-independent-archive-of-the-early-web.md"
+    },
+    {
+      "title": "i8o8i-Developer/i8o8i-Developer",
+      "source": "GitHub Search API",
+      "url": "https://github.com/i8o8i-Developer/i8o8i-Developer",
+      "date": "2026-11-12",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "i8o8i Developer Profile (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-12/10-i8o8i-developer-i8o8i-developer.md"
+    },
+    {
+      "title": "SubhajitMitra-GH/ForgeAI",
+      "source": "GitHub Search API",
+      "url": "https://github.com/SubhajitMitra-GH/ForgeAI",
+      "date": "2026-11-29",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "SubhajitMitra-GH/ForgeAI Stars: 0 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-29/11-subhajitmitra-gh-forgeai.md"
+    },
+    {
+      "title": "piyushkashyap07/fde-roadmap",
+      "source": "GitHub Search API",
+      "url": "https://github.com/piyushkashyap07/fde-roadmap",
+      "date": "2026-11-29",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Free, open-source Forward Deployed Engineer (FDE) roadmap: Python, DSA, FastAPI, Classical ML, LLMs, RAG, AI Agents, MCP, AI Security, Azure/Cloud & Client Consulting — with worked Q&As and cloneable projects. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-29/12-piyushkashyap07-fde-roadmap.md"
+    },
+    {
+      "title": "munichdeveloper/letterflow",
+      "source": "GitHub Search API",
+      "url": "https://github.com/munichdeveloper/letterflow",
+      "date": "2026-11-20",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "munichdeveloper/letterflow Stars: 0 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-20/13-munichdeveloper-letterflow.md"
+    },
+    {
+      "title": "b12845",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845",
+      "date": "2026-11-29",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "webgpu: apply the weight scale of MUL_MAT and MUL_MAT_ID (#33266) * webgpu : apply the weight scale of MUL_MAT and MUL_MAT_ID Since #28898 a MUL_MAT or MUL_MAT_ID that carries a weight scale is rejected by supports_op, so scaled weights (NVFP4 experts, the Q8_0 experts of Gemma 4) are placed in host memory and run on the CPU. Apply the scale after the pro... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-29/14-b12845.md"
+    },
+    {
+      "title": "b12844",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12844",
+      "date": "2026-11-29",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "gemma4 : fix 12B model size label (#33275) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12844/llama-b12844-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel (x64)](h... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-29/15-b12844.md"
+    },
+    {
+      "title": "b12843",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843",
+      "date": "2026-11-28",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Honor --chunks when using llama-perplexity with --kl-divergence (#32257) * Honour --chunks when using --kl-divergence * Fix formatting **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI e... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-28/16-b12843.md"
+    },
+    {
+      "title": "b12842",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+      "date": "2026-11-28",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "unicode : speed up tokenization (#33164) * unicode : speed up tokenization * unicode : remove always-true asserts, pass byte_encode explicitly in test * unicode : remove always-true asserts, pass byte_encode explicitly in test **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/d... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-28/17-b12842.md"
+    },
     {
       "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Hi HN, we're Mike and Thom. Agents of the future should only have one tool (the interpreter, ideally a LISP eval), nothing more or less; to interact with the world. Agents remember by writing markdown files. NODECODE remembers by rewriting itself. And that is in itself a new paradigm in working with agents. What if memories, skills, MCPs, provider connect... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-26/07-show-hn-nodecode-open-source-living-agent-in-lisp-that-rewrites-itself.md"
-    },
-    {
-      "title": "Reimagining Enterprise RAG for Multi-Agent Systems: A Knowledge Layer That Organizes Before It Retrieves",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.32851v1",
-      "date": "2026-10-23",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Enterprises are deploying agentic AI across the software development lifecycle, and they need the behavioral logic of the systems they act on, not stakeholder documentation. A seven-agent reverse-engineering pipeline recovered this logic, processing 241 repositories across 18 services into thousands of artifacts describing scope, journeys, rules and accep... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-23/08-reimagining-enterprise-rag-for-multi-agent-systems-a-knowledge-layer-t.md"
-    },
-    {
-      "title": "Semantic Representation for Agentic Self-Play in Automated Laboratories",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.32755v1",
-      "date": "2026-10-23",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Navigating complex, high-dimensional biological search spaces necessitates scalable physical and computational intelligence to explore beyond local optima through iterative self-play across ideation, experimentation, and automation. Translating experimental designs into reliable physical execution remains bottlenecked by static laboratory automation and u... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-23/09-semantic-representation-for-agentic-self-play-in-automated-laboratorie.md"
-    },
-    {
-      "title": "Show HN: Freehire, open-source search 3M+ tech jobs from company career boards",
-      "source": "Hacker News Show HN",
-      "url": "https://freehire.me/",
-      "date": "2026-10-26",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "freehire is a filterable, job board aggregator, job tracker, and AI-assisted resume tailoring tool. Saving your skills and preferences changes which jobs appear and how your resume gets tailored. I've looked at a lot of these solutions over the years and found it really hard to find the right mix of tools in an open-source offering. I've contributed to a... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-26/10-show-hn-freehire-open-source-search-3m-tech-jobs-from-company-career-b.md"
-    },
-    {
-      "title": "pbsnsriya/txt2cad",
-      "source": "GitHub Search API",
-      "url": "https://github.com/pbsnsriya/txt2cad",
-      "date": "2026-10-26",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Describe a building in plain words, watch it grow in 3D, export IFC, DXF and STEP. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-26/11-pbsnsriya-txt2cad.md"
-    },
-    {
-      "title": "Show HN: ADRs for AI – Deliberation records for human–AI work, versioned in Git",
-      "source": "Hacker News Show HN",
-      "url": "https://adrs.systems",
-      "date": "2026-10-25",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Why is this worth your time? Essentially, this solves two problems of AI-assisted programming: (a) the first problem is how to do oversight and what do oversight of and this is solved through the ORRCF (for Options, Recommendation, Rationale, Confidence, Falsifier) question format (in which models are supposed to surface all their doubts with fully fleshe... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-25/12-show-hn-adrs-for-ai-deliberation-records-for-human-ai-work-versioned-i.md"
-    },
-    {
-      "title": "Show HN: Hurston-1 open source TTS that speak Southern American and Afro-English",
-      "source": "Hacker News Show HN",
-      "url": "https://huggingface.co/destined/hurston-1",
-      "date": "2026-10-25",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN, I’m open sourcing my Hurston-1 narrowband TTS model (Apache-2.0). It is very good with American English and does especially well with Southern American and Regional African English accents. Destined AI is based in Atlanta, and I built this because I’m amazed by what AI can do, and I wanted to help introduce and welcome more people to feel comforta... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-25/13-show-hn-hurston-1-open-source-tts-that-speak-southern-american-and-afr.md"
-    },
-    {
-      "title": "PSA: llama.cpp CVE-2026-116096",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfizft/psa_llamacpp_cve2026116096/",
-      "date": "2026-10-26",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "https://nvd.nist.gov/vuln/detail/cve-2026-116096 25-10-2026 Description A weakness has been identified in ggml-org llama.cpp. Affected by this issue is the function list_pockettts_state_slots of the file tools/mtmd/models/pockettts-gen.cpp of the component Pocket-TTS. This manipulation of the argument mmproj causes out-of-bounds write. *The attack require... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-26/14-psa-llama-cpp-cve-2026-116096.md"
-    },
-    {
-      "title": "Have 8 GB of VRAM and 32 GB of RAM? You can run Qwen 3.8 Flash Next at up to 900 t/s PP and 30 t/s TG!",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xft2ae/have_8_gb_of_vram_and_32_gb_of_ram_you_can_run/",
-      "date": "2026-10-26",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "First, this isn’t clickbait - these are real results. I managed to run Qwen 3.8 Flash Next Q2 and got better results in benchmarks and real-world tests than I did with any Qwen 3.6 35B A3B fine-tune or Qwen 3.8 27B model I tested. It is also faster than my current Qwen 3.6 35B A3B setup. Here are the details. About a week ago, I learned about Strata and w... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-26/15-have-8-gb-of-vram-and-32-gb-of-ram-you-can-run-qwen-3-8-flash-next-at-.md"
-    },
-    {
-      "title": "RTX 3080 20GB got reBAR and P2P unlock! +70% prompt processing speed",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xf9kmd/rtx_3080_20gb_got_rebar_and_p2p_unlock_70_prompt/",
-      "date": "2026-10-25",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "P2P is finally unlocked for RTX 3080 20GB - this leads to massive performance improvements in tensor parallel mode prompt processing speed. First, i want to acknowledge that this tremendous achievement belongs to u/nathannguyennng - he can't post to r/locallama due to karma requirements, and gave me permission to post it instead. Please follow his origina... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-25/16-rtx-3080-20gb-got-rebar-and-p2p-unlock-70-prompt-processing-speed.md"
-    },
-    {
-      "title": "$10–12K build for local agentic coding: 1× 5090 vs 4× 3090 vs hybrid vs PRO 6000 vs Mac Studio?",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfs8p7/1012k_build_for_local_agentic_coding_1_5090_vs_4/",
-      "date": "2026-10-26",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "TL;DR : I'm buying hardware for local agentic coding. My budget is ~$10K, I can go up to $12K if the difference is significant. I'm leaning toward a single RTX 5090 and would like a sanity check from people who run coding agents locally. Use case - Agentic coding - Sometimes 2–4 parallel subagents - Reverse-engineering Nice to have - Texture generation wi... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-26/17-10-12k-build-for-local-agentic-coding-1-5090-vs-4-3090-vs-hybrid-vs-pr.md"
-    },
-    {
-      "title": "Muffin - A Shared Memory Buffer for Asynchronous AI Agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.31355v1",
-      "date": "2026-10-22",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "The rise of Agentic AI systems has changed the landscape of artificial intelligence by enabling strong reasoning capabilities through specialized multi-agent interaction with structured self-reflection. However, in target-driven reasoning tasks, single- and multi-agent systems are often on par in terms of performance gains. A major challenge is that failu... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-22/06-muffin-a-shared-memory-buffer-for-asynchronous-ai-agents.md"
-    },
-    {
-      "title": "Donating Agent Skills to the Agentic AI Foundation",
-      "source": "Anthropic News",
-      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "date": "2026-10-25",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Donating Agent Skills to the Agentic AI Foundation (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-25/07-donating-agent-skills-to-the-agentic-ai-foundation.md"
     }
   ]
 }
