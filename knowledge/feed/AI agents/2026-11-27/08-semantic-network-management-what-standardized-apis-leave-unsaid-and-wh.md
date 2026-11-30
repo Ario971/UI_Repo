@@ -1,0 +1,12 @@
+---
+title: "Semantic Network Management: What Standardized APIs Leave Unsaid, and What It Costs AI Agents"
+source: "arXiv cs.AI/cs.CL/cs.LG"
+url: "https://arxiv.org/abs/2611.37761v1"
+date: "2026-11-27"
+topic: "AI agents"
+type: "paper"
+read: false
+summary: "Telecommunications management relies on standardized interfaces spanning business, operations, and network domains. Standards bodies publish information models whose concepts, relationships, and identifiers are not fully aligned: an alarm and an inventory record may name the same cell differently, and no standard states that they are the same. Traditional... (Local summary fallback used.)"
+---
+
+Telecommunications management relies on standardized interfaces spanning business, operations, and network domains. Standards bodies publish information models whose concepts, relationships, and identifiers are not fully aligned: an alarm and an inventory record may name the same cell differently, and no standard states that they are the same. Traditionally, integration logic hidden behind the interfaces resolves such mismatches. We argue that this creates a semantic gap that obscures domain knowledge from AI agents and should instead be addressed by a shared semantic layer over the interfaces. To evaluate this premise, we generate the payloads of those interfaces for a synthetic 5G network, with root-cause analysis, customer-impact, and customer-triage tasks. We then semantically lift schemas and payloads into an RDF knowledge graph that encodes equivalences across identifiers, entities, and interfaces. An AI agent with data-access MCP tools, run with a stronger and a weaker model (GPT-5.6-sol and GPT-4.1), solves the same tasks over standard REST APIs, which leave cross-system semantics unsaid, and over SPARQL on the lifted graph, which states them, across two corpora differing in size by a factor of 15. With the same task guidance for both interfaces, the graph halves the stronger model's data calls (18.7 to 8.5 per task) and, on the larger corpus, lets it solve every task, where REST solves 78%; the gap lies in cross-domain customer impact. The weaker model gains mainly on root-cause analysis (29% to 77%) but fails customer impact over both interfaces. As the corpus grows, the stronger model's cost per solved task rises over REST and stays flat over the graph. Results indicate that a semantic layer that states cross-domain semantics can improve the robustness and efficiency of AI agents, suggesting that standardized semantics may pave the way for the agentic AI era.

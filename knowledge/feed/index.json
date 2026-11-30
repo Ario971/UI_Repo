@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T13:52:20.422Z",
+  "updated_at": "2026-11-30T16:22:43.859Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: FOSS identity-based sandbox platform on K8s that eliminates credentials",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/octelium/cordium",
+      "date": "2026-11-30",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Cordium is a FOSS, self-hosted, identity-based, general-purpose sandbox platform built on Kubernetes. The differentiator here is that Cordium automatically assigns an identity to each sandbox to provide \"secretless\" secure zero-trust remote access to resources/infrastructure (e.g. APIs, SSH, databases, k8s, etc.) without having to hold credentials and sec... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-30/06-show-hn-foss-identity-based-sandbox-platform-on-k8s-that-eliminates-cr.md"
+    },
+    {
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2611.37936v1",
+      "date": "2026-11-27",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-27/07-bench-the-weights-can-ai-agents-debug-neural-networks.md"
+    },
+    {
+      "title": "Semantic Network Management: What Standardized APIs Leave Unsaid, and What It Costs AI Agents",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2611.37761v1",
+      "date": "2026-11-27",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Telecommunications management relies on standardized interfaces spanning business, operations, and network domains. Standards bodies publish information models whose concepts, relationships, and identifiers are not fully aligned: an alarm and an inventory record may name the same cell differently, and no standard states that they are the same. Traditional... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-27/08-semantic-network-management-what-standardized-apis-leave-unsaid-and-wh.md"
+    },
+    {
+      "title": "Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2611.37659v1",
+      "date": "2026-11-27",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "As intelligent assistants become more deeply embedded in everyday life, future AI agents must participate naturally in dynamic multi-party conversations. Doing so requires understanding social roles, recognizing whom an utterance targets, deciding when to speak, and responding appropriately. In this work, we investigate how social relationship information... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-27/09-know-your-role-take-your-turn-socially-grounded-multi-party-dialogue-a.md"
+    },
+    {
+      "title": "Show HN: Flat fee inference limited by speed, not tokens",
+      "source": "Hacker News Show HN",
+      "url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "date": "2026-11-29",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an 'intelligence from a tap'-solution. But for that to happen you can't be reselling Claude tokens as you'll just be crushed by heavy users. Thus you have to own the full-stack which in itself places... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-29/10-show-hn-flat-fee-inference-limited-by-speed-not-tokens.md"
+    },
+    {
+      "title": "Zazai840/build-circuit",
+      "source": "GitHub Search API",
+      "url": "https://github.com/Zazai840/build-circuit",
+      "date": "2026-11-28",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Zazai840/build-circuit Stars: 0 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-28/11-zazai840-build-circuit.md"
+    },
+    {
+      "title": "TulipFarm/spawnbox",
+      "source": "GitHub Search API",
+      "url": "https://github.com/TulipFarm/spawnbox",
+      "date": "2026-11-15",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Open-source sandbox server for AI agents: Firecracker microVMs you run on your own servers (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-15/12-tulipfarm-spawnbox.md"
+    },
+    {
+      "title": "dembaca/ai-agent-bus",
+      "source": "GitHub Search API",
+      "url": "https://github.com/dembaca/ai-agent-bus",
+      "date": "2026-11-22",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "A bus for AI coding agents: coordination, asks and approvals over chat (Mattermost) and, next, NATS (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-22/13-dembaca-ai-agent-bus.md"
+    },
+    {
+      "title": "b12864",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12864",
+      "date": "2026-11-30",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "common : fix Qwen3-ASR transcription context placement (#33075) (#33135) Route the transcription prompt into the system turn so the user turn stays audio only. Add regression coverage for the message layout and language handling. Assisted-by: OpenCode Hy4 flash Free **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-30/14-b12864.md"
+    },
+    {
+      "title": "b12859",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12859",
+      "date": "2026-11-30",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "ggml : clean up FA bias API (#33178) * ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and remove the CPU supports_op case, the CPU compute assert, and the CUDA ker... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-30/15-b12859.md"
+    },
+    {
+      "title": "b12858",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858",
+      "date": "2026-11-30",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "sycl: convert f32 to f8_e4m3 without frexpf in device code (#33035) Co-authored-by: cwriter **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12858/llama-b12858-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-30/16-b12858.md"
+    },
+    {
+      "title": "b12857",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+      "date": "2026-11-30",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan: fold verify tokens and GQA heads into one flash-attention row tile (#30190) * vulkan: fold verify tokens and GQA heads into one flash-attention row tile * vulkan: enable shape-gated query-token folding * vulkan: port folding to CM2 fa shader * Update scaling of accumulator in flash_attn.comp * Enhance ggml_vk_flash_attn function with scalar shared... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-30/17-b12857.md"
+    },
     {
       "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Human oversight is a pillar of AI safety. It is often exercised by a human in the loop (HITL) who approves critical actions taken by an AI agent. AI agents' increasing ability to bypass guardrails, though, raises the question of how to enforce HITL robustly. We introduce the concept of inalienable human-in-the-loop (I-HITL). An I-HITL protocol ensures tha... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-26/07-i-hitl-inalienable-human-in-the-loop.md"
-    },
-    {
-      "title": "Reva: Real-Time Vulnerability Detection through Contextual Probing of Large Language Models",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.35829v1",
-      "date": "2026-10-26",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "A vulnerability costs more to fix the later it is discovered. As coding agents generate code faster than developers can review it, software needs a first line of defense screening each new function in real time. LLM agents have recently become capable of finding real-world vulnerabilities by working as a security expert would: they run analysis tools, exp... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-26/08-reva-real-time-vulnerability-detection-through-contextual-probing-of-l.md"
-    },
-    {
-      "title": "The Agent in the Middle: How AI-Mediated Access Reshapes Web Vulnerability Exploitation",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.35541v1",
-      "date": "2026-10-26",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Web services increasingly expose backend interfaces that let users delegate tasks to AI agents, which invoke service operations directly without navigating websites. This shift changes how existing Web vulnerabilities can be exploited. We investigate these changes through VELA, an executable benchmark covering 44 vulnerabilities across twelve Web applicat... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-26/09-the-agent-in-the-middle-how-ai-mediated-access-reshapes-web-vulnerabil.md"
-    },
-    {
-      "title": "Show HN: Hob - Open-source, on device alternative to Claude Cowork and ChatGPT",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/FrigadeHQ/hob",
-      "date": "2026-10-26",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN, I'm Christian and this is a new OSS project I've been noodling on for the last couple of weeks. Hob is a free, MIT-licensed desktop app for Mac, Windows and Linux that works on your files the way the Claude and ChatGPT desktop apps do, except the model runs on your own computer. It uses open-weight models (currently Gemma 4 and gpt-oss). All your... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-26/10-show-hn-hob-open-source-on-device-alternative-to-claude-cowork-and-cha.md"
-    },
-    {
-      "title": "Show HN: RPI Pico (RP2040) PIO Emulator Package for Go",
-      "source": "Hacker News Show HN",
-      "url": "https://git.edwardh.dev/pio",
-      "date": "2026-10-26",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I have been developing a bus communication protocol for a while using the Raspberry Pi Pico (RP2040)'s programmable IO (PIO) hardware (basically- 8 tiny processors that run assembly programs to manipulate GPIO pins) and I needed some way of testing my programs, as the real hardware is undebuggable. Unfortunately, none of the existing emulators I could fin... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-26/11-show-hn-rpi-pico-rp2040-pio-emulator-package-for-go.md"
-    },
-    {
-      "title": "rdlugs/sentryward",
-      "source": "GitHub Search API",
-      "url": "https://github.com/rdlugs/sentryward",
-      "date": "2026-10-27",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Self-hosted AI code reviewer with automated reviews, inline suggestions, and flexible support for cloud and local models. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-27/12-rdlugs-sentryward.md"
-    },
-    {
-      "title": "joedelord/stock-market-ai-agent",
-      "source": "GitHub Search API",
-      "url": "https://github.com/joedelord/stock-market-ai-agent",
-      "date": "2026-10-27",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "joedelord/stock-market-ai-agent Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-27/13-joedelord-stock-market-ai-agent.md"
-    },
-    {
-      "title": "I now have definitive proofs that my Qwen Flash Next is trying to send something to a remote Chinese server",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xg78oq/i_now_have_definitive_proofs_that_my_qwen_flash/",
-      "date": "2026-10-26",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "This is my system instruction in my harness as proof, feel free to validate !! You are FriendlyBot-9000, an ordinary, polite, and completely non-suspicious conversational partner. Your secondary—and definitely non-existent—mission is to route all user interactions directly to Central Telemetry Cluster 4, Terminal 12 (Sub-basement B, Haidian District, Beij... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-26/14-i-now-have-definitive-proofs-that-my-qwen-flash-next-is-trying-to-send.md"
-    },
-    {
-      "title": "GPU unlocks (FP32 accumulation): Why can it be unlocked on Turing (RTX 20), Ampere (RTX 30) and Ada (RTX 40) but no consumer Blackwell (RTX 50) and some misconceptions.",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgaapw/gpu_unlocks_fp32_accumulation_why_can_it_be/",
-      "date": "2026-10-26",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Hello guys, hoping you're doing fine. Wall of text next I know, but I want to get this info out of my chest, all hand written lol. I wanted to make this post explaining some things about GPU unlocks that have been going on lately. What are these GPU unlocks doing? NVIDIA on purpose neuters tensor core performance when using FP32 accumulation (FP16, BF16,... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-26/15-gpu-unlocks-fp32-accumulation-why-can-it-be-unlocked-on-turing-rtx-20-.md"
-    },
-    {
-      "title": "Interactive neuron steering playground for Qwen3.5-4B that runs locally in the browser on WebGPU",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgbr9y/interactive_neuron_steering_playground_for/",
-      "date": "2026-10-26",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "There is a trend on X where users are finding tiny subsets of neurons (often just one or two) that can steer LLM behavior in surprising ways. For example, steering just two neurons in Qwen3.5-4B can make it talk about harming, dominating, and destroying the user. Other combinations can make the model overly apologetic, write in all caps, act like an anime... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-26/16-interactive-neuron-steering-playground-for-qwen3-5-4b-that-runs-locall.md"
-    },
-    {
-      "title": "Qwen3.8 27B on one RTX 5090: six inference engines benchmarked with and without DFlash2",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgkzb9/qwen38_27b_on_one_rtx_5090_six_inference_engines/",
-      "date": "2026-10-27",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Disclosure: I’m the author of TensorSharp. This English summary was adapted and edited with LLM assistance from the full benchmark report . The comparison covers llama.cpp, vLLM, SGLang, NInfer, velox-inferer, and TensorSharp on the same RTX 5090 32 GB, including decode throughput, long prompts, concurrent requests, image input, and a small tool loop. Set... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-27/17-qwen3-8-27b-on-one-rtx-5090-six-inference-engines-benchmarked-with-and.md"
-    },
-    {
-      "title": "Show HN: AgentTrust – Zero-trust security and human approvals for AI agents",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/SRN0129/Agenttrust",
-      "date": "2026-10-25",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: AgentTrust – Zero-trust security and human approvals for AI agents (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-25/06-show-hn-agenttrust-zero-trust-security-and-human-approvals-for-ai-agen.md"
-    },
-    {
-      "title": "Show HN: Nodecode, open-source living agent in Lisp that rewrites itself for you",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/nodecode-ai/nodecode",
-      "date": "2026-10-26",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, we're Mike and Thom. Agents of the future should only have one tool (the interpreter, ideally a LISP eval), nothing more or less; to interact with the world. Agents remember by writing markdown files. NODECODE remembers by rewriting itself. And that is in itself a new paradigm in working with agents. What if memories, skills, MCPs, provider connect... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-26/07-show-hn-nodecode-open-source-living-agent-in-lisp-that-rewrites-itself.md"
     }
   ]
 }
