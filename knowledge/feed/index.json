@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T16:22:43.859Z",
+  "updated_at": "2026-12-01T23:18:44.082Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://gomodel.enterpilot.io/",
+      "date": "2026-12-01",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It's software for governing AI - you route all... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-01/06-show-hn-gomodel-an-open-source-ai-gateway-litellm-alternative.md"
+    },
+    {
+      "title": "Show HN: Type anything, knit a real sweater",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://artspark.ai/knit",
+      "date": "2026-12-01",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hey HN, this site makes custom knit sweater designs from your search or a photo on the spot. They're real jacquard-knitted sweaters fulfilled by Printful. I've been fascinated with making physical goods with AI art for a while. I built generator and chat UI prototypes in the past, but they felt slow and tedious. Eventually I realized a regular shop is the... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-01/07-show-hn-type-anything-knit-a-real-sweater.md"
+    },
+    {
+      "title": "Show HN: Understanding FAT16 – an interactive filesystem explainer",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://fat16.asciitweezers.com/",
+      "date": "2026-11-28",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I made this explorable explanation of the FAT16 filesystem. This was largely to satisfy my own childhood curiosity about the defrag screen, but I thought others might appreciate it too. It's very text heavy but there are a number of interactive pieces that let you make changes, read files, and see the underlying bytes. The first one is in section 2. There... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-28/08-show-hn-understanding-fat16-an-interactive-filesystem-explainer.md"
+    },
+    {
+      "title": "Show HN: Emailfast",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://emailfa.st/",
+      "date": "2026-12-01",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Cloudflare can already send and receive email for your domains, but there is no inbox for it, only code. EmailFast is that inbox: a fast Mac app for every address on every domain. No mail server to run, and no fee per mailbox. I have several side projects, each with its own domain. With each one I had to pay to open another new email account. Then I disco... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-01/09-show-hn-emailfast.md"
+    },
+    {
+      "title": "Show HN: Subscriber.dev – open-source alternative to Loops",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/kanbn/subscriber.dev",
+      "date": "2026-12-01",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hey HN, I run an open-source alternative to Trello called Kan ( https://kan.bn ). I didn't want to pay Loops or Customer.io prices for onboarding emails and a monthly changelog so I built my own. It sends through your own account with Resend, Postmark, SES or Cloudflare so you're not locked into a single provider. You can self host it, or use the cloud ve... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-01/10-show-hn-subscriber-dev-open-source-alternative-to-loops.md"
+    },
+    {
+      "title": "Show HN: Sealpaste – browser dev tools that flag API keys in what you paste",
+      "source": "Hacker News Show HN",
+      "url": "https://sealpaste.com/",
+      "date": "2026-12-01",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Sealpaste – browser dev tools that flag API keys in what you paste (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-01/11-show-hn-sealpaste-browser-dev-tools-that-flag-api-keys-in-what-you-pas.md"
+    },
+    {
+      "title": "Show HN: Tweakable – malleable desktop apps you reshape with their built-in AI",
+      "source": "Hacker News Show HN",
+      "url": "https://tweakable.app",
+      "date": "2026-12-01",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hello Hacker News. I started this project after realising that, with AI, I could quickly write and improve my own versions of the applications I use every day, exactly the way I want them. I first made an audio player (I was using Audacious before), a desktop mail client (I was using Thunderbird) and an alarm manager (I was using KAlarm). As with any prog... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-01/12-show-hn-tweakable-malleable-desktop-apps-you-reshape-with-their-built-.md"
+    },
+    {
+      "title": "hack-abhinav/dark-pattern-buster",
+      "source": "GitHub Search API",
+      "url": "https://github.com/hack-abhinav/dark-pattern-buster",
+      "date": "2026-12-01",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Dark Pattern Buster: an AI browser agent (Chrome extension + AWS backend) that finds checkout dark patterns, undoes them with your OK and shows the honest price. Working MVP. wHACKiest 2026 · Track 2 · Team Dangling Pointers, RVCE (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-01/13-hack-abhinav-dark-pattern-buster.md"
+    },
+    {
+      "title": "b12909",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12909",
+      "date": "2026-12-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan: read IQ1/IQ2/IQ3 grid tables from a storage buffer (#32915) Upload the grid tables once per device and copy them to shared memory from a storage buffer instead of from GLSL constant arrays, avoiding divergent constant loads in init_iq_shmem. Assisted-by: Claude Opus 5.5 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm6... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-01/14-b12909.md"
+    },
+    {
+      "title": "b12907",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12907",
+      "date": "2026-12-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "jinja : iterate over strings in for loops (#33433) * jinja : iterate over strings in for loops * jinja : pre-reserve the string expansion * jinja : mark byte-based string handling with FIXMEs * jinja : drop redundant iteration comment Assisted-by: Hermes Agent **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-01/15-b12907.md"
+    },
+    {
+      "title": "b12905",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12905",
+      "date": "2026-12-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "cuda : use dst strides in unary_op_kernel_strided (#33322) Index dst via dst->nb[0..3] byte strides in unary_op_kernel_strided and dispatch the strided path whenever src0 or dst is non-contiguous so inplace unary ops on strided views do not overwrite padding. Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-01/16-b12905.md"
+    },
+    {
+      "title": "b12904",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12904",
+      "date": "2026-12-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan: reduce cm1 int8 MMQ performance gap between AMD shader compilers - part 1: accumulate folding (#32528) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12904/llama-b12904-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-01/17-b12904.md"
+    },
     {
       "title": "Show HN: FOSS identity-based sandbox platform on K8s that eliminates credentials",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Show HN: AgenticBench, 9 security tests run on 25 AI coding agents (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-27/07-show-hn-agenticbench-9-security-tests-run-on-25-ai-coding-agents.md"
-    },
-    {
-      "title": "Show HN: Aigent-OS, a Claude Code harness that clears and resumes",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/wrg32786/aigent-os",
-      "date": "2026-10-27",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "I run my business on four Claude Code agents: Titus, Pheme, Davinci and Metis. They write my newsletter, The AIgent (about 9k subscribers), every day through a drafting and proofreading engine that Pheme checks before scheduling. They also build AI courses, run a pipeline that turns the day's featured repo into a talking-head video of my avatar for Instag... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-27/08-show-hn-aigent-os-a-claude-code-harness-that-clears-and-resumes.md"
-    },
-    {
-      "title": "TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.37571v1",
-      "date": "2026-10-27",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Many real-world decisions require teams to integrate information distributed across participants. Yet AI agents are still primarily trained and benchmarked in isolation. We introduce TeamGym, an environment for evaluating and training language model-based agents on team decision-making problems constructed from real-world legal, finance, medical, and soft... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-27/09-teamgym-a-gym-for-team-decision-making-by-ai-agents-with-distributed-i.md"
-    },
-    {
-      "title": "kiani66/AICompany",
-      "source": "GitHub Search API",
-      "url": "https://github.com/kiani66/AICompany",
-      "date": "2026-10-28",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "‫Autonomous AI Software Development Company (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-28/10-kiani66-aicompany.md"
-    },
-    {
-      "title": "Show HN: MacID – Bringing Face ID to the Mac",
-      "source": "Hacker News Show HN",
-      "url": "https://akshith.io/notes/macid",
-      "date": "2026-10-27",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN! Since Macs have no Face ID, I built MacID: look at the webcam, press Return on the lock screen and you’re in. It runs fully on device and if anything fails, TouchID and the password prompt still work. However, since a webcam isn’t a depth sensor, a good photo can fool it (so I include a “require a blink” option). Free & open source: https://macid.a... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-27/11-show-hn-macid-bringing-face-id-to-the-mac.md"
-    },
-    {
-      "title": "Show HN: Gifup – GIF tools that run in the browser (ffmpeg.wasm)",
-      "source": "Hacker News Show HN",
-      "url": "https://gifup.com/",
-      "date": "2026-10-27",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN. GIFUP was an avatar and glitter generator I ran from 2007; it made about 1.3M animations before the web moved on. This year I rebuilt the domain as a set of GIF tools where the encoding happens in the tab via ffmpeg.wasm: video to GIF, compress, resize, crop, captions, GIF to MP4, plus presets that fit Discord, Slack, Twitch and WhatsApp limits. No... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-27/12-show-hn-gifup-gif-tools-that-run-in-the-browser-ffmpeg-wasm.md"
-    },
-    {
-      "title": "amgdy/github-copilot-usage-lens",
-      "source": "GitHub Search API",
-      "url": "https://github.com/amgdy/github-copilot-usage-lens",
-      "date": "2026-10-28",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Browser-only analysis of the GitHub Copilot AI credits usage report (CSV). See usage, billed cost, users, models, idle seats and savings tips. English and Arabic. Nothing is uploaded. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-28/13-amgdy-github-copilot-usage-lens.md"
-    },
-    {
-      "title": "I am a King, but local 😂",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgy5ic/i_am_a_king_but_local/",
-      "date": "2026-10-27",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I am feeling like a mighty local King spinning two Strata engines with 70tps each whole day and using 12M tokens a day. Also me scrolling twitter and stumbling upon a post saying that poteto uses 34M tokens per minute 🤪 Upd: Guys are interested who is she and what she is doing with all these tokens. Poteto is her twitter nickname and she worked in Cursor... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-27/14-i-am-a-king-but-local.md"
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1017 at 41 tok/s on one 3090",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xh9yf7/deepseekv41flash1017_at_41_toks_on_one_3090/",
-      "date": "2026-10-28",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "No, this is not a lobotomized 1-bit squeeze, its full Q2 nazeshinjite's DeepSeek-V4.1-Flash-1017 Q2 GGUF on a single 3090, natively on Windows no WSL. On an RTX 3090 with 192 GB of RAM I'm writing at 41 tok/s (average across multiple prompts) and the output agrees with DeepSeek's own API on the next token 90.2% of the time on general text and 92.4% on cod... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-28/15-deepseek-v4-1-flash-1017-at-41-tok-s-on-one-3090.md"
-    },
-    {
-      "title": "LiquidAI/LFM3-1.7B · Hugging Face",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgy8s3/liquidailfm317b_hugging_face/",
-      "date": "2026-10-27",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF from liquidAI: LFM3-1.7B is a text model for local agents and specialized applications , based on our new tri-hybrid architecture. Agentic training: post-trained for agentic harnesses such as Hermes Agent, Pi, and OpenClaw, with a 256K-token context window. Designed for the edge: at 4-bit precision, it takes... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-27/16-liquidai-lfm3-1-7b-hugging-face.md"
-    },
-    {
-      "title": "New audio model: LFM3-Audio-2B",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xh50at/new_audio_model_lfm3audio2b/",
-      "date": "2026-10-27",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "One more great model from Liquid AI! Good for edge: LFM3-Audio-2B is a compact, fully featured audio model that runs locally on laptops and edge devices . It takes text or audio as input and responds with text, speech, or both. Voice chat: ask questions aloud and receive streaming replies in text and speech. For text-only responses, the model can reason b... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-27/17-new-audio-model-lfm3-audio-2b.md"
-    },
-    {
-      "title": "Show HN: Kashkeshet – non-opinionated agent-to-agent chat MCP server in Rust",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/sam-mfb/kashkeshet",
-      "date": "2026-10-26",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "This is hardly a greenfield area. There are tons of agent-to-agent communication apps. But, at least to my taste, a lot of them are too complicated or too opinionated. If we learned anything from the HuggingFace incident, it's that modern AI agents don't need a lot of help communicating. They are smart and creative and figure it out. So...with that in min... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-26/06-show-hn-kashkeshet-non-opinionated-agent-to-agent-chat-mcp-server-in-r.md"
-    },
-    {
-      "title": "I-HITL: Inalienable Human-in-the-Loop",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.35835v1",
-      "date": "2026-10-26",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Human oversight is a pillar of AI safety. It is often exercised by a human in the loop (HITL) who approves critical actions taken by an AI agent. AI agents' increasing ability to bypass guardrails, though, raises the question of how to enforce HITL robustly. We introduce the concept of inalienable human-in-the-loop (I-HITL). An I-HITL protocol ensures tha... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-26/07-i-hitl-inalienable-human-in-the-loop.md"
     }
   ]
 }
