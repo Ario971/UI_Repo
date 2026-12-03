@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:18:44.082Z",
+  "updated_at": "2026-12-03T04:26:55.180Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://pumpup.com",
+      "date": "2026-12-02",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hello HN! We’re Leo and Mandeep, founders of Pump Up ( https://pumpup.com ). Pump Up makes it easy to build fully agentic workflows, specifically for operators in early stage companies. We have been running start-ups for fourteen years, as the founders of companies like Kivo (YC S13) and Datapane. This time around, we wanted to automate as much of our com... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-02/06-show-hn-pump-up-build-agentic-workflows-to-grow-your-startup.md"
+    },
+    {
+      "title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/Zivora-Logic-Ventures/agentkit-cli",
+      "date": "2026-12-02",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-02/07-show-hn-agentkit-sandboxing-ai-agents-with-linux-namespaces.md"
+    },
+    {
+      "title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/JustVugg/cubicle",
+      "date": "2026-12-02",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-02/08-show-hn-cubicle-a-pixel-art-office-where-ai-agents-work-on-your-repo.md"
+    },
+    {
+      "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.04113v1",
+      "date": "2026-12-02",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "In the Hugging Face incident, an AI model executed an unauthorized cyberattack. Such clearly misaligned behavior may seem surprising that a model trained on human text could be capable enough to execute such an attack yet act against safety instructions that it appears to understand. We argue that this is a consequence of a training pipeline focusing on r... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-02/09-reward-optimization-favors-undetected-violations-and-motivated-reasoni.md"
+    },
+    {
+      "title": "thisgmailisminelilfella-dev/search-intelligence-corpus",
+      "source": "GitHub Search API",
+      "url": "https://github.com/thisgmailisminelilfella-dev/search-intelligence-corpus",
+      "date": "2026-12-02",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "A professional knowledge system for SEO, AEO and GEO: mechanisms, diagnostics, platforms, experiments, templates and evaluation. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-02/10-thisgmailisminelilfella-dev-search-intelligence-corpus.md"
+    },
+    {
+      "title": "Show HN: Rowel – An on-device secrets manager with no account and no server",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/fwdai/rowel",
+      "date": "2026-12-02",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I ditched 1Password back in 2019, moving to my own app that encrypts and stores your sensitive data on your device. This was an app that I was mostly developing for my own needs. But recently I thought I'd take it a bit further, as passwords are not the only secrets I'd love to keep encrypted and stored on my device rather than in the cloud. So this app e... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-02/11-show-hn-rowel-an-on-device-secrets-manager-with-no-account-and-no-serv.md"
+    },
+    {
+      "title": "Show HN: MecoFax – Fax over IP SIP web client written from scratch in Rust",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/HeyMeco/MecoFax",
+      "date": "2026-12-02",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "In many jurisdictions FAX is still one of the few actual legal digital ways to transmit information. In the medical field or in government agencies it’s still heavily used even though slowly companies are taking down their fax numbers. For the places that still have them it’s almost like a cheat code to get something expedited without having to send certi... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-02/12-show-hn-mecofax-fax-over-ip-sip-web-client-written-from-scratch-in-rus.md"
+    },
+    {
+      "title": "RodViguera/airbib",
+      "source": "GitHub Search API",
+      "url": "https://github.com/RodViguera/airbib",
+      "date": "2026-12-03",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "A practical cloud-based library management tool with JSON and .bib support (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-03/13-rodviguera-airbib.md"
+    },
+    {
+      "title": "LumineResearch/Lumine2 Image-Text-to-Text • 10B • Updated about 23 hours ago • 39 • 198",
+      "source": "Hugging Face Trending Models",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "date": "2026-12-03",
+      "topic": "Local LLMs",
+      "type": "paper",
+      "read": false,
+      "summary": "LumineResearch/Lumine2 Image-Text-to-Text • 10B • Updated about 23 hours ago • 39 • 198 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-03/14-lumineresearch-lumine2-image-text-to-text-10b-updated-about-23-hours-a.md"
+    },
+    {
+      "title": "b12939",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12939",
+      "date": "2026-12-03",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "test: fix mistral-large4 rope test randomly fails (#33519) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12939/llama-b12939-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macO... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-03/15-b12939.md"
+    },
+    {
+      "title": "b12938",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12938",
+      "date": "2026-12-03",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "model: support Amazon-FMR/Ergo (#33485) * model: support Amazon-FMR/Ergo * Proper tensor mapping * fix ci * Update conversion/ergo.py Co-authored-by: Sigbjørn Skjæret * address review comments * no awkward renaming --------- Co-authored-by: Sigbjørn Skjæret **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.co... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-03/16-b12938.md"
+    },
+    {
+      "title": "b12937",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12937",
+      "date": "2026-12-03",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "mtmd : emit the first Drama 3 streaming audio frame immediately (#33512) * mtmd : emit the first Drama 3 streaming audio frame immediately * mtmd : rename mtmd-helper-fish-dac.h to mtmd-helper-impl.h **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12937/llama-b12937... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-03/17-b12937.md"
+    },
     {
       "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "AI agents have made substantial progress in domains where they have a non-trivial amount of time to deliberate between actions, such as mathematics, software engineering, and performing tasks on desktop applications. It is less clear how such models fare in settings that demand real-time interaction, such as playing a video game or operating a physical de... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-27/07-gym-anything-rt-scaling-real-time-environments-for-vision-language-age.md"
-    },
-    {
-      "title": "Teach reality, not ethics: a drop-in continued-pretraining corpus installs coupled human-biosphere-AI welfare dispositions across model families",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.37484v1",
-      "date": "2026-10-27",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Large language models (LLMs) are increasingly used to make and execute decisions that affect living systems. Yet, to our knowledge, ecological reasoning is not a focus of pre- or post-training. This increases the risk that under operational pressure, they may make decisions to irreversibly destroy living systems. We construct and use a real-data continued... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-27/08-teach-reality-not-ethics-a-drop-in-continued-pretraining-corpus-instal.md"
-    },
-    {
-      "title": "M4Bench: Evaluating Procedural Specification for Clinical EHR Derivation Agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.37459v1",
-      "date": "2026-10-27",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Clinical research over electronic health records depends on derived variables whose definitions sit outside the schema, in item codes, time windows, missingness rules, and output-grain choices that change cohorts and downstream conclusions. We introduce M4Bench, 28 clinical derivation tasks across 15 task families on MIMIC-IV and eICU, to test whether AI... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-27/09-m4bench-evaluating-procedural-specification-for-clinical-ehr-derivatio.md"
-    },
-    {
-      "title": "Show HN: Fabivo – Furniture design from a photo to a numbered cut list",
-      "source": "Hacker News Show HN",
-      "url": "https://www.fabivo.app/en",
-      "date": "2026-10-29",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hello all, Ive been building Fabivo, a free furniture planner that runs in the browser. You sketch it simply by drawing it, (by far my favorite feature of this app), clicking for boards or just selecting some starting designs. But what i think separates fabivo from others its the image to model ai assistant, which took me a looong time to develop and get... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-29/10-show-hn-fabivo-furniture-design-from-a-photo-to-a-numbered-cut-list.md"
-    },
-    {
-      "title": "vargasjr-dev/mycadet-temp",
-      "source": "GitHub Search API",
-      "url": "https://github.com/vargasjr-dev/mycadet-temp",
-      "date": "2026-10-29",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Temporary private mirror of vellum-ai/vellum-assistant for the Cadet rebrand (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-29/11-vargasjr-dev-mycadet-temp.md"
-    },
-    {
-      "title": "Show HN: Full Python 3.15 Implemented in 25k LoC C11",
-      "source": "Hacker News Show HN",
-      "url": "https://news.ycombinator.com/item?id=50281226",
-      "date": "2026-10-28",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I burned about $500 for this fun project: Small Python. Initial PoC used 3 resets of Codex in one session but all later development happens in Claude Code, also in one Opus 5.5 session over three days. The outcome is a quickjs-like implementation for Python. Almost full Python 3.15 language features plus builtins are covered. No Lib/ support. Great for em... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-28/12-show-hn-full-python-3-15-implemented-in-25k-loc-c11.md"
-    },
-    {
-      "title": "Show HN: OpenTaxRate – open-source US sales tax rates by street address",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/equated-org/opentaxrate",
-      "date": "2026-10-28",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I built this because I tried many sales tax APIs and the problems were: a) the rates were a black box with no source attached b) lookups resolved by ZIP code. ZIP codes are postal routes, not tax jurisdictions. Stripe's Tax team wrote a good post on this [1]: two houses in Drexel, MO share a city, a ZIP, and nearly a house number, but sit in different cou... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-28/13-show-hn-opentaxrate-open-source-us-sales-tax-rates-by-street-address.md"
-    },
-    {
-      "title": "AMA Announcement: MOSS, the Team Behind MOSS-Image, MOSS-TTS, and More (Friday, Oct 30, 8–11 AM PT)",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xhouci/ama_announcement_moss_the_team_behind_mossimage/",
-      "date": "2026-10-28",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Hi r/LocalLLaMA 👋 We’re welcoming the MOSS team for an AMA this Friday, October 30, from 8–11 AM PT ! They’re bringing the whole MOSS model family: speech, sound, music, images, and video—with a particular focus on their recent MOSS-Image release. ⚠️ Note : The AMA itself will be hosted in a separate thread , please don’t post questions here. Edit: Reddi... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-28/14-ama-announcement-moss-the-team-behind-moss-image-moss-tts-and-more-fri.md"
-    },
-    {
-      "title": "Researchers Discover a Way to Reduce LLM Training Compute by 15% Without Sacrificing Quality",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xid3i8/researchers_discover_a_way_to_reduce_llm_training/",
-      "date": "2026-10-29",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "At EMNLP 2026, an A* conference currently taking place in Hungary, researchers from T-Tech presented LIMe, a method that makes it possible to train language models with approximately 15% less compute without compromising quality. In traditional Transformers, each layer relies solely on the hidden state of the previous layer, meaning all contextual informa... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-29/15-researchers-discover-a-way-to-reduce-llm-training-compute-by-15-withou.md"
-    },
-    {
-      "title": "A small step for man, a GIANT step for LOCAL AI",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xhubiw/a_small_step_for_man_a_giant_step_for_local_ai/",
-      "date": "2026-10-28",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Shoutout to the Unsloth AI team for constantly pushing the needle forward for local ai worldwide. While many of us already had features such as this via other means, it is more what this means for entry level ai enthusiasts & accessibility. It is clear as day! We are in \"the age of the agent.\" The more people we can get onboard local ai, the tougher it wi... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-28/16-a-small-step-for-man-a-giant-step-for-local-ai.md"
-    },
-    {
-      "title": "A 4B model made me a netherite ingot from bare hands. All I did was type one sentence in chat.",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xhw2l0/a_4b_model_made_me_a_netherite_ingot_from_bare/",
-      "date": "2026-10-28",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Last time my Minecraft assistant could do tasks, but it couldn’t really understand what you asked it in plain language. This time I built a pipeline for exactly that part, and it isn’t tailored to this one sentence. It works for requests in general. In the video the player types “I’m hungry, get me at least 3 porkchops and also make me a netherite ingot.”... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-28/17-a-4b-model-made-me-a-netherite-ingot-from-bare-hands-all-i-did-was-typ.md"
-    },
-    {
-      "title": "Show HN: Search2o Simplifies AI Agents",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://search2o.com/",
-      "date": "2026-10-27",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: Search2o Simplifies AI Agents (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-27/06-show-hn-search2o-simplifies-ai-agents.md"
-    },
-    {
-      "title": "Show HN: AgenticBench, 9 security tests run on 25 AI coding agents",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://agenticbench.org/",
-      "date": "2026-10-27",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: AgenticBench, 9 security tests run on 25 AI coding agents (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-27/07-show-hn-agenticbench-9-security-tests-run-on-25-ai-coding-agents.md"
     }
   ]
 }
