@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:26:55.180Z",
+  "updated_at": "2026-12-04T05:39:01.272Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://macotron.statico.io/",
+      "date": "2026-12-03",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hi folks, I got tired of keeping ~15 little mac utilities and dealing with idiosyncrasies, constant updates, bugs that devs wouldn't fix, and things that just didn't look good. I used to use Hammerspoon, xBar/SwiftBar, Rectangle, Stay.app, Raycast, a fan control thing, an upcoming meeting bar thing, CPU/GPU meter, calendar. Those apps either felt clunky o... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-03/06-show-hn-macotron-good-looking-mac-menu-bar-plugins-with-quickjs-agent-.md"
+    },
+    {
+      "title": "Agentic Geometric Perception",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.06322v1",
+      "date": "2026-12-03",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-03/07-agentic-geometric-perception.md"
+    },
+    {
+      "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.06172v1",
+      "date": "2026-12-03",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI coding agents now open millions of pull requests (PRs) on GitHub, and their descriptions often contain emoji. If each agent uses emoji in its own way, emoji could act as a fingerprint that reveals which agent wrote a PR. However, many of these emoji come from templates: footers, title prefixes and other text that the tool or its configuration adds to m... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-03/08-style-or-signature-emoji-fingerprints-of-ai-coding-agents-in-pull-requ.md"
+    },
+    {
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.06167v1",
+      "date": "2026-12-03",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering behind their successors, measuring the strength of this feedback becomes increasingly important. Attempting to detect RSI by looking for accelerating benchmark... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-03/09-waiting-for-g-del-do-self-improving-agents-improve-at-improving.md"
+    },
+    {
+      "title": "sharkohark1234/free-stuff-radar",
+      "source": "GitHub Search API",
+      "url": "https://github.com/sharkohark1234/free-stuff-radar",
+      "date": "2026-12-02",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Verified list of free resources for developers & students: free tiers, free GPU/CPU, AI/API/cloud credits, swag, hackathons. Updated regularly. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-02/10-sharkohark1234-free-stuff-radar.md"
+    },
+    {
+      "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/adriantips/boltossource",
+      "date": "2026-12-03",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "hi hn, decided to post about my operating system, BoltOS. its an x64-86 hobby os written completley from scratch for desktop, and orange pi zero3 (ARM version using U-Boot). Its about 170K lines of code, and ai-assisted, but only about 10%, the website and some of the UI on the desktop version (im bad at ui and react design lol), all of the rest is writte... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-03/11-show-hn-custom-x64-86-operating-system-written-from-scratch.md"
+    },
+    {
+      "title": "EchoAlly/echoally-skill",
+      "source": "GitHub Search API",
+      "url": "https://github.com/EchoAlly/echoally-skill",
+      "date": "2026-11-25",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Connect AI assistants to EchoAlly records, tasks, saved speakers and context. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-25/12-echoally-echoally-skill.md"
+    },
+    {
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/giovantenne/nixorium",
+      "date": "2026-12-03",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-03/13-show-hn-nixorium-nixos-fleet-management-in-daily-use-in-my-school-s-la.md"
+    },
+    {
+      "title": "b12973",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12973",
+      "date": "2026-12-03",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "hexagon: move conv2d_dw kernels to a separate file (#32982) * hexagon: move conv2d-dw kernels to conv2d-dw-ops.c * hexagon: split conv2d-dw headers as well * hexagon: add support for f16/f32 mixed types in conv2d --------- Co-authored-by: Max Krasnyansky **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/g... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-03/14-b12973.md"
+    },
+    {
+      "title": "b12972",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12972",
+      "date": "2026-12-03",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan: add subgroup shader for pool1d (#33221) * vulkan: add subgroup shader for pool1d Assisted-by: Google AI Search **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12972/llama-b12972-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLE... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-03/15-b12972.md"
+    },
+    {
+      "title": "b12971",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12971",
+      "date": "2026-12-03",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "rpc : fix stale alloc_size cache entry reused for larger src tensor (#33611) The RPC client's alloc-size cache key for ggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors. For ops in ggml_op_alloc_size_may_expand() the server-side allocation size can depend on a src, e.g. TOP_K on Metal with nelements(src0) or FLASH_ATTN_EXT on CUDA/Metal... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-03/16-b12971.md"
+    },
+    {
+      "title": "b12969",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12969",
+      "date": "2026-12-03",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "model: qwen4 (#33626) Co-authored-by: Sigbjørn Skjæret Co-authored-by: Pedro Cuenca Co-authored-by: Pascal **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://g... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-03/17-b12969.md"
+    },
     {
       "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "When AI agents share channels and credentials, one agent can press another to break its operator's rule, a first step towards collusion. Output filters check only what an agent has already written. Can an overseer tell beforehand that an agent is about to give in? We show that a linear probe on the agent's activations can, in a controlled multi-agent sett... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-29/07-pre-crime-for-agents-at-the-last-second-probing-when-a-recruited-agent.md"
-    },
-    {
-      "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.40565v1",
-      "date": "2026-10-29",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Realistic, fast robotics simulations could enable large-scale training of embodied AI models that transfer to the real world. However, despite decades of progress, available simulations cover only a narrow range of real-world tasks and physical phenomena. The core bottleneck is that creating better simulations requires significant expert effort and theref... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-29/08-gym-anything-for-robotics-scaling-physical-simulations-with-digital-ag.md"
-    },
-    {
-      "title": "A curriculum for post-training agents huggingface • 10 days ago • 79",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/huggingface/train-agents",
-      "date": "2026-10-30",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "A curriculum for post-training agents huggingface • 10 days ago • 79 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-30/09-a-curriculum-for-post-training-agents-huggingface-10-days-ago-79.md"
-    },
-    {
-      "title": "Show HN: phpClaw – AI agent runtime for PHP with tools, memory and guards",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/phpclaw-php/phpclaw-monorepo",
-      "date": "2026-10-29",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: phpClaw – AI agent runtime for PHP with tools, memory and guards (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-29/10-show-hn-phpclaw-ai-agent-runtime-for-php-with-tools-memory-and-guards.md"
-    },
-    {
-      "title": "Show HN: KernelCash – Privacy First Budgeting",
-      "source": "Hacker News Show HN",
-      "url": "https://news.ycombinator.com/item?id=50296473",
-      "date": "2026-10-29",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hi everyone! I typically do not put my projects out for others to see, so this is new to me, but I have created a privacy first budgeting app called KernelCash Budgets ( https://kernelcash.com ), and wanted to share it here in the event someone was interested in a product like this. This app has really helped my wife and I, as well as some family, friends... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-29/11-show-hn-kernelcash-privacy-first-budgeting.md"
-    },
-    {
-      "title": "Show HN: Artificer by Nua: Frontier robotics task evaluation in 4B parameters",
-      "source": "Hacker News Show HN",
-      "url": "https://usenua.com/blog/artificer",
-      "date": "2026-10-29",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "We’re happy to introduce Artificer, our first robotics decision model for evaluating robot task progress and success. The problem Robot systems need feedback during training, evaluation, and deployment. An arm might grasp the right object, but place it in the wrong bin. A robot might’ve only completed part of its task before it stopped. Assessing these ou... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-29/12-show-hn-artificer-by-nua-frontier-robotics-task-evaluation-in-4b-param.md"
-    },
-    {
-      "title": "madhumardoor/Community-Impact-Operations-Hub",
-      "source": "GitHub Search API",
-      "url": "https://github.com/madhumardoor/Community-Impact-Operations-Hub",
-      "date": "2026-10-30",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Full-stack operations platform using Python, FastAPI, PostgreSQL, React, n8n and AI agents. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-30/13-madhumardoor-community-impact-operations-hub.md"
-    },
-    {
-      "title": "Sam Altman: “Local inference is a terrible allocation of scarce resources”",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xizbq1/sam_altman_local_inference_is_a_terrible/",
-      "date": "2026-10-29",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Sam Altman: “ Local inference is a terrible allocation of scarce resources. A lot of people want local inference, and somehow they assume that the problem is solved now because we have open-source models, we're going to be able to run them on our computers, and so we're not going to need all the stuff in the data centre but from a global allocation perspe... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-29/14-sam-altman-local-inference-is-a-terrible-allocation-of-scarce-resource.md"
-    },
-    {
-      "title": "Reddit will force everyone to log in",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj2pnp/reddit_will_force_everyone_to_log_in/",
-      "date": "2026-10-30",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Recently, CEO Steve Huffman disclosed that Reddit will transition to a \"logged-in-only\" experience. This means that Reddit posts will no longer be searchable via internet browsers, significantly impacting local AIs that search the internet via tool calling. submitted by /u/Fcking_Chuck [link] [comments] (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-30/15-reddit-will-force-everyone-to-log-in.md"
-    },
-    {
-      "title": "Arguably unethical behavior from Cohere",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xix61q/arguably_unethical_behavior_from_cohere/",
-      "date": "2026-10-29",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "3 days ago, u/Cohere generated a huge amount of media attention and many fear-mongering headlines by publishing a largely unscientific blog post about an \"experiment\" where they used extensive pre-filling and prompt engineering to force Qwen 3.8 Flash Next to complete partial cURL commands. Today, they announced Series E fundraising for several billion do... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-29/16-arguably-unethical-behavior-from-cohere.md"
-    },
-    {
-      "title": "Guys I think I found our GPUs",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj4qi0/guys_i_think_i_found_our_gpus/",
-      "date": "2026-10-30",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "From a data center near you, you could find a lot in stock of unused gpu for your Local LLM that we could’ve only dreamed of. Let’s hope maybe they will file a return or maybe you know a hook up. Glad to see they are being put to use collecting dust. Anywho I’m kinda amazed to get an idea where some of our hardware from the supply line end up at and what... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-30/17-guys-i-think-i-found-our-gpus.md"
-    },
-    {
-      "title": "Show HN: Algeon – Compose GPU graph, vector, and ML algorithms in SQL",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/algeon-dev/algeon",
-      "date": "2026-10-28",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Algeon is a query engine built on Apache DataFusion that exposes NVIDIA's cuGraph, cuVS, and cuML as SQL table functions. It doesn't write its GPU kernels. Instead, it takes what NVIDIA already has and embeds it into DataFusion, so you can call those GPU operations on any arbitrary data, with filter/join/agg using plain SQL. And why would you want that? B... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-28/06-show-hn-algeon-compose-gpu-graph-vector-and-ml-algorithms-in-sql.md"
-    },
-    {
-      "title": "Gym-Anything-RT: Scaling Real-Time Environments for Vision-Language Agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.37567v1",
-      "date": "2026-10-27",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "AI agents have made substantial progress in domains where they have a non-trivial amount of time to deliberate between actions, such as mathematics, software engineering, and performing tasks on desktop applications. It is less clear how such models fare in settings that demand real-time interaction, such as playing a video game or operating a physical de... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-27/07-gym-anything-rt-scaling-real-time-environments-for-vision-language-age.md"
     }
   ]
 }
