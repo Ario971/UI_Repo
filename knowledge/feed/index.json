@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:39:01.272Z",
+  "updated_at": "2026-12-05T13:55:11.433Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://gitvolt.com/",
+      "date": "2026-12-05",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Release notes with performance numbers: https://github.com/GitVoltApp/gitvolt/releases/tag/v2.0.0 For the past couple months, I've been building GitVolt. I obviously built it as a replacement for GitKraken, which I had been using for a whole 10 years. I've always loved GitKraken, but I got to the point that it was a bottleneck in my day-to-day work, and I... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-05/06-show-hn-gitvolt-2-0-rewritten-using-gpui-for-massive-performance-impro.md"
+    },
+    {
+      "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://uikits.tech",
+      "date": "2026-12-05",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-05/07-show-hn-uikits-tech-84-open-source-ui-skill-packs-for-ai-coding-agents.md"
+    },
+    {
+      "title": "Show HN: Pulse – Give your AI harnesses subscription usage context",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/ashwnn/pulse",
+      "date": "2026-12-05",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I'm a broke student with ~$50/month spread across random-ass AI plans. I use Claude to distribute work so I built this so my agents know how much usage I have left and can spread work accordingly. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-05/08-show-hn-pulse-give-your-ai-harnesses-subscription-usage-context.md"
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning allenai • 3 days ago • 19",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "date": "2026-12-05",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning allenai • 3 days ago • 19 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-05/09-introducing-molmoweb-2-advancing-open-visual-web-agents-with-reinforce.md"
+    },
+    {
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "source": "Hacker News Show HN",
+      "url": "https://offlaneai.com/",
+      "date": "2026-12-04",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fi... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-04/10-show-hn-ai-tools-that-run-in-browser-via-webgpu-with-no-uploads.md"
+    },
+    {
+      "title": "Arashxzo/docmind-ai",
+      "source": "GitHub Search API",
+      "url": "https://github.com/Arashxzo/docmind-ai",
+      "date": "2026-12-05",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Open-source, self-hostable AI document management and RAG platform built with Next.js. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-05/11-arashxzo-docmind-ai.md"
+    },
+    {
+      "title": "misterw3/nexadesk-ai",
+      "source": "GitHub Search API",
+      "url": "https://github.com/misterw3/nexadesk-ai",
+      "date": "2026-12-05",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "misterw3/nexadesk-ai Stars: 0 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-05/12-misterw3-nexadesk-ai.md"
+    },
+    {
+      "title": "coduy96/parrotrank",
+      "source": "GitHub Search API",
+      "url": "https://github.com/coduy96/parrotrank",
+      "date": "2026-12-05",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Open-source (AGPLv3), agent-first AI Search Visibility (AEO/GEO) & SEO Growth Engine — Daily ChatGPT/Perplexity/Claude/Google AIO tracking, Off-Site Citation Radar, Hosted /llms.txt, MCP/CLI/n8n & GitHub Auto-PR (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-05/13-coduy96-parrotrank.md"
+    },
+    {
+      "title": "v1.1.1",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+      "date": "2026-12-04",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "## Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention scopes, and brings background tasks for the built-in shell tool in `llama-server` together with the matching task list in Llama Chat. It also fixes a long lis... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-04/14-v1-1-1.md"
+    },
+    {
+      "title": "b13007",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13007",
+      "date": "2026-12-05",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "CUDA: few-row MMQ for F8_E4M3 weights (#33584) * CUDA: few-row MMQ for F8_E4M3 * CUDA: few-row MMQ for F8_E4M3 on Ada and Ampere * CUDA: few-row gate checks dim-0 strides and F8 src1 precision **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13007/llama-b13007-bin-ma... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-05/15-b13007.md"
+    },
+    {
+      "title": "b13006",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13006",
+      "date": "2026-12-05",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan: clamp rms_norm_mul_rope read to avoid OOB (#33705) * vulkan: clamp rms_norm_mul_rope read to avoid OOB * add comments to mark as workaround **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13006/llama-b13006-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm6... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-05/16-b13006.md"
+    },
+    {
+      "title": "b13005",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005",
+      "date": "2026-12-05",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "qwen4exp : normalize the MTP hidden input over the full hc*n_embd width (#33778) The MTP pre-FC hidden norm (nextn.hnorm) was applied per hc stream, with the gammas reshaped to [n_embd, hc]. The vLLM and SGLang Qwen4 MTP apply one RMSNorm over the whole hc*n_embd residual and only split it into streams afterwards. The GGUF already stores the weight as [hc... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-05/17-b13005.md"
+    },
     {
       "title": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "AI for Science expands to foundations and research institutions (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-31/07-ai-for-science-expands-to-foundations-and-research-institutions.md"
-    },
-    {
-      "title": "Show HN: I Turned DOOM into a Transformer",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/mottopanikeiku/doomformer",
-      "date": "2026-10-29",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Instead of trying to run DOOM on things, I have instead decided to use DOOM (many, many, many doom games actually) to create a transformer. For a lot of the math required I essentially had to use DOOM game mechanics and voodoo dolls (DOOM is turing complete btw) and exchange them with the actual operations, essentially creating an alternative to NumPy (a... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-29/08-show-hn-i-turned-doom-into-a-transformer.md"
-    },
-    {
-      "title": "Show HN: A proof-of-concept formalization of the IRS federal tax forms",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/emmilco/us-tax-model",
-      "date": "2026-10-28",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "The linked repo is 100% vibe coded, but it was built on a handful of principles: - Most tax software derives trust from the party who maintains it (e.g. Intuit, the IRS, etc.) - Vibe coded software lacks this trustworthiness. - Therefore any formalization should build in verifiability and mechanisms that make it possible for users/maintainers to trace cla... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-28/09-show-hn-a-proof-of-concept-formalization-of-the-irs-federal-tax-forms.md"
-    },
-    {
-      "title": "Show HN: I built a multiplayer game where you're an aerial fighter cat",
-      "source": "Hacker News Show HN",
-      "url": "https://catcopter.com",
-      "date": "2026-10-30",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hi everyone! I had the idea for catcopter on my mind for a long time (got the domain ~13 years ago). It's a web multiplayer game where you can fly a dangerous cat and engage in competition with other players and critters (pterodactyls, chickens and angry penguins). I made it initially for me and my friends but it was quite fun so I thought I'll share it h... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-30/10-show-hn-i-built-a-multiplayer-game-where-you-re-an-aerial-fighter-cat.md"
-    },
-    {
-      "title": "joyedz/sesamaui",
-      "source": "GitHub Search API",
-      "url": "https://github.com/joyedz/sesamaui",
-      "date": "2026-10-31",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "An open-source UI system for dashboards, AI workspaces, and everyday tools. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-31/11-joyedz-sesamaui.md"
-    },
-    {
-      "title": "Show HN: Optimized CUDA forced alignment kernels. 10x – 1000x faster",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/brthor/fast-forced-aligner",
-      "date": "2026-10-30",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "blog post: https://www.bryanthornbury.com/posts/fast-forced-alignment github: https://github.com/brthor/fast-forced-aligner I developed optimized CUDA kernels to speed up my forced alignment pipelines using Astra. To my surprise, I was able to achieve speeds 10x - 1000x faster than popular existing open source options, including the torchaudio implementat... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-30/12-show-hn-optimized-cuda-forced-alignment-kernels-10x-1000x-faster.md"
-    },
-    {
-      "title": "Show HN: Readeck sync for Kobo's stock reader",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/fkaduk/kobodeck",
-      "date": "2026-10-31",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hi all, I switched from wallabag to readeck and was missing a way to sync articles to my kobo device, which was previously done by wallabako[1]. I forked that project, discarded some features (support for KOReader/Plato, on-screen progress etc.), extended testing and documentation to end up with Kobodeck, which after some months of use feels stable enough... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-31/13-show-hn-readeck-sync-for-kobo-s-stock-reader.md"
-    },
-    {
-      "title": "We’re MOSS, the team behind MOSS-Image, MOSS-TTS, and more — Ask Us Anything!",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjhpn9/were_moss_the_team_behind_mossimage_mosstts_and/",
-      "date": "2026-10-30",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "https://preview.redd.it/88eb2wo0dmyh1.png?width=3840&format=png&auto=webp&s=519c7438716cc55e5527ad18ca550c6e3555a50f Hi r/LocalLLaMA ! We’re MOSS , the team behind the MOSS family of models for speech, audio, images, and video. Some of you may know us through MOSS-TTS, or have come across our recent MOSS-Image release. Today, we took the “anything” in “As... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-30/14-we-re-moss-the-team-behind-moss-image-moss-tts-and-more-ask-us-anythin.md"
-    },
-    {
-      "title": "Do you have any opinions that generally go against /r/LocalLLaMa's hivemind?",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjltn3/do_you_have_any_opinions_that_generally_go/",
-      "date": "2026-10-30",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I'm finding myself at odds with the vibes of the community here (and the open-weight/self-hosted community in general) when it comes to LLM's - be it on Reddit, X, Bluesky, wherever - I think some folks are getting carried away. Mine personally from this week include: Artificial-Analysis V5 Index is silly in some places (gemini-flash over qwen3.8-2.4T for... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-30/15-do-you-have-any-opinions-that-generally-go-against-r-localllama-s-hive.md"
-    },
-    {
-      "title": "Copium Prediction: Google and other major labs will drop new local models over the next few days so they can lead on benchmarks until Qwen 4 sweeps them next week.",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjigxg/copium_prediction_google_and_other_major_labs/",
-      "date": "2026-10-30",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "We saw this earlier when Gemma 4 dropped just a few days before a previous Qwen release. I feel like a few other labs did the same. Everybody wants that moment in the spotlight where they can lead the benchmarks for at least a day or two before the next Qwen comes in and mops the floor with them. I predict a new Gemma or maybe a Muse Glimmer update very s... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-30/16-copium-prediction-google-and-other-major-labs-will-drop-new-local-mode.md"
-    },
-    {
-      "title": "Local ai made it to space 🚀",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjrdji/local_ai_made_it_to_space/",
-      "date": "2026-10-30",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Google just confirmed that its Project Suncatcher satellite successfully ran Gemma 4 on an onboard TPU and transmitted its first generated response back to Earth. It wrote a poem 👌 https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/ submitted by /u/EntertainerFew2832 [link] [comments] (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-30/17-local-ai-made-it-to-space.md"
-    },
-    {
-      "title": "Collaborative AI agents for autonomous experimental research with solid-state quantum spins",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.40589v1",
-      "date": "2026-10-29",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "An autonomous research laboratory could conduct an entire study, from formulating questions to preparing manuscripts. Artificial intelligence (AI) offers one route towards this goal. Recent AI systems take on several research roles, but may draw conclusions that the evidence does not support. Here, we present an autonomous research laboratory in which age... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-29/06-collaborative-ai-agents-for-autonomous-experimental-research-with-soli.md"
-    },
-    {
-      "title": "Pre-Crime for Agents, at the Last Second: Probing When a Recruited Agent Gives In",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.40588v1",
-      "date": "2026-10-29",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "When AI agents share channels and credentials, one agent can press another to break its operator's rule, a first step towards collusion. Output filters check only what an agent has already written. Can an overseer tell beforehand that an agent is about to give in? We show that a linear probe on the agent's activations can, in a controlled multi-agent sett... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-29/07-pre-crime-for-agents-at-the-last-second-probing-when-a-recruited-agent.md"
     }
   ]
 }
