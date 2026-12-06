@@ -1,0 +1,325 @@
+---
+id: "geek-fun/anyterm"
+name: "geek-fun/AnyTerm"
+url: "https://github.com/geek-fun/AnyTerm"
+date: "2026-12-06"
+source: "GitHub Trending"
+category: "github_discovery"
+kind: "ai_dev_tool"
+compatibility: 90
+momentum: 58
+risk: 48
+integration_effort: 60
+expected_gain: 69
+composite: 66
+replacement_target: ""
+related_articles: [{"title":"Show HN: Cosh – An open-source AI agent orchestrator","date":"2026-11-10","topic":"AI agents","similarity":0.205,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-10/06-show-hn-cosh-an-open-source-ai-agent-orchestrator.md"},{"title":"Arashxzo/docmind-ai","date":"2026-12-05","topic":"AI dev tools","similarity":0.183,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-05/11-arashxzo-docmind-ai.md"},{"title":"TulipFarm/spawnbox","date":"2026-11-15","topic":"AI dev tools","similarity":0.183,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-15/12-tulipfarm-spawnbox.md"}]
+pros: ["Recently updated (2026-12-06)","Apache-2.0 license","3 GitHub stars","GitHub Actions/CI detected"]
+cons: ["Integration may take more than a quick install","README mentions credentials or API tokens","README mentions telemetry/analytics","May require elevated privileges"]
+readme_quality: 100
+has_ci: true
+has_tests: true
+setup_steps_count: 5
+dependency_files: [{"name":"package.json","summary":"deps @tauri-apps/api, @tauri-apps/plugin-opener, @tauri-apps/plugin-process, @xterm/xterm, class-variance-authority, clsx, lucide-vue-next, pinia; scripts dev, build, preview, tauri, lint:fix, lint:check, prepare, test"}]
+install_commands: ["git clone https://github.com/geek-fun/AnyTerm.git","npm install","npm run tauri dev","npm run tauri build   # current platform","npm run dev","npm run build"]
+risk_flags: ["README mentions credentials or API tokens","README mentions telemetry/analytics","May require elevated privileges"]
+status: "new"
+---
+
+# geek-fun/AnyTerm
+
+Lightweight SSH client & terminal for macOS, Windows and Linux. Save hosts and credentials once, then run commands over SSH in multi-tab xterm.js sessions. Privacy-first, open-source, built with Tauri (Rust).
+
+URL: https://github.com/geek-fun/AnyTerm
+
+## Why it matters
+You saved an article on 2026-11-10 about AI agents; this candidate overlaps with "Show HN: Cosh – An open-source AI agent orchestrator" and may turn that reading into a practical workflow improvement.
+
+## Pros
++ Recently updated (2026-12-06)
++ Apache-2.0 license
++ 3 GitHub stars
++ GitHub Actions/CI detected
+
+## Cons
+- Integration may take more than a quick install
+- README mentions credentials or API tokens
+- README mentions telemetry/analytics
+- May require elevated privileges
+
+## Repository Inspection
+README quality: 100/100
+CI detected: yes
+Tests mentioned: yes
+Setup steps estimate: 5
+
+Dependency files:
+- package.json: deps @tauri-apps/api, @tauri-apps/plugin-opener, @tauri-apps/plugin-process, @xterm/xterm, class-variance-authority, clsx, lucide-vue-next, pinia; scripts dev, build, preview, tauri, lint:fix, lint:check, prepare, test
+
+Install commands found:
+- git clone https://github.com/geek-fun/AnyTerm.git
+- npm install
+- npm run tauri dev
+- npm run tauri build   # current platform
+- npm run dev
+- npm run build
+
+Risk flags:
+- README mentions credentials or API tokens
+- README mentions telemetry/analytics
+- May require elevated privileges
+
+## Install
+Nothing runs automatically. Review the upstream README before running any install command.
+
+## README
+<div align="center">
+
+<img src="app-icon.png" width="120" alt="AnyTerm Logo"/>
+
+# AnyTerm
+
+**Lightweight SSH client & terminal for macOS, Windows and Linux — one native desktop app for your SSH connections.**
+
+**Privacy-first. Your data, your keys. Open source.**
+
+[![Release](https://img.shields.io/github/v/release/geek-fun/AnyTerm?color=orange&label=release&logo=github)](https://github.com/geek-fun/AnyTerm/releases)
+[![Downloads](https://img.shields.io/github/downloads/geek-fun/AnyTerm/total?color=orange&logo=docusign)](https://github.com/geek-fun/AnyTerm/releases)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg&logo=apache)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/geek-fun/AnyTerm&logo=github)](https://github.com/geek-fun/AnyTerm/stargazers)
+[![CI](https://github.com/geek-fun/AnyTerm/actions/workflows/node.yml/badge.svg)](https://github.com/geek-fun/AnyTerm/actions/workflows/node.yml)
+
+<p>
+  <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows-0078D6&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tauri-FFC131&logo=tauri&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white"/>
+</p>
+
+[Download](https://github.com/geek-fun/AnyTerm/releases) · [Website](https://www.geekfun.club) · [Issues](https://github.com/geek-fun/AnyTerm/issues)
+
+English · [简体中文](README_zh.md)
+
+</div>
+
+---
+
+AnyTerm keeps your SSH connections in one place and puts a terminal one click away. Save a host once, together with its credentials, and open it in a tab whenever you need it — no more retyping hosts, users and passwords. Built with Tauri and Rust rather than Electron, it ships as a small native app with no bundled Chromium.
+
+## Installation
+
+<a href="https://github.com/geek-fun/AnyTerm/releases">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Download-macOS_|_Windows_|_Linux-orange?logo=download&logoColor=white">
+    <img src="https://img.shields.io/badge/Download-macOS_|_Windows_|_Linux-orange?logo=download&logoColor=white" alt="Download">
+  </picture>
+</a>
+&nbsp;
+<a href="https://github.com/geek-fun/AnyTerm/releases">
+  <img src="https://img.shields.io/badge/Releases-GitHub-lightgrey&logo=github" alt="Releases">
+</a>
+&nbsp;
+<a href="https://www.geekfun.club">
+  <img src="https://img.shields.io/badge/Website-geekfun.club-blue&logo=google-chrome&logoColor=white" alt="Website">
+</a>
+
+Grab the installer for your platform from the latest release: a `.dmg` on macOS, an `.exe` or `.msi` on Windows, and an `.AppImage` or `.deb` on Linux.
+
+## Key Features
+
+### Connections
+
+- **Connection manager** — save each host with a name, port and credential, then edit or remove it at any time
+- **Connect from the list** — pick a saved connection and it opens in a terminal tab
+- **Tabs** — keep up to 10 tabs open and switch between them without leaving the app
+
+Use **Home → + → Import hosts** to preview named OpenSSH aliases, saved PuTTY sessions from the Windows Registry, or a PuTTY `.reg` export. OpenSSH imports the address, user, port, first usable identity path, and supported keepalive interval. Static includes in the configuration directory are read, and unsupported directives are kept as text. Inline commands and environment assignments are skipped because they can contain credentials.
+
+**Export hosts** writes an AnyTerm JSON file with connection settings, groups, tags, markers, and jump routes. Keychains and private key material stay on the original machine. After importing on another machine, link the appropriate keychains and update any local file paths.
+
+### Terminal
+
+- **xterm.js terminal** — type a command and AnyTerm runs it on the remote host over SSH, printing the output in the tab
+
+### Assistant and MCP
+
+- Sign in with GEEKFUN under **Settings → Account** and check that Ultimate is active. Regular SSH connections work without signing in.
+- Configure a model in **Settings → Assistant**. Open a connected terminal to chat with the assistant. You can preview redacted terminal output before attaching it. A proposed command can be copied or inserted into a shell with bracketed paste.
+- **Compact context** summarizes earlier messages for the model. The token count in the assistant panel shows the current context usage.
+- Add blocked command patterns in **Settings → Assistant → Command safety**. They apply to assistant suggestions and MCP command requests.
+- Enable the bridge in **Agents → Client access** and grant specific capabilities per saved host. Grant terminal output access to individual tabs. Approve or deny requests to open a terminal or run a command in **Agents → Activity**.
+- A local MCP client can launch the AnyTerm executable with the `mcp-serve` argument. Data Studio MCP builds with AnyTerm support discover the same bridge while the desktop app is running.
+
+### SSH authentication
+
+Choose an authentication method when adding or editing a host. New hosts default to password authentication.
+
+- **Saved SSH key** uses a private key in Keychains. **Private key file** reads an OpenSSH or PEM identity from its existing location. AnyTerm prompts for an encrypted key's passphrase unless a saved passphrase unlocks it.
+- **SSH agent** uses the system agent or a configured socket or named pipe. List its public identities to select one, or let AnyTerm try available keys. The agent signs without exporting the private key.
+- **Keyboard-interactive** displays all questions in each server round together. To use a saved one-time code, add a Base32 setup key to a password keychain or create a one-time code keychain. Select it on the host, then choose **Use saved code** next to the server's code field. AnyTerm supports six-digit SHA-1 codes, with a 30-second period for TOTP and a configurable starting counter for HOTP.
+
+### Secrets
+
+- **Named credentials** — keep SSH keys, passwords, key passphrases, and one-time code seeds in Keychains
+- **Edit in one place** — open a secret to update it; connections reference the secret rather than copying it
+
+### Themes & Languages
+
+- **Themes** — light, dark, or follow the operating system
+- **Languages** — English and 简体中文, or follow your system language
+
+### Lightweight & Native
+
+Built with Rust + Tauri — no Electron, no bundled Chromium. AnyTerm uses the system webview and ships as a small native package across macOS, Windows, and Linux.
+
+### Cross-Platform
+
+- **macOS** — `.dmg` installer
+- **Windows** — `.exe` and `.msi` installers
+- **Linux** — `.AppImage` and `.deb` packages
+
+### Privacy & Security
+
+- **No telemetry** — AnyTerm does not phone home
+- **Local storage** — connections and credentials stay on your machine
+- **Direct connections** — SSH connects to the hosts you configure. Assistant requests go to the model provider you select.
+
+See the FAQ for how credentials are stored on disk.
+
+## Development
+
+AnyTerm is built with [Tauri v2](https://v2.tauri.org/) (Rust), Vue 3 + TypeScript, [Naive UI](https://www.naiveui.com/), [xterm.js](https://xtermjs.org/) and Pinia.
+
+### Prerequisites
+
+- Node.js >= 24
+- NPM >= 10
+- Rust toolchain (for Tauri)
+
+**Linux (Ubuntu/Debian):**
+
+```bash
+sudo apt-get install -y libgtk-3-dev libwebkit2gtk-4.1-dev librsvg2-dev patchelf
+```
+
+**macOS:**
+
+```bash
+xcode-select --install
+```
+
+**Windows:** Install [Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
+
+### Setup
+
+```bash
+git clone https://github.com/geek-fun/AnyTerm.git
+cd AnyTerm
+npm install
+npm run tauri dev
+```
+
+### Build
+
+```bash
+npm run tauri build   # current platform
+```
+
+### Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start Vite dev server |
+| `npm run build` | Build frontend for production |
+| `npm run lint:check` | Run ESLint |
+| `npm run lint:fix` | Auto-fix lint issues |
+| `npm test` | Run frontend tests |
+| `npm run tauri dev` | Start Tauri development |
+| `npm run tauri build` | Build Tauri application |
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Framework | [Tauri v2](https://v2.tauri.org/) (Rust) |
+| Frontend | [Vue 3](https://vuejs.org/) + [TypeScript](https://www.typescriptlang.org/) |
+| UI | [Naive UI](https://www.naiveui.com/) |
+| Terminal | [xterm.js](https://xtermjs.org/) |
+| State | [Pinia](https://pinia.vuejs.org/) |
+| i18n | [vue-i18n](https://vue-i18n.intlify.dev/) |
+
+## FAQ
+
+<details>
+<summary><strong>Is AnyTerm free?</strong></summary>
+
+Yes. AnyTerm is free and open source under the Apache 2.0 license.
+</details>
+
+<details>
+<summary><strong>Does AnyTerm phone home?</strong></summary>
+
+No. AnyTerm collects no telemetry and makes no update checks. It connects only to the SSH hosts you configure, and your connections and credentials stay on your machine.
+</details>
+
+<details>
+<summary><strong>How are credentials stored?</strong></summary>
+
+AnyTerm stores saved SSH credentials in a local encrypted Stronghold vault and keeps host details and credential references in SQLite. Standard mode unlocks the vault with your system keychain. In **Settings → Credential vault**, you can enable Hardened mode to unlock with a passphrase. Hardened mode locks with your screen or after five minutes without credential use.
+</details>
+
+<details>
+<summary><strong>Does AnyTerm support SSH key authentication?</strong></summary>
+
+Yes. See [SSH authentication](#ssh-authentication) for key files, saved keys, and agent setup.
+</details>
+
+<details>
+<summary><strong>Is the terminal a full interactive shell?</strong></summary>
+
+Yes. Each tab runs a real PTY-based SSH session, so interactive and full-screen programs (vim, htop, less), Ctrl+C/Ctrl+D, tab completion and colors all work. Host keys are verified on first connect (TOFU) and a changed key is rejected.
+</details>
+
+<details>
+<summary><strong>Why was a connection refused with HOST_KEY_CHANGED?</strong></summary>
+
+AnyTerm records each server's host key in a `known_hosts` file inside its data directory on first connect, and refuses to connect when that key later changes. This usually means the server was reinstalled or its key was rotated, but it can also be a man-in-the-middle, so confirm the new key with the server's administrator first. If it is legitimate, delete that host's line from the file (the error names the exact path) and connect again. The data directory is `~/Library/Application Support/club.geekfun.anyterm/` on macOS, `%APPDATA%\club.geekfun.anyterm\` on Windows and `~/.local/share/club.geekfun.anyterm/` on Linux.
+</details>
+
+<details>
+<summary><strong>How do I report a bug or request a feature?</strong></summary>
+
+Open an issue on <a href="https://github.com/geek-fun/AnyTerm/issues">GitHub Issues</a>.
+</details>
+
+## Community
+
+<p align="center">
+  <img src="docs/images/wechat_official.png" width="300" alt="WeChat Official Account">
+</p>
+
+<p align="center">
+  <a href="https://x.com/geekfun_club"><img src="https://img.shields.io/badge/X-Follow-000000?logo=x&logoColor=white" alt="X / Twitter" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@geekfun-club"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?logo=youtube&logoColor=white" alt="YouTube" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/geek-fun"><img src="https://img.shields.io/badge/GitHub-Follow-181717?logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+## Sponsor
+
+<p align="center">
+  <img src="docs/images/wechat_ponsor.jpg" width="140" alt="WeChat Sponsor QR">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/sponsors/geek-fun"><img src="https://img.shields.io/badge/GitHub_Sponsors-%E2%9D%A4_Support-EA4AAA?logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
+</p>
+
+## Contributing
+
+Issues and PRs welcome. Fork the repository, create a branch such as `feat/your-branch` or `fix/your-branch`, and make sure `npm run lint:check` and `npm test` pass before opening a pull request.
+
+## License
+
+[Apache 2.0](LICENSE) © GEEKFUN
+

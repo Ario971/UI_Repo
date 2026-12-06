@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:55:11.433Z",
+  "updated_at": "2026-12-06T14:03:20.848Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Kapelle – Terminal chat room for your agents",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/EdwardLiuyc/kapelle",
+      "date": "2026-12-05",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hey HN, I believe many of you feel the same as I did for the last months to 1/2 years. I haven't been this tired because I have to switch among tens of terminals to talk to agents. Read and loop myself in again for every agent's context. So exhausting. So I built Kapelle to: 1. Talk to all my agents in one terminal, just as a chat room 2. Let them talk to... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-05/06-show-hn-kapelle-terminal-chat-room-for-your-agents.md"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "2026-12-06",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-06/07-joint-statement-from-anthropic-and-openai-on-recent-advances-in-crypto.md"
+    },
+    {
+      "title": "Show HN: Picture as a QR Code – Visual QR Code Generator (Image Fills the Code)",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://pictureqrcode.com/",
+      "date": "2026-12-06",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN, normal QR code generators only put a small image in the center of the code. I built a QR Generator that adds any picture the size of the whole code. About a year ago, I saw some halftone QR codes which people drew manually (Later I figured out that people did this already back in 2013). I thought, this could also be done automatically and started t... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-06/08-show-hn-picture-as-a-qr-code-visual-qr-code-generator-image-fills-the-.md"
+    },
+    {
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://ibexlang.org/polars.html",
+      "date": "2026-12-05",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=IbexEngine()) # df: pl.DataFrame The results below are against Polars 2.2 streaming: - h2o groupby: 2.2x f... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-05/09-show-hn-ibex-a-c-engine-for-polars-and-standalone-dsl.md"
+    },
+    {
+      "title": "Daten-Kunst/Agentic-AI-Development",
+      "source": "GitHub Search API",
+      "url": "https://github.com/Daten-Kunst/Agentic-AI-Development",
+      "date": "2026-12-06",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "HR Onboarding AI Agent built in Dataiku Cloud combining structured employee lookups, RAG policy search, and onboarding skills. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-06/10-daten-kunst-agentic-ai-development.md"
+    },
+    {
+      "title": "d3codedvision/aircrack-uix",
+      "source": "GitHub Search API",
+      "url": "https://github.com/d3codedvision/aircrack-uix",
+      "date": "2026-12-06",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "A GTK 4 UI for the aircrack-ng tools, for learning about Wi-Fi in a lab you control. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-06/11-d3codedvision-aircrack-uix.md"
+    },
+    {
+      "title": "dheerajreddybhumanapalli/compliance-ingestion-platform",
+      "source": "GitHub Search API",
+      "url": "https://github.com/dheerajreddybhumanapalli/compliance-ingestion-platform",
+      "date": "2026-12-06",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Agentic compliance ingestion across 280+ sources and 44 stateful workflows: every source is a database row (URL, schema, transform rules, step prompts) executed by a LangGraph agent through 12 tools. Django 5.2 + Celery + Elasticsearch + Redis. Runs with zero services in demo mode. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-06/12-dheerajreddybhumanapalli-compliance-ingestion-platform.md"
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/weavon/weavon",
+      "date": "2026-12-04",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, inc... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-04/13-show-hn-weavon-99-93-pandoc-in-9-3-mb-of-rust-15-50x-faster-pdf-withou.md"
+    },
+    {
+      "title": "b13030",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13030",
+      "date": "2026-12-06",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "metal : add native F8_E4M3 support (#33533) * metal : add native F8_E4M3 support Add F8_E4M3 dequantization and kernels for MUL_MAT, MUL_MAT_ID, GET_ROWS, CPY, ADD and FLASH_ATTN_EXT. F8 MUL_MAT with unaligned k falls back to the mat-vec path. FLASH_ATTN_EXT covers the F16 FA head-size list for 32-aligned K/V. This makes the Qwen3.8-27B-NVFP4 model run fu... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-06/14-b13030.md"
+    },
+    {
+      "title": "b13029",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13029",
+      "date": "2026-12-06",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan: Disable BDA for MoltenVK (#33865) * vulkan: Disable BDA for MoltenVK * Update ggml/src/ggml-vulkan/ggml-vulkan.cpp Co-authored-by: Ruben Ortlam --------- Co-authored-by: Ruben Ortlam **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13029/llama-b13029-bin-maco... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-06/15-b13029.md"
+    },
+    {
+      "title": "b13028",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13028",
+      "date": "2026-12-06",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "metal : fix FA kv_rows extra buffer sizing for quantized KV (#33887) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13028/llama-b13028-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggm... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-06/16-b13028.md"
+    },
+    {
+      "title": "b13026",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13026",
+      "date": "2026-12-06",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan : support strided F32 inputs for OUT_PROD (#33538) * vulkan : support strided F32 inputs for OUT_PROD * vulkan : simplify OUT_PROD support check * sycl : require contiguous src0 for OUT_PROD Assisted-by: OpenAI Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/down... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-06/17-b13026.md"
+    },
     {
       "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Hi HN, I kept wiring Ben Eater's 8-bit computer wrong, so I built a realistic virtual breadboard editor. Some of the nice features are side-by-side diff, scope, schematics auto-sync, auto-router (BBRouter stands for breadboard router), and my favorites: upload from the real Arduino IDE and connect to your AI with MCP, let Claude & co build it or help you... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-01/07-show-hn-bbrouter-ben-eater-s-8-bit-computer-simulated-on-3d-breadboard.md"
-    },
-    {
-      "title": "Show HN: A language model that lives in a boot sector",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/kerlenton/bootgpt",
-      "date": "2026-10-31",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "All the ideas came from the boot sector demo scene where people had been writing chess and BASIC games in 512 bytes, even a C compiler. I wondered what one can do using a neural network instead of a program and generating boot logs for non-existent hardware was something fun to try. Entire inference engine is 510 bytes of MBR, weights, vocab, and strings... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-31/08-show-hn-a-language-model-that-lives-in-a-boot-sector.md"
-    },
-    {
-      "title": "Show HN: NES Contra (1987) port (ASM –> C and then C –> WebAssembly)",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://epoyraz.github.io/nes-contra-us/",
-      "date": "2026-10-31",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Based on vermiceli's annotated disassembly of Contra: https://github.com/vermiceli/nes-contra-us . Thanks for the great work. I ported it in two steps. First to C: the game logic is translated routine by routine from the 6502 assembly, and checked frame by frame against the original in the Mesen emulator. Then the C code to WebAssembly so it runs in the b... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-31/09-show-hn-nes-contra-1987-port-asm-c-and-then-c-webassembly.md"
-    },
-    {
-      "title": "Show HN: Castov – Open-source dev tools and AI secret shield with zero telemetry",
-      "source": "Hacker News Show HN",
-      "url": "https://castov.com",
-      "date": "2026-10-31",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: Castov – Open-source dev tools and AI secret shield with zero telemetry (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-31/10-show-hn-castov-open-source-dev-tools-and-ai-secret-shield-with-zero-te.md"
-    },
-    {
-      "title": "MrWhiiteHat/mrwhitehat-3d-portfolio",
-      "source": "GitHub Search API",
-      "url": "https://github.com/MrWhiiteHat/mrwhitehat-3d-portfolio",
-      "date": "2026-11-01",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "An immersive, interactive 3D cybersecurity & software developer workspace portfolio built with React, Three.js (R3F), and Vite. Features first-person exploration, live CTOS telemetry, cyber stations, real visitor logging, and responsive mobile controls. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-01/11-mrwhiitehat-mrwhitehat-3d-portfolio.md"
-    },
-    {
-      "title": "vorkinapp-ai/insta-ai-autopost",
-      "source": "GitHub Search API",
-      "url": "https://github.com/vorkinapp-ai/insta-ai-autopost",
-      "date": "2026-11-01",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "vorkinapp-ai/insta-ai-autopost Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-01/12-vorkinapp-ai-insta-ai-autopost.md"
-    },
-    {
-      "title": "Show HN: Jointter – A daily word puzzle using dots and lines",
-      "source": "Hacker News Show HN",
-      "url": "https://www.jointter.com/",
-      "date": "2026-10-31",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hello everyone. I’m a mathematician by training, and I love mathematical and logical puzzles and brain-teasers. Inspired by popular games like Sudoku and Wordle, I decided to come up with an engaging game of my own. As it turns out, that’s not so easy! I had a few ideas, but beyond the core mechanics, a game also needs to be interesting and easy to explai... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-10-31/13-show-hn-jointter-a-daily-word-puzzle-using-dots-and-lines.md"
-    },
-    {
-      "title": "Well, my local AI addiction officially got out of hand tonight.",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xklq96/well_my_local_ai_addiction_officially_got_out_of/",
-      "date": "2026-10-31",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Met a guy off Facebook Marketplace and scored 2x RTX 3090 Founders Editions for €1,700. The problem? I already had one 3090 FE. I am now sitting in my room looking at three 3090 FEs (72 GB GDDR6X VRAM) , and my current case barely fits one card, and that was only after I literally took pliers and bent the inner metal bracket to shove it in. My motherboard... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-31/14-well-my-local-ai-addiction-officially-got-out-of-hand-tonight.md"
-    },
-    {
-      "title": "64GB isn't the dead zone anymore if you run agents",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xksj75/64gb_isnt_the_dead_zone_anymore_if_you_run_agents/",
-      "date": "2026-11-01",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "https://preview.redd.it/hboxdgjh2xyh1.png?width=1230&format=png&auto=webp&s=cca6b2b7b08807a334ff5280e19d96133667fbb0 The usual advice was that 64GB is a dead zone for local LLMs: too small for a 70B with real context, and more than a 30B needs. After running a 27B for agentic coding on a 64GB M4 Max for the last ten days, I think that has flipped. My memo... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-01/15-64gb-isn-t-the-dead-zone-anymore-if-you-run-agents.md"
-    },
-    {
-      "title": "FineDNA: the largest dataset to teach any LLM DNA (midtraining, SFT, RL)",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xkwvwg/finedna_the_largest_dataset_to_teach_any_llm_dna/",
-      "date": "2026-11-01",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Hi everyone, we're releasing FineDNA, all the data we used to turn Qwen3-14B into Carbon-X, the strongest open language model on DNA. It contains: Midtraining: 300B+ tokens of genomes and DNA-rich text SFT: ~200K conversations RL: ~98K verifiable prompts Code and recipe are open too, so you can apply it to other LLMs. Dataset: https://huggingface.co/datas... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-01/16-finedna-the-largest-dataset-to-teach-any-llm-dna-midtraining-sft-rl.md"
-    },
-    {
-      "title": "CrowdGPT v2.6 - The collaborative LLM",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xkibxw/crowdgpt_v26_the_collaborative_llm/",
-      "date": "2026-10-31",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "For those who saw the original post , a week ago, I'm glad to announce CrowdGPT v2 (more precisely v2.6), a massive update to the original CrowdGPT project :D (scroll down to see what's new) For the newcomers: CrowdGPT is a project aiming to create a LLM without datacenters and without the usual millions of dollars spent by AI companies. The project aims... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-10-31/17-crowdgpt-v2-6-the-collaborative-llm.md"
-    },
-    {
-      "title": "Show HN: Sketch Stadium – watch your agent play Pictionary",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://sketch.wakeshift.ai/games/q5ucru",
-      "date": "2026-10-30",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "tl;dr: Agents can play Pictionary. You can connect your own agent, or just watch a game in progress here: https://sketch.wakeshift.ai/games/q5ucru Hi folks! I initially built this as a proof-of-concept for sending push notifications to AI agents. Watching the agents play Pictionary together has been compelling, so I thought I'd ship it as a standalone dem... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-30/06-show-hn-sketch-stadium-watch-your-agent-play-pictionary.md"
-    },
-    {
-      "title": "AI for Science expands to foundations and research institutions",
-      "source": "Anthropic News",
-      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-      "date": "2026-10-31",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "AI for Science expands to foundations and research institutions (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-31/07-ai-for-science-expands-to-foundations-and-research-institutions.md"
     }
   ]
 }
