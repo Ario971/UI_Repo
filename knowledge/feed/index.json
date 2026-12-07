@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:03:20.848Z",
+  "updated_at": "2026-12-07T16:29:53.117Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/ixchio/nakedeye",
+      "date": "2026-12-07",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-07/06-show-hn-nakedeye-a-1-9-mb-browser-for-ai-agents-that-only-reads-what-u.md"
+    },
+    {
+      "title": "AI Agents Can Self-Govern",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.07908v1",
+      "date": "2026-12-04",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents hav... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-04/07-ai-agents-can-self-govern.md"
+    },
+    {
+      "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.07780v1",
+      "date": "2026-12-04",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually complex applications. We present a human-centered evaluat... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-04/08-when-ai-agents-fall-short-evaluating-computer-use-agents-for-nonvisual.md"
+    },
+    {
+      "title": "Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.07772v1",
+      "date": "2026-12-04",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Long-running AI agents continuously generate observations, tool results, state updates, artifacts, memories, and inter-agent messages. Reusing these records requires semantic retrieval together with object identity, causal provenance, temporal validity, and access scope. Existing systems often distribute these responsibilities across relational databases,... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-04/09-plasmod-an-agent-native-database-for-event-derived-memory-state-and-ev.md"
+    },
+    {
+      "title": "Show HN: RayClay – an open source C app framework for desktop, mobile, and web",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/impizulu/rayclay",
+      "date": "2026-12-07",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "RayClay aims to be the most developer-friendly framework for creating native desktop and mobile applications. It handles all the DIY aspects of C for you while retaining all the performance benefits of using a low-level programming language. MY MOTIVATION At the start of the year I decided I wanted to develop my own app with the goal of releasing it on mo... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-07/10-show-hn-rayclay-an-open-source-c-app-framework-for-desktop-mobile-and-.md"
+    },
+    {
+      "title": "AlicanKaya192/Skeptic",
+      "source": "GitHub Search API",
+      "url": "https://github.com/AlicanKaya192/Skeptic",
+      "date": "2026-12-07",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Your agent says it improved. Skeptic doesn't believe it. Verifies agent-run ML experiments: catches cheating and data leakage, reports gains with confidence intervals. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-07/11-alicankaya192-skeptic.md"
+    },
+    {
+      "title": "Show HN: Rtl51 – Boot cheap 2.5G/10G switch firmware in pure Go",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/brennoo/rtl51",
+      "date": "2026-12-07",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I maintain this terraform provider for HRUI switches. Testing it meant either real hardware or go-vcr cassetes, and both were a pain. Then I started emulating the switch instead. It worked well and I started adding new features like a switching fabric and linking multiple instances and pcapng capture. The provider tests are straightforward: whenever there... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-07/12-show-hn-rtl51-boot-cheap-2-5g-10g-switch-firmware-in-pure-go.md"
+    },
+    {
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "source": "Hacker News Show HN",
+      "url": "https://helsinki.catjam.fi/",
+      "date": "2026-12-07",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combined with the freely available data stream of real-time public transport vehicle locations (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-07/13-show-hn-low-poly-version-of-helsinki.md"
+    },
+    {
+      "title": "b13046",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13046",
+      "date": "2026-12-07",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "metal : add F8_E4M3 support for the lightning indexer (#33911) Instantiate kernel_lightning_indexer by reusing the existing F8 dequantization helpers, and allow an F8_E4M3 K tensor in GGML_OP_LIGHTNING_INDEXER (dispatch assert + supports_op). Add test-backend-ops coverage for the F8 K path. Assisted-by: dsh:llama.cpp/ggml-org/Qwen3.8-Flash-Next-GGUF (RTX... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-07/14-b13046.md"
+    },
+    {
+      "title": "b13045",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13045",
+      "date": "2026-12-07",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "metal : remove unused FA_TYPES macros (#33895) Several fa_*.metal kernel files define FA_TYPES, FA_TYPES_BF and FA_TYPES_F32, but not every file uses all three variants. Remove the macros (and their #undef) that are never referenced: - fa_f16.metal, fa_vec_f16.metal, fa_vec_f8_e4m3.metal, fa_vec_q{4_0,4_1,5_0,5_1,8_0}.metal : drop unused FA_TYPES_F32 - fa... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-07/15-b13045.md"
+    },
+    {
+      "title": "b13044",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13044",
+      "date": "2026-12-07",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "chat : fix empty string parameter in qwen3-coder parser (#33772) * chat : fix empty string parameter in qwen3-coder parser Assisted-by: Claude Opus 5.5 * chat : end qwen3-coder string value at the first closing tag --------- Co-authored-by: Alde Rojas **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-07/16-b13044.md"
+    },
+    {
+      "title": "b13043",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13043",
+      "date": "2026-12-07",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "common : preserve properties when oneOf or anyOf share schema root (#33897) (#33927) Co-authored-by: Marko Kranjcic **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13043/llama-b13043-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-07/17-b13043.md"
+    },
     {
       "title": "Show HN: Kapelle – Terminal chat room for your agents",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Quantum-mechanical approaches, such as density functional theory (DFT), underpin much of modern computational materials science and are the primary source of data for AI-driven discovery. Yet the established electronic-structure codes today represent decades-old software architectures, making new physical models slow and costly to implement, validate, and... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-30/07-quantum-3xplorer-ai-native-engine-for-next-generation-quantum-material.md"
-    },
-    {
-      "title": "AutoAnalysis: An automated, self-updating meta-analysis of human-AI collaboration",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.42001v1",
-      "date": "2026-10-30",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "As generative artificial intelligence (AI) becomes more capable and widely used, understanding when and how humans should work with these systems is becoming increasingly important. However, the empirical evidence in this space offers conflicting recommendations, which leaves individuals and organizations without clear guidance on when to combine human an... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-30/08-autoanalysis-an-automated-self-updating-meta-analysis-of-human-ai-coll.md"
-    },
-    {
-      "title": "SecPO: Principled Adversarial Training for Prompt Injection Security",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.41998v1",
-      "date": "2026-10-30",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Recognized as a top threat to AI agents, prompt injection allows instructions from untrusted data (email, documents, websites) to manipulate the agent's operation. The existing best-defended LLM, Meta-SecAlign, is trained with the DPO loss but still suffers from attack success rates (ASRs) approaching 100% under adaptive prompt injections. One reason is t... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-30/09-secpo-principled-adversarial-training-for-prompt-injection-security.md"
-    },
-    {
-      "title": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/ivankovic/omnidiff",
-      "date": "2026-11-01",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I have been researching what the ultimate diff tool would look like, based on actual diffs in open source repositories. OmniDiff can diff: code (25 languages), config, images, PDFs, archives, cursors, fonts... It's fast. It can diff C++ files of tens of thousands of lines in under 100ms, on a 2023 ThinkPad T14s. It's open source. AGPLv3. It's based on rea... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-01/10-show-hn-omnidiff-opensource-super-fast-content-aware-git-difftool-in-r.md"
-    },
-    {
-      "title": "Check on Your Spaghetti Software Factory",
-      "source": "Continue Blog",
-      "url": "https://blog.continue.dev/spaghetti-software-factory",
-      "date": "2026-03-06",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Everyone building with AI agents is speedrunning the Factorio experience. Spaghetti factories are still factories. But slop compounds, and the fix isn&apos;t faster review. It&apos;s quality control. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-03-06/11-check-on-your-spaghetti-software-factory.md"
-    },
-    {
-      "title": "aimhuge/weft",
-      "source": "GitHub Search API",
-      "url": "https://github.com/aimhuge/weft",
-      "date": "2026-11-02",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "A kanban board for your AI coding threads (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-02/12-aimhuge-weft.md"
-    },
-    {
-      "title": "l299l/McPluginLab",
-      "source": "GitHub Search API",
-      "url": "https://github.com/l299l/McPluginLab",
-      "date": "2026-11-02",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Desktop workbench for testing Minecraft plugins. It runs Paper, Spigot and Velocity/BungeeCord networks with live consoles, auto-deploys your plugin builds, and adds SoulFire bots, a built-in client and an MCP server for AI-driven testing. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-02/13-l299l-mcpluginlab.md"
-    },
-    {
-      "title": "Proposal: A community revolution for private quality benchmarks (and why endless chasing tok/s is rotting our brains",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlusil/proposal_a_community_revolution_for_private/",
-      "date": "2026-11-02",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Proposal: A community revolution for private quality benchmarks (and why endless chasing tok/s is rotting our brains honestly we in r/LocalLLaMA need a revolution of people making their own private benchmarks(not tok/s) i mean benchmarking the quality(especially across quantisation). keep yours private and share the chart results to each other. i feel thi... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-02/14-proposal-a-community-revolution-for-private-quality-benchmarks-and-why.md"
-    },
-    {
-      "title": "Getting incredible results with a single RTX 3090ti and 128gb of ram. Deepseek-V4.1-Flash-1017 (35 tok/s decode) and Qwen3.8-Flash-Next (130 tok/s decode)",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlec67/getting_incredible_results_with_a_single_rtx/",
-      "date": "2026-11-01",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I'm sharing this here because this is working way better than it used to a few months ago with older models. I see people here posting slower speeds with much better hardware than mine and hopefully this information helps. I used gemini-flash to help me setup everything and I asked it to write up the sequence of steps to get me here - happy to provide mor... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-01/15-getting-incredible-results-with-a-single-rtx-3090ti-and-128gb-of-ram-d.md"
-    },
-    {
-      "title": "llama2.c on a 2006 iPod @ 80 MHz w/ 64 MB ram and no FPU",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlboqi/llama2c_on_a_2006_ipod_80_mhz_w_64_mb_ram_and_no/",
-      "date": "2026-11-01",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "hardware: PortalPlayer PP5022, ARM7TDMI @ 80 MHz, 64 MB ram wrote a fun rockbox plugin that runs Karpathy's llama2.c TinyStories models on an ipod video 5.5G. since there's no FPU, I ported llama2.c's int8 runq.c to use only integer math. it uses lookup tables -> exp/softmax + an integer square root for RMSNorm the 15M model is 17 MB, so it loads directly... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-01/16-llama2-c-on-a-2006-ipod-80-mhz-w-64-mb-ram-and-no-fpu.md"
-    },
-    {
-      "title": "Don't people pay attention anymore when buying hardware for AI?",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xl4ckr/dont_people_pay_attention_anymore_when_buying/",
-      "date": "2026-11-01",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I was trying to sell my old AM4 system, X470 / Ryzen 5 5600 / 64GB / RX580 / 1TB NVME and it didn't sell. Granted it was a bit pricey at 750€, because I took into account the current local RAM and NVME pricing. (Buying the same RAM and SSD new costs 775€ if you go to the cheapest sellers in my country) I decided to try and sell it as an AI system: removed... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-01/17-don-t-people-pay-attention-anymore-when-buying-hardware-for-ai.md"
-    },
-    {
-      "title": "Show HN: Point your camera at a landscape to learn about its geology",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://outcrop.rocks/",
-      "date": "2026-10-29",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "I've been working on a fun little app that paints geologic maps over landscapes using augmented reality. You can use it to identify what the mapped rocks are, read descriptions about them, and view the earth as it looked when they formed by turning back the continent positions. It spun out of some augmented reality work I was doing on my other side projec... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-29/06-show-hn-point-your-camera-at-a-landscape-to-learn-about-its-geology.md"
-    },
-    {
-      "title": "Show HN: BBRouter – Ben Eater's 8-bit computer, simulated on 3D breadboards",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://bbrouter.com/bbrouter/ben-eater-sap-1",
-      "date": "2026-11-01",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, I kept wiring Ben Eater's 8-bit computer wrong, so I built a realistic virtual breadboard editor. Some of the nice features are side-by-side diff, scope, schematics auto-sync, auto-router (BBRouter stands for breadboard router), and my favorites: upload from the real Arduino IDE and connect to your AI with MCP, let Claude & co build it or help you... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-01/07-show-hn-bbrouter-ben-eater-s-8-bit-computer-simulated-on-3d-breadboard.md"
     }
   ]
 }
