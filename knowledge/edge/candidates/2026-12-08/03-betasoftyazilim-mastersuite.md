@@ -1,0 +1,282 @@
+---
+id: "betasoftyazilim/mastersuite"
+name: "betasoftyazilim/mastersuite"
+url: "https://github.com/betasoftyazilim/mastersuite"
+date: "2026-12-08"
+source: "awesome-llm-agents"
+category: "awesome_lists"
+kind: "mcp_server"
+compatibility: 94
+momentum: 45
+risk: 40
+integration_effort: 52
+expected_gain: 79
+composite: 69
+replacement_target: ""
+related_articles: [{"title":"Show HN: Appstore for your AI (that also checks for malware)","date":"2026-11-29","topic":"AI agents","similarity":0.259,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-29/07-show-hn-appstore-for-your-ai-that-also-checks-for-malware.md"},{"title":"Show HN: Mimzie, an agent-neutral alternative to the Claude Suite/Claude Cowork","date":"2026-11-11","topic":"AI agents","similarity":0.254,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-11/09-show-hn-mimzie-an-agent-neutral-alternative-to-the-claude-suite-claude.md"},{"title":"Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn","date":"2026-11-27","topic":"AI agents","similarity":0.23,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-27/09-show-hn-open-sourced-code-mode-to-cut-60-of-my-rust-agent-s-token-burn.md"}]
+pros: ["Recently updated (2026-12-08)","MIT license","GitHub Actions/CI detected","README mentions tests or validation"]
+cons: ["README mentions credentials or API tokens","May require elevated privileges"]
+readme_quality: 100
+has_ci: true
+has_tests: true
+setup_steps_count: 4
+dependency_files: [{"name":"package.json","summary":"deps none; scripts test, validate, catalog, version:check, bom"}]
+install_commands: ["git clone https://github.com/betasoftyazilim/mastersuite.git","git clone https://github.com/betasoftyazilim/mastersuite.git ~/.claude/plugins/master-suite","git clone https://github.com/betasoftyazilim/mastersuite.git ~/.gemini/config/plugins/master-suite","git clone https://github.com/betasoftyazilim/mastersuite.git ~/.cursor/plugins/master-suite","git clone https://github.com/betasoftyazilim/mastersuite.git ~/.codeium/windsurf/plugins/master-suite","git clone https://github.com/betasoftyazilim/mastersuite.git ~/.codex/plugins/master-suite"]
+risk_flags: ["README mentions credentials or API tokens","May require elevated privileges"]
+status: "new"
+---
+
+# betasoftyazilim/mastersuite
+
+Minimum-token AI coding plugin (Antigravity, Claude Code, Cursor, Codex): 63 MCP tools, -80% LITE mode, OWASP 2025, SEO & self-learning memory.
+
+URL: https://github.com/betasoftyazilim/mastersuite
+
+## Why it matters
+You saved an article on 2026-11-29 about AI agents; this candidate overlaps with "Show HN: Appstore for your AI (that also checks for malware)" and may turn that reading into a practical workflow improvement.
+
+## Pros
++ Recently updated (2026-12-08)
++ MIT license
++ GitHub Actions/CI detected
++ README mentions tests or validation
+
+## Cons
+- README mentions credentials or API tokens
+- May require elevated privileges
+
+## Repository Inspection
+README quality: 100/100
+CI detected: yes
+Tests mentioned: yes
+Setup steps estimate: 4
+
+Dependency files:
+- package.json: deps none; scripts test, validate, catalog, version:check, bom
+
+Install commands found:
+- git clone https://github.com/betasoftyazilim/mastersuite.git
+- git clone https://github.com/betasoftyazilim/mastersuite.git ~/.claude/plugins/master-suite
+- git clone https://github.com/betasoftyazilim/mastersuite.git ~/.gemini/config/plugins/master-suite
+- git clone https://github.com/betasoftyazilim/mastersuite.git ~/.cursor/plugins/master-suite
+- git clone https://github.com/betasoftyazilim/mastersuite.git ~/.codeium/windsurf/plugins/master-suite
+- git clone https://github.com/betasoftyazilim/mastersuite.git ~/.codex/plugins/master-suite
+
+Risk flags:
+- README mentions credentials or API tokens
+- May require elevated privileges
+
+## Install
+Nothing runs automatically. Review the upstream README before running any install command.
+
+## README
+# Master Suite — Minimum-Token Engineering, UI/UX, SEO & Security Plugin
+
+[![Master Suite CI](https://github.com/betasoftyazilim/mastersuite/actions/workflows/ci.yml/badge.svg)](https://github.com/betasoftyazilim/mastersuite/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/betasoftyazilim/mastersuite?style=flat)](https://github.com/betasoftyazilim/mastersuite/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/betasoftyazilim/mastersuite?style=flat)](https://github.com/betasoftyazilim/mastersuite/network/members)
+[![GitHub last commit](https://img.shields.io/github/last-commit/betasoftyazilim/mastersuite?style=flat)](https://github.com/betasoftyazilim/mastersuite/commits/main)
+[![GitHub release](https://img.shields.io/github/v/release/betasoftyazilim/mastersuite?style=flat)](https://github.com/betasoftyazilim/mastersuite/releases)
+
+**Verified:** 290 assertions, 0 failed, 0 skipped (Windows & Ubuntu CI)
+
+**AI Validation:** Independently tested with [Gemini](tests/geminitest.md) & [Claude](tests/claudetest.md) — AI review log: [Evaluations](tests/evaluations.md) (97–98/100)
+
+**Benchmark:** [`benchmark-overhead.test.js`](tools/tests/benchmark-overhead.test.js) → 70 tools (27,505 chars) → 10 tools (4,842 chars) = **-82.4% schema overhead**
+
+**Latest Release:** [`CHANGELOG.md`](./CHANGELOG.md) (automated releases via [`release.yml`](./.github/workflows/release.yml)) — **70 MCP tools**, `MASTER_SUITE_LITE=1` (`-82.4%`), 6-domain symmetric `skills/` + `rules/` + `agents/` architecture, standalone `mcp/` hub (12 MCP folders), **36 specialized agents** (`PM -> Coder -> Tester -> Security Expert` + `skill-manager`), and built-in `llm-evals` + `e2e` suites.
+
+Multi-platform engineering plugin (Antigravity, Claude Code, Cursor, Windsurf, Codex) providing **70 MCP tools**, token-optimized progressive disclosure, automated quality/security gates, live browser testing, and cross-project self-learning memory.
+
+### 1-Minute Quick Start & Working Example
+
+```bash
+git clone https://github.com/betasoftyazilim/mastersuite.git
+cd mastersuite
+node tools/validate.js orchestration        # SONUÇ: PASS=5 FAIL=0
+node tools/tests/llm-evals/run_evals.js     # llm-evals: PASS=6 FAIL=0
+node tools/tests/e2e/smoke.e2e.js           # e2e-smoke: PASS (tools=70)
+node tools/tests/benchmark-overhead.test.js
+# MEASURE LITE_REDUCTION: 70 tools (27505 chars) -> 10 tools (4842 chars), -82.4%
+```
+
+---
+
+## Core Capabilities
+
+- **Token Optimization:**
+  - `MASTER_SUITE_MAX_CHARS=4000` (default output cap with automatic spill-to-file).
+  - `MAX_RULES_CHARS=4500` one-time per-domain rule injection via `tools/hook.js`.
+  - Lazy discovery meta-tools (`tool_search`, `tool_exec`) and optional `MASTER_SUITE_LITE=1` mode (10 core tools, **-82.4%** schema payload reduction: 27,505 → 4,842 chars).
+- **Live Browser & UI/UX Engineering:**
+  - `vercel-labs/agent-browser` integration (`agent_browser_open`, `agent_browser_snapshot` with `@e1`/`@e2` refs, `agent_browser_smoke` for 375px/1280px overflow, broken images & console errors).
+  - Microsoft **Playwright MCP** (`@playwright/mcp`) bundled in `.mcp.json` for accessibility-tree E2E browser workflows.
+  - `design_dna_extract(url)` for palette, font, radius, and CSS variable extraction.
+  - `audit_ui` (`ui.js`): Bootstrap 5 grid lint, WCAG 2.2 AA contrast/focus, AI-cliché humanness check, and **Zero Inline CSS/JS + Semantic HTML5** enforcement (`style=""`, `<style>`, `on*=`, inline `<script>`).
+- **SEO, Schema.org & PageSpeed (`pagespeed.web.dev`):**
+  - `audit_seo` (`seo.js`): 14 KB initial-payload budget, Meta/Canonical, Open Graph & Twitter Cards, JSON-LD `@graph` validation (with 2025–2026 deprecated type warnings), `vitals`, `geo`, and live PageSpeed Insights v5 API (`psi.js`).
+- **OWASP Top 10:2025 & SAST Security:**
+  - `rules/code/security.md` (OWASP 2025 A01–A10, Project CodeGuard, Supply Chain A03, Fail-Closed A10).
+  - `audit_security` & `scan_code` + `run_linters` (`gitleaks`, `trivy`, `phpstan`, `php-cs-fixer`, `composer-audit`, `biome`, `htmlhint`, `ruff`, `sqlfluff`, `clippy`, `actionlint`, `hadolint`, `shellcheck`).
+  - Instant `PostToolUse` hook (`hook.js`) for BOM removal, syntax checking, secret leak detection, and prompt-injection scanning.
+- **Developer Power Tools, Ecosystem MCP & Self-Improving Memory:**
+  - `ast_grep_search` (`@ast-grep/cli`), `repomix_pack` (`repomix`), `context7_docs` (live library docs), `skills_discover` (`skills.sh`), `rea_run` (`morluto/rea` reverse engineering CLI).
+  - Built-in ecosystem MCP tools ([`tools/mcp/integrations_tools.js`](./tools/mcp/integrations_tools.js)): `db_query` (read-only SQLite/MySQL/PostgreSQL/Supabase/MongoDB), `web_search` (Brave Search/Tavily/DuckDuckGo), `github_ops` (GitHub REST v3), `workspace_ops` (Slack & Notion), `cloud_ops` (Cloudflare v4 & AWS CLI), `openrouter_route` (OpenRouter multi-LLM).
+  - Hybrid memory (`record_lesson` & `recall_lessons`): **Global lessons** (`~/.master-suite/lessons.json`) + **Project lessons** (`.master-suite/lessons.json`) with **project-first recall priority**, plus continuous QA feedback (`skills/qa/bug-reports/feedback-queue.md` → `skill-manager`).
+
+---
+
+## Symmetric 6-Domain Architecture (`skills/`, `rules/`, `agents/`) + `mcp/`
+
+All capabilities are organized into 6 symmetric domain hubs loaded progressively via `route_task` ([`schema/orchestration.json`](./schema/orchestration.json)) and [`skills/skills_manifest.md`](./skills/skills_manifest.md) (full auto-generated rules, agents & least-privilege MCP matrix: [`CATALOG.md`](./CATALOG.md)):
+
+- **`code/`** — Languages (`php`, `python`, `typescript`, `net`, `rust`, `go`, `polyglot`), `html/` (Semantic HTML5, Bootstrap 5.3, `seo/` 5 folders, `premium-web-art-director`), `mobile/`, `frontend/` (React/Next/Vue/Angular), `frameworks/` (Laravel/Django/Rails), `backend/`, `api/` (REST/GraphQL), `debugging/`, `security/`, `testing/`, `quality/` (Clean Code & SOLID).
+- **`content/`** — `copywriting/`, `technical-docs/`, `anti-ai-slop/`.
+- **`design/`** — `art-direction/`, `design-systems/`, `anti-slop/`, `motion-micro/`, `ux-a11y/`, `critique-polish/`, `hallmark/`, `ui-ux/`.
+- **`devops/`** — `architecture/`, `docker-k8s/`, `git-guardrails/`, `observability/`, `performance/`, `release/`, `standards.md` (+ `rules/devops/`: Docker, K8s, Terraform, AWS, GitHub Actions, GitLab CI).
+- **`project-manager/`** — 4-stage pipeline (`PM -> Coder -> Tester -> Security Expert`), `suite.md`, `permissions.md`, `handoff/`, `self-improvement/`.
+- **`qa/`** — `discipline/`, `protocols/`, `meta/`, `ai-reliability/`, `verification-before-completion/`, `bug-reports/` (`TEMPLATE.md`, `feedback-queue.md` → `skill-manager`).
+- **`mcp/` (Standalone Root Hub — 12 MCP folders):** `agent-browser/`, `ast-grep/`, `brave-search/`, `cloudflare-aws/`, `context7/`, `database/`, `github/`, `openrouter/`, `playwright-mcp/`, `rea/`, `repomix/`, `slack-notion/`.
+- **36 Specialized Agents (`agents/`):**
+  - `project-manager/` (5): `project-manager`, `technical-project-manager`, `software-project-manager`, `web-project-manager`, `skill-manager`
+  - `code/` (8): `developer`, `backend-developer`, `frontend-developer`, `dotnet-architect`, `mobile-engineer`, `rust-engineer` (unified 4-mode), `security-expert`, `seo-expert`
+  - `design/` (6): `ui-ux-designer`, `graphic-designer`, `product-designer`, `software-designer`, `application-designer`, `ui-ux-reviewer`
+  - `content/` (4): `content-manager`, `content-strategist`, `content-writer`, `writer`
+  - `qa/` (8): `qa-engineer`, `software-tester`, `ux-researcher`, `ui-tester`, `seo-auditor`, `zero-error-verifier`, `polyglot-code-reviewer`, `reliability-reviewer`
+  - `devops/` (5): `devops-engineer`, `architecture-reviewer`, `observability-engineer`, `performance-engineer`, `release-engineer`
+
+---
+
+## Directory Structure
+
+```text
+master-suite/
+├── .claude-plugin/plugin.json   Plugin manifest (name: master-suite)
+├── .mcp.json                    Local MCP server config (tools/mcp_server.js)
+├── agents/                      36 specialized agents in 6 domain folders (code, content, design, devops, project-manager, qa)
+├── skills/                      6 symmetric skill hubs + skills_manifest.md (incl. qa/bug-reports/)
+├── rules/                       core.md + AGENTS.md + 44 domain rules in 5 folders (code, design, devops, project-manager, qa)
+├── mcp/                         12 standalone MCP integration skill folders
+├── schema/                      orchestration.json, design-system.json & domain schemas
+├── hooks/hooks.json             SessionStart memory + PostToolUse quality/BOM/security gates
+├── companents/                  Local shared runtime bins (bin/), package caches (cache/), and libs (libs/)
+└── tools/                       mcp_server.js (70 tools), CLI auditors, and tests/ (unit, mcp, llm-evals/, e2e/)
+```
+
+---
+
+## Installation
+
+### 1. Clone for Your AI Coding Assistant
+Pick the command matching your environment:
+
+- **Claude Code:**
+  ```bash
+  git clone https://github.com/betasoftyazilim/mastersuite.git ~/.claude/plugins/master-suite
+  ```
+- **Antigravity / Gemini:**
+  ```bash
+  git clone https://github.com/betasoftyazilim/mastersuite.git ~/.gemini/config/plugins/master-suite
+  ```
+- **Cursor:**
+  ```bash
+  git clone https://github.com/betasoftyazilim/mastersuite.git ~/.cursor/plugins/master-suite
+  ```
+- **Windsurf:**
+  ```bash
+  git clone https://github.com/betasoftyazilim/mastersuite.git ~/.codeium/windsurf/plugins/master-suite
+  ```
+- **Codex CLI / Generic:**
+  ```bash
+  git clone https://github.com/betasoftyazilim/mastersuite.git ~/.codex/plugins/master-suite
+  ```
+
+### 2. Auto-Configure MCP (`install.js`)
+Run `node install.js` inside the cloned folder to automatically register `master-suite` in Antigravity (`~/.gemini/config/mcp_config.json`), or print the JSON snippet for Cursor / Windsurf / Codex:
+```bash
+node install.js          # Auto-registers Antigravity
+node install.js --print  # Prints JSON config for any MCP client
+```
+
+### 3. Manual MCP Config (`mcp_config.json` / `.mcp.json`)
+Add to your client's MCP configuration (replace `<PLUGIN_DIR>` with the cloned path):
+```json
+{
+  "mcpServers": {
+    "master-suite": {
+      "command": "node",
+      "args": ["<PLUGIN_DIR>/tools/mcp_server.js"],
+      "env": {
+        "MASTER_SUITE_MAX_CHARS": "4000"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest", "--headless"]
+    }
+  }
+}
+```
+*(Optional: add `"MASTER_SUITE_LITE": "1"` for minimal 10-tool startup with `tool_search` + `tool_exec`.)*
+
+### 4. Claude Code Local Marketplace (Alternative)
+```bash
+claude plugin marketplace add ~/.claude/plugins
+claude plugin install master-suite@local-marketplace
+```
+
+### 5. Install Optional CLI Power Tools
+```bash
+npm install -g agent-browser repomix @ast-grep/cli @biomejs/biome htmlhint skills
+pip install ruff sqlfluff
+```
+*(Optional on Windows via `winget`: `Gitleaks.Gitleaks`, `AquaSecurity.Trivy`, `BurntSushi.ripgrep.MSVC`, `Gyan.FFmpeg.Essentials`.)*
+
+---
+
+## Verification, Benchmarks & Adversarial Security
+
+All claims are continuously verified on **Ubuntu & Windows** via [`.github/workflows/ci.yml`](./.github/workflows/ci.yml) (**290 assertions, 0 failed, 0 skipped**):
+
+- **Claim Verification (`tools/tests/benchmark-overhead.test.js` — Scenario B):**
+  - `MASTER_SUITE_LITE=1` reduces MCP `tools/list` schema payload from **70 tools (27,505 chars)** to **10 core tools (4,842 chars)** (**-82.4%**) while preserving full tool discovery/execution via `tool_search` and `tool_exec`.
+  - Cross-session memory (`record_lesson` → `recall_lessons`) and compact `SessionStart` hook injection are verified in isolated sessions.
+- **Adversarial & Sandbox Tests (`tools/tests/benchmark-overhead.test.js` & `tools/tests/mcp.test.js` — Scenario C):**
+  - **Shell Command Guard (Heuristic, not OS-level isolation):** Blocks **42/42** destructive commands, **10/10** chained/encoded evasion payloads (`powershell -enc`, `cmd /c rd /s /q`, `sudo rm -rf`, `Format-Volume`), and out-of-root paths in `shell_run` commands (with default `cwd` enforced via `resolvePath`).
+  - **Filesystem Boundary Protection (`MASTER_SUITE_ALLOWED_ROOTS`):** Resolves canonical paths to block `..` traversal, null-byte (`\0`) injections, **6/6** NTFS `junction` escapes across `fs_*`/`shell_run`/`project_status`, and cloud metadata SSRF (`169.254.169.254`, IPv6 link-local).
+- **Transparent A/B & Platform Reports:**
+  - [`tests/README.md`](./tests/README.md) — Full test matrix & reproduction commands
+  - [`tests/geminitest.md`](./tests/geminitest.md) — Gemini / Antigravity full verification (**283 PASS, 0 FAIL, 0 SKIP**)
+  - [`tests/claudetest.md`](./tests/claudetest.md) — Transparent Claude Code A/B benchmarks (`t1–t10`, including raw JSON data and unvarnished fixed-overhead findings)
+  - [`tests/evaluations.md`](./tests/evaluations.md) — Independent AI repository evaluation log (**97–98 / 100**)
+
+```bash
+node --test tools/tests/hygiene.test.js tools/tests/design.test.js tools/tests/premium-routing.test.js tools/tests/uiux.test.js tools/tests/benchmark-overhead.test.js tools/tests/security-adversarial.test.js
+node tools/tests/llm-evals/run_evals.js
+node tools/tests/e2e/smoke.e2e.js
+node tools/tests/skill-routing-regression.js
+node tools/tests/audits.test.js
+node tools/tests/mcp.test.js
+node tools/healthcheck.js
+node tools/reliability.js
+node tools/skill-quality.js
+node tools/bump_version.js --check
+node tools/validate.js orchestration
+node tools/bom.js tools rules agents README.md package.json
+```
+
+---
+
+## Recent Releases
+
+Full history: [`CHANGELOG.md`](./CHANGELOG.md).
+
+- **2026-12 — Architecture & Ecosystem Maturity:** Symmetric 6-domain `skills/` + `rules/` + `agents/` layout, standalone `mcp/` hub (12 folders), 7 new MCP tools (`rea_run`, `db_query`, `web_search`, `github_ops`, `workspace_ops`, `cloud_ops`, `openrouter_route` → **70 MCP tools**, **-82.4%** LITE mode), 21 new framework/DevOps/QA/SOLID rules, 36 specialized agents (`PM -> Coder -> Tester -> Security Expert` + `skill-manager`), `tools/tests/llm-evals/` + `tools/tests/e2e/`, auto-generated [`CATALOG.md`](./CATALOG.md), MCP doc-tool cross-validation (`orch.mcp.sync`), rate-limit/retry/audit/prompt-injection guards, and real transcript-based [`tools/token_telemetry.js`](./tools/token_telemetry.js).
+
+---
+
+## License
+
+This project is licensed under the **MIT License** — see [`LICENSE`](./LICENSE) for full terms. Commercial, enterprise, and personal use are permitted with attribution.
+

@@ -1,0 +1,12 @@
+---
+title: "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust"
+source: "Hacker News Top + Show HN"
+url: "https://github.com/gitkb/meta"
+date: "2026-12-03"
+topic: "AI agents"
+type: "article"
+read: false
+summary: "We re-wrote my 15 year old tool for treating many repos like a monorepo for the agentic age, in rust. Open source and MIT. `meta` is built around leveraging the simplest possible patterns through composition. A parent repo's .meta.yaml file defines child repo folders and git uris. That's it. gitignore the children, and you now have scoped repos in a repea... (Local summary fallback used.)"
+---
+
+We re-wrote my 15 year old tool for treating many repos like a monorepo for the agentic age, in rust. Open source and MIT. `meta` is built around leveraging the simplest possible patterns through composition. A parent repo's .meta.yaml file defines child repo folders and git uris. That's it. gitignore the children, and you now have scoped repos in a repeatable structure. Add --recursive and --all flags, and now you have the ability to manage graphs of repos as if they were a monorepo but with per-repo permissions, per-repo ci and deployment concerns, no platform or language idiosyncrasies, etc. We use it daily on a graph of ~110 nested repos in our architecture. `meta -A project list` prints the repo graph, `meta -A exec -- ...` runs commands across them in parallel, and `meta git worktree` creates isolated worktree sets for just the repos a feature touches: - meta git clone <some top level repo uri> // clones your root parent, and then clones all children - meta -A git status // do a git status on all repos in the graph - meta -A git pull // do a git pull on all repos in the graph - meta git worktree create feat-auth --repo libs/core --repo services/api --repo apps/web // create a worktree set with just the repos a feature needs - meta git worktree remove feat-auth // nuke the whole thing when done We've found frontier models make use of this naturally, spin up small worktree sets for cross-repo changes without colliding with each other or cloning all 110 repos. We keep our canonical graph of repos all on main, and spin up dozens of agents working in meta git worktree subgraphs out of a common .worktrees folder in the root. At its core, meta is really a plugin system, so `meta git` is just one thing it can do across a large codebase. Feedback for improvement is very welcome!

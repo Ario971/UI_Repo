@@ -1,0 +1,217 @@
+---
+id: "akilin/agents"
+name: "akilin/agents"
+url: "https://github.com/akilin/agents"
+date: "2026-12-08"
+source: "awesome-claude-code"
+category: "awesome_lists"
+kind: "claude_skill"
+compatibility: 89
+momentum: 45
+risk: 40
+integration_effort: 32
+expected_gain: 87
+composite: 72
+replacement_target: ""
+related_articles: [{"title":"Krishnacore/memdusa","date":"2026-11-22","topic":"AI agents","similarity":0.291,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-22/06-krishnacore-memdusa.md"},{"title":"Show HN: Fleetlayer – Framework for running many AI agents on multiple machines","date":"2026-11-28","topic":"AI agents","similarity":0.274,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-28/06-show-hn-fleetlayer-framework-for-running-many-ai-agents-on-multiple-ma.md"},{"title":"Show HN: Mimzie, an agent-neutral alternative to the Claude Suite/Claude Cowork","date":"2026-11-11","topic":"AI agents","similarity":0.274,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-11/09-show-hn-mimzie-an-agent-neutral-alternative-to-the-claude-suite-claude.md"}]
+pros: ["Recently updated (2026-12-08)","MIT license","GitHub Actions/CI detected","README mentions tests or validation"]
+cons: ["No clear install command found in README","README includes remote script execution pattern","README mentions credentials or API tokens","Repository description is sparse"]
+readme_quality: 85
+has_ci: true
+has_tests: true
+setup_steps_count: 1
+dependency_files: []
+install_commands: []
+risk_flags: ["README includes remote script execution pattern","README mentions credentials or API tokens"]
+status: "new"
+---
+
+# akilin/agents
+
+
+
+URL: https://github.com/akilin/agents
+
+## Why it matters
+You saved an article on 2026-11-22 about AI agents; this candidate overlaps with "Krishnacore/memdusa" and may turn that reading into a practical workflow improvement.
+
+## Pros
++ Recently updated (2026-12-08)
++ MIT license
++ GitHub Actions/CI detected
++ README mentions tests or validation
+
+## Cons
+- No clear install command found in README
+- README includes remote script execution pattern
+- README mentions credentials or API tokens
+- Repository description is sparse
+
+## Repository Inspection
+README quality: 85/100
+CI detected: yes
+Tests mentioned: yes
+Setup steps estimate: 1
+
+Dependency files:
+- none detected
+
+Install commands found:
+- none detected
+
+Risk flags:
+- README includes remote script execution pattern
+- README mentions credentials or API tokens
+
+## Install
+Nothing runs automatically. Review the upstream README before running any install command.
+
+## README
+# agents
+
+My personal skills and instructions for coding agents (Claude Code and GitHub Copilot), packaged with [APM](https://github.com/microsoft/apm) (Agent Package Manager).
+
+Most of these are tailored to my preferred project layout and conventions, especially the .NET ones. They are not simple drop-in rules for any codebase.
+
+## Quick start
+
+Add an `apm.yml` to your project (or add these lines to an existing one):
+
+```yaml
+name: my-project
+version: 0.0.0
+targets: [claude, copilot]   # agents to deploy to; drop the one you don't use
+dependencies:
+  apm:
+    # General skills: /grilling, /handoff, /ask-questions
+    - akilin/agents/packs/general
+    # Engineering workflow skills: specs, tickets, TDD, review and more, plus code comment, TDD, redesign and communication style rules
+    - akilin/agents/packs/engineering
+    # .NET conventions: 4 .NET instructions and a testing skill, plus the code comment and TDD rules
+    - akilin/agents/packs/dotnet
+```
+
+Then run `apm install`. Anything in the [catalog](#catalog) can also be installed on its own by its path.
+
+## Usage
+
+Install APM:
+
+```sh
+curl -sSL https://aka.ms/apm-unix | sh      # macOS / Linux
+brew install apm                            # macOS with Homebrew
+irm https://aka.ms/apm-windows | iex        # Windows (PowerShell)
+```
+
+Common commands:
+
+```sh
+apm install akilin/agents/packs/dotnet   # add one dependency and record it in apm.yml
+apm install                              # install everything listed in apm.yml
+apm outdated                             # check for newer versions
+apm update                               # update to them
+apm prune                                # remove packages no longer listed in apm.yml
+```
+
+Dependencies follow `main`. The exact commit is recorded in `apm.lock.yaml`, but `apm update` pulls whatever is on `main` at the time. To stay on a known version, pin a commit: `akilin/agents/packs/dotnet#<sha>`.
+
+See the [APM docs](https://microsoft.github.io/apm/) for everything else.
+
+## Catalog
+
+**Skills** are procedures the agent follows when a task calls for them, or when you invoke them as `/name`. **Instructions** are rules that apply automatically to files matching their glob.
+
+### general pack
+
+`akilin/agents/packs/general` installs all of the items below. Most if not all are adapted from [Matt Pocock's skills](#credits).
+
+| Name | Type | What it does | Install path |
+|---|---|---|---|
+| `grilling` | skill | Run `/grilling <plan>` to be interviewed in rounds of questions, each with a recommended answer, until the plan or design holds up. The agent also reaches for it when you ask to be grilled. | `akilin/agents/skills/general/grilling` |
+| `handoff` | skill | Run `/handoff` to compact the current conversation into a handoff document for another agent to pick up. | `akilin/agents/skills/general/handoff` |
+| `ask-questions` | skill | Run `/ask-questions` to be asked about everything in the session waiting on you, in rounds of questions with recommended answers, until each has an answer. | `akilin/agents/skills/general/ask-questions` |
+
+### engineering pack
+
+`akilin/agents/packs/engineering` installs all of the items below. Most if not all are adapted from [Matt Pocock's skills](#credits).
+
+> [!NOTE]
+> Run `/setup-akilin-skills` once per repo before using the other skills in this pack. It configures the issue tracker (GitHub or local files) and the domain doc layout they rely on.
+>
+> In .NET repos that use the Microsoft.Testing.Platform runner, it also writes a `test.sh` at the repo root and tells agents to run tests through it instead of `dotnet test`: a short command, no output on success and trimmed output on failure. In .NET repos with one solution file at the root, it also writes a `format.sh` that the `apply-coding-taste` style pass runs before and after applying the style preferences: it applies the repo's `.editorconfig` and reports what's left to fix by hand, so style rules stay out of the implementing agent's loop.
+>
+> Re-run the skill to refresh these scripts after an update.
+
+**Skills** (install path: `akilin/agents/skills/engineering/<name>`)
+
+| Name | What it does |
+|---|---|
+| `setup-akilin-skills` | Run `/setup-akilin-skills` to configure the repo's issue tracker and domain doc layout for this pack, and to add a token-efficient `test.sh` test runner and a `format.sh` formatter to .NET repos. |
+| `grill-with-docs` | Run `/grill-with-docs` to be interviewed about a plan or design, writing ADRs and glossary entries as you go. Runs `grilling` and `domain-modeling` together, so it needs the general pack too. |
+| `wayfinder` | Run `/wayfinder <idea>` to plan work too big for one session as a map of decision tickets on the issue tracker, then `/wayfinder <map>` to resolve them, usually one per session, until the way is clear. It plans and does not build. Uses `grilling`, so it needs the general pack too. |
+| `domain-modeling` | Builds and sharpens the domain model: codebase terminology, `GLOSSARY.md` and ADRs. |
+| `codebase-design` | Shared vocabulary for designing deep modules: interfaces, seams, testability. |
+| `create-design-system` | Run `/create-design-system <screenshots>` to derive design tokens and component primitives from screenshots, shown as a style guide page. |
+| `prototype` | Builds a throwaway prototype to answer a design question about logic or UI. |
+| `research` | Investigates a question against primary sources and saves the findings as Markdown in the repo. |
+| `to-spec` | Run `/to-spec` to turn the current conversation into a spec on the issue tracker. |
+| `to-tickets` | Run `/to-tickets` to break a plan or spec into tracer-bullet tickets with blocking edges. |
+| `implement` | Run `/implement` to implement a piece of work from a spec or set of tickets. When done, it runs `apply-coding-taste`, then `code-review`, fixes the findings, and runs `apply-coding-taste` again over the fixes. |
+| `implement-spec` | Run `/implement-spec` to implement the output of `/to-spec` and `/to-tickets`. When all tickets are done, it runs `apply-coding-taste`, then `code-review`, fixes the findings, and runs `apply-coding-taste` again over the fixes. If the run uses a PR, it then updates the PR body, comments the review reports and marks the PR ready. |
+| `reproduce-bug` | Run `/reproduce-bug <report>` to turn a bug report in any format into a minimal failing test. A UI bug starts with a Playwright CLI script that reproduces it in the browser (`repro-<name>.sh`). An API bug starts with an integration test. From there it drills down to the lowest level that still fails. It doesn't fix the bug or install tools. Written for React and ASP.NET apps. UI bugs need [Playwright CLI](https://playwright.dev/agent-cli/introduction), and use its `playwright-cli` skill if it is installed. Install that skill with `playwright-cli install --skills`, not APM, so it matches the CLI version. |
+| `tdd` | Test-driven development for features and bug fixes: a red → green loop with the failing test first, at seams agreed with you. Refactoring is left to review. |
+| `apply-coding-taste` | Applies my personal preferences to changed code and commits the result. First it applies design practices (e.g. validated options and verifying dependencies at startup in ASP.NET; rich entities, `UnreachableException` for states only a bug can cause and the static Serilog `Log` in C#; parameterized raw SQL in EF Core; the simplest state that works in React; semantic color tokens and sufficient contrast in UI code) and checks that the tests still pass. Then it applies the style preferences and, in repos with `format.sh`, the `.editorconfig`. `implement` and `implement-spec` run it before `code-review`, so preferences never come up in review, and again over the review fixes. |
+| `code-review` | Reviews changes since a commit, branch or tag, including uncommitted work, against the repo's coding standards, a baseline of Fowler code smells and the originating spec. It only reports findings and changes no code. |
+| `retro` | Run `/retro` to hold a retrospective on a coding session. |
+
+**Instructions** (install path: `akilin/agents/instructions/engineering/<name>.instructions.md`)
+
+| Name | Applies to | What it covers |
+|---|---|---|
+| `code-comments` | `**` (every file) | When to write a code comment: almost never, and only for a "why" the code cannot express. No doc comments outside a published library's public API. |
+| `tdd` | `**` (every file) | TDD by default for features and bug fixes: a failing test first, a regression test for a bug. Lists the exceptions, such as prototypes, refactors and changes with no logic to test. |
+| `redesign-from-first-principles` | `**` (every file) | Build a new requirement into the design as if it had been there from the start, instead of bolting it on. Carries the change through every reference, and delivers the redesign incrementally. Adapted from [pstack](#credits). |
+| `communication-style` | `**` (every file) | Responses in Simplified Technical English (ASD-STE100): active voice, one idea per sentence, common words. "-ing" verbs only for progress notes such as "Checking that it compiles", not to join clauses. Still says what is uncertain or not verified. |
+
+### dotnet pack
+
+`akilin/agents/packs/dotnet` installs all of the items below.
+
+> [!NOTE]
+> This pack assumes my own conventions: central package management via `Directory.Packages.props` in multi-project solutions, shared settings in `Directory.Build.props`, a `$(RepoRoot)` MSBuild property for project references, NodaTime for dates and times (BCL types at library boundaries), EF Core with `ClientNoAction` as the default delete behaviour, and xUnit, Moq and FluentAssertions-style assertions for tests.
+
+**Skills** (install path: `akilin/agents/skills/dotnet/<name>`)
+
+| Name | What it does |
+|---|---|
+| `dotnet-testing` | Writes and reviews .NET unit and integration tests: test level selection, naming, file structure, test doubles, test data and assertions. |
+
+**Instructions** (install path: `akilin/agents/instructions/dotnet/<name>.instructions.md`)
+
+| Name | Applies to | What it covers |
+|---|---|---|
+| `dotnet-aspnet` | `**/*.cs` | API endpoints accept and return DTOs, never entities. `record` types for DTOs. |
+| `dotnet-csharp` | `**/*.cs` | NodaTime types for dates and times by default; BCL types where a library requires them. |
+| `dotnet-csproj` | `**/*.{csproj,props}` | Central package management for multi-project solutions, `Directory.Build.props`, `$(RepoRoot)` references. |
+| `dotnet-efcore` | `**/*.cs` | Entity configuration via `IEntityTypeConfiguration<T>` classes instead of attributes. Explicit `Cascade`/`SetNull` over a `ClientNoAction` default. |
+
+The pack also installs the [`code-comments` and `tdd`](#engineering-pack) instructions from the engineering pack.
+
+### Standalone skills
+
+These are not part of any pack. Install them by path.
+
+| Name | What it does | Install path |
+|---|---|---|
+| `jira` | Loads a Jira ticket (fields, comments, linked items, attachments) or lists current-sprint tickets assigned to you or unassigned, via the Atlassian CLI (`acli`). Triggers when you name a ticket key such as `PROJ-123`; it is not a `/` command. Needs `acli` installed and logged in. | `akilin/agents/skills/misc/jira` |
+
+## Credits
+
+Most if not all of the skills in the `general` and `engineering` packs are adapted from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT). Go explore that repo; it's well worth it. Matt's skills are small, sharp and easy to edit. Each targets a real way agents go wrong (misread requirements, no feedback loop, a slowly rotting codebase) without burying you in process, and you stay in control throughout.
+
+Some of the instructions/skills are adapted from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (MIT). It's another one well worth exploring, especially its principles: short rules, one idea each. They push agents to go deep first and write less, but better, code.
+
+## License
+
+[MIT](LICENCE). Skills and instructions adapted from elsewhere keep their original license; see [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
+

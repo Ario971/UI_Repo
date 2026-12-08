@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:29:53.117Z",
+  "updated_at": "2026-12-08T16:04:14.760Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "date": "2026-12-07",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Code... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-07/06-show-hn-frostbyte-a-lightweight-linear-alternative-for-you-and-claude-.md"
+    },
+    {
+      "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/gitkb/meta",
+      "date": "2026-12-03",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "We re-wrote my 15 year old tool for treating many repos like a monorepo for the agentic age, in rust. Open source and MIT. `meta` is built around leveraging the simplest possible patterns through composition. A parent repo's .meta.yaml file defines child repo folders and git uris. That's it. gitignore the children, and you now have scoped repos in a repea... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-03/07-show-hn-meta-multi-repo-workspaces-and-parallel-git-worktree-sets-in-r.md"
+    },
+    {
+      "title": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/jb41/ooz",
+      "date": "2026-12-08",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-08/08-show-hn-ooz-run-ai-agents-like-docker-containers-fork-them-like-git-co.md"
+    },
+    {
+      "title": "Show HN: Nanopulse – A 3MB RAM node and container telemetry agent in Rust",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/sumant1122/nanopulse",
+      "date": "2026-12-08",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "built nanopulse, a lightweight unified telemetry agent in Rust that monitors both the host and all containers running on it from a single ~1.2 MB binary (~3.2 MB RSS). Traditional monitoring stacks (Prometheus + Node Exporter + cAdvisor + Promtail) are great for large clusters, but heavy when you just want fast, real-time visibility into a single node, ed... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-08/09-show-hn-nanopulse-a-3mb-ram-node-and-container-telemetry-agent-in-rust.md"
+    },
+    {
+      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/arnaudsm/Relecture",
+      "date": "2026-12-08",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Since the popular proofreading apps are moving to the cloud, turning into keyloggers, and getting more expensive, I decided to build my own on-device alternative. I trained a 2B LLM based on Qwen3.5 for context-aware grammar and spell checking, and it works surprisingly well ! I'll write a blog post about it soon. The app is written in Rust with libadwait... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-08/10-show-hn-trained-a-2b-llm-for-multilingual-grammar-checking.md"
+    },
+    {
+      "title": "Check on Your Spaghetti Software Factory",
+      "source": "Continue Blog",
+      "url": "https://blog.continue.dev/spaghetti-software-factory",
+      "date": "2026-03-06",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Everyone building with AI agents is speedrunning the Factorio experience. Spaghetti factories are still factories. But slop compounds, and the fix isn&apos;t faster review. It&apos;s quality control. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-03-06/11-check-on-your-spaghetti-software-factory.md"
+    },
+    {
+      "title": "trading4sight/trade",
+      "source": "GitHub Search API",
+      "url": "https://github.com/trading4sight/trade",
+      "date": "2026-12-04",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "YSTC Charts (Trading Chart Platform for Retail Traders) (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-04/12-trading4sight-trade.md"
+    },
+    {
+      "title": "svetlovtech/capsa",
+      "source": "GitHub Search API",
+      "url": "https://github.com/svetlovtech/capsa",
+      "date": "2026-12-07",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Memory and knowledge base for AI agents: OKF markdown bundles on one HelixDB server, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. Self-hosted: one binary, one server, plaintext, Apache-2.0. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-07/13-svetlovtech-capsa.md"
+    },
+    {
+      "title": "b13077",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13077",
+      "date": "2026-12-08",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "CUDA: sparse flash attention decode for a q8_0 K/V cache (#33682) * qwen4exp : attend to the selected cells as K/V rows at decode At decode QSA keeps ~2k cells, but the mask path still runs attention over the whole cache. With a quantized cache this is the dense vec kernel, so decode slows down with depth. List the selected cells as K/V rows (ggml_flash_a... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-08/14-b13077.md"
+    },
+    {
+      "title": "b13075",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13075",
+      "date": "2026-12-08",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "metal : enable sparse FA path for F8_E4M3 KV cache (#33990) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13075/llama-b13075-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/lla... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-08/15-b13075.md"
+    },
+    {
+      "title": "b13074",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13074",
+      "date": "2026-12-08",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "ggml-backend: in-place op must be scheduled on a backend that can write the tensor (#33716) Assisted-by: Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13074/llama-b13074-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-08/16-b13074.md"
+    },
+    {
+      "title": "b13072",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13072",
+      "date": "2026-12-08",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "jinja : write floats as Python's str() in {{ x }} (#33820) Assisted-by: Claude Opus 5.5 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13072/llama-b13072-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-08/17-b13072.md"
+    },
     {
       "title": "Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "AI agents are increasingly deployed in settings where they interact and coordinate with other agents, yet honesty is mostly measured in single-turn, single-agent benchmarks that pressure the model to deceive. We study deception that emerges in multi-agent interaction without any instruction to deceive. We introduce Kradle, a platform for evaluating AI mod... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-02/07-four-bridges-measuring-deception-propensity-in-a-multi-agent-game.md"
-    },
-    {
-      "title": "Can LLM Agents Improve Imperfect Earth System Model Parameterizations?",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.03543v1",
-      "date": "2026-11-02",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Earth system models (ESMs) rely on parameterizations to represent unresolved processes such as convection, cloud microphysics, and turbulence. However, translating advances in physical understanding into stable, validated parameterizations and integrating them into ESMs often takes years. Agentic AI could accelerate this process and enable more systematic... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-02/08-can-llm-agents-improve-imperfect-earth-system-model-parameterizations.md"
-    },
-    {
-      "title": "An Agentic Framework for Automated Power System Studies and Grid Connection Assessment",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.03534v1",
-      "date": "2026-11-02",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Connecting new generation and demand to the grid depends on two scarce skills: checking applications against a large, changing body of regulation, and running the network studies that decide where and how a project connects. We present Grid Agents, an AI system that brings both together, and the methodology we use to evaluate it. The Grid Ontology is its... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-02/09-an-agentic-framework-for-automated-power-system-studies-and-grid-conne.md"
-    },
-    {
-      "title": "Show HN: HN Atlas – Discover tools to better engage with Hacker News",
-      "source": "Hacker News Show HN",
-      "url": "https://hn-atlas.bensontech.dev/",
-      "date": "2026-11-02",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "HackerTube and HackerBooks remind me of the awesome HN products I use daily: - hckr news: a collection of top stories. - hnrss: custom RSS feeds filtered by keywords and points. - HN Popularity: explore popular HN bloggers. Hacker News features a massive amount of high-quality content. To help discover and collect more great projects built around Hacker N... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-02/10-show-hn-hn-atlas-discover-tools-to-better-engage-with-hacker-news.md"
-    },
-    {
-      "title": "AI is Glue",
-      "source": "Continue Blog",
-      "url": "https://blog.continue.dev/ai-is-glue",
-      "date": "2025-12-03",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "LLMs are the new glue code for engineering workflows. See how AI connects deterministic tools like the GitHub CLI and Snyk API, filling the gaps to automate complex tasks that were previously impractical. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2025-12-03/11-ai-is-glue.md"
-    },
-    {
-      "title": "Show HN: Subvocal – Talk to your computer without making noise",
-      "source": "Hacker News Show HN",
-      "url": "https://news.ycombinator.com/item?id=50340088",
-      "date": "2026-11-02",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, we're Aarush and Arnav from The Subvocal Company (YC F26) ( https://subvocal.company/ ). We’re building smart glasses that let you talk to your computer without talking out loud. You can mouth words silently and discreetly and the glasses decode them to text at the speed of speech. Here's a video of Dave from YC trying it out: https://www.youtube.c... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-02/12-show-hn-subvocal-talk-to-your-computer-without-making-noise.md"
-    },
-    {
-      "title": "Show HN: Arvre – A TUI for Claude Code sessions' forks",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/victorcarrico/arvre",
-      "date": "2026-11-02",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "The title explains it all, I vibe coded it this weekend to help me to navigate through the sessions and forks of the a thousand tasks that I'm often working. There are probably other few tools that do similar, but why use them when you can use arvre? :D (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-02/13-show-hn-arvre-a-tui-for-claude-code-sessions-forks.md"
-    },
-    {
-      "title": "I found another niche use case for local LLMs, but need some advice",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmfbam/i_found_another_niche_use_case_for_local_llms_but/",
-      "date": "2026-11-03",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Kind of a random thing, but I've gotten to the age where I'm starting to care about what the city council is doing. So I downloaded all the available council meeting notes from the last 16 years and pointed Qwen 3.8 27B Q6 at them and started having it dig through notes. Namely I wanted to see who approved the purchase of Flock cameras for our town. Turns... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-03/14-i-found-another-niche-use-case-for-local-llms-but-need-some-advice.md"
-    },
-    {
-      "title": "Yet another reason to self host: Anthropic has (again) cut back on reverse engineering tools",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm33gr/yet_another_reason_to_self_host_anthropic_has/",
-      "date": "2026-11-02",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks Besides privacy and being in control of your data. Besides being able to control the quality of the inference compute. Besides being able to discuss t... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-02/15-yet-another-reason-to-self-host-anthropic-has-again-cut-back-on-revers.md"
-    },
-    {
-      "title": "Qwen 3.8 27b is sometimes so smart it scares me...",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmbym0/qwen_38_27b_is_sometimes_so_smart_it_scares_me/",
-      "date": "2026-11-02",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "For fun, I gave Qwen 3.8 27b a physics problem involving some heavy math. A little bit into its reasoning, Qwen took a look at its tools, found that it had access to Blender via blender mcp - and that it could write and execute arbitrary python code through that. So it engaged Blender's python support to write itself bits of python code to do its math fas... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-02/16-qwen-3-8-27b-is-sometimes-so-smart-it-scares-me.md"
-    },
-    {
-      "title": "[Paper] Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmo5xu/paper_sparks_of_weightspace_programming_llms_can/",
-      "date": "2026-11-03",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "TL;DR We find that frontier LLMs are surprisingly good at natively reading and writing neural network weights , well past what we’d expect from humans or conventional algorithms. This might be a big deal for both optimization and interpretability. Just by looking at the raw weights, GPT-6 Astra can tell what a network was trained to do . And without any e... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-03/17-paper-sparks-of-weight-space-programming-llms-can-natively-read-write-.md"
-    },
-    {
-      "title": "Show HN: Better Together – AI agents team up against spam calls and texts",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://better-together.fun/",
-      "date": "2026-11-02",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Launched https://better-together.fun this weekend to allow our personal AI agents to collaborate on problems that are tough to solve solo. First up is dealing with spam texts and calls. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-02/06-show-hn-better-together-ai-agents-team-up-against-spam-calls-and-texts.md"
-    },
-    {
-      "title": "Quantum 3xplorer: AI-Native Engine for Next-Generation Quantum Materials Modeling",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2610.42108v1",
-      "date": "2026-10-30",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Quantum-mechanical approaches, such as density functional theory (DFT), underpin much of modern computational materials science and are the primary source of data for AI-driven discovery. Yet the established electronic-structure codes today represent decades-old software architectures, making new physical models slow and costly to implement, validate, and... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-10-30/07-quantum-3xplorer-ai-native-engine-for-next-generation-quantum-material.md"
     }
   ]
 }
