@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:04:14.760Z",
+  "updated_at": "2026-12-09T18:34:01.006Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: TabUI – Embeddable guitar tablature renderer and editor",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://nik-idc.github.io/tabui/demo",
+      "date": "2026-12-09",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN! I'm Nik. I want to share a guitar tab editor I built. It is open-source and framework-agnostic. I wrote it in TypeScript with zero dependencies. You can try out the demo here - https://nik-idc.github.io/tabui/demo . GitHub - https://github.com/nik-idc/tabui . The feature set is fairly standard for a tablature editor and the workflow is intentionall... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-09/06-show-hn-tabui-embeddable-guitar-tablature-renderer-and-editor.md"
+    },
+    {
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/riseandignite/minimail",
+      "date": "2026-12-08",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source. How I use it: 1. All my Gmail accounts sit in one inbox 2. From time to time I ask Claude or Codex to read, dr... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-08/07-show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents.md"
+    },
+    {
+      "title": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://comemor.tech/",
+      "date": "2026-12-09",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "We all know how much we now rely on AI coding agents such as Claude Code, Cursor, Codex, Antigravity, etc. But AI agents have limited context memory, and it is stored in a single session. Coding agents burn tokens and time re-reading logs, retrying commands and re-investigating the same build and dependency errors across sessions in the same repo or worki... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-09/08-show-hn-comemor-stop-coding-agents-from-re-debugging-the-same-repo-err.md"
+    },
+    {
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.13673v1",
+      "date": "2026-12-08",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-08/09-measuring-how-ai-agents-persuade-and-negotiate-outcome-grounded-proces.md"
+    },
+    {
+      "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+      "source": "Hacker News Show HN",
+      "url": "https://news.ycombinator.com/item?id=50779728",
+      "date": "2026-12-06",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "My taxonomy: cooperative environments comprise 3 first class citizens - Documents, Data and Code. The glue code to service immutable Docs (text, media) was replaced with introduction of HTTP/HTML by Sir Tim. Mutable Data for multi-user environments are still challenging because synced transactions are not trivial. Many low-no-code platforms cater some way... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-06/10-show-hn-agora-the-project-explorer-2-5d-3d-civ-style.md"
+    },
+    {
+      "title": "AI is Glue",
+      "source": "Continue Blog",
+      "url": "https://blog.continue.dev/ai-is-glue",
+      "date": "2025-12-03",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "LLMs are the new glue code for engineering workflows. See how AI connects deterministic tools like the GitHub CLI and Snyk API, filling the gaps to automate complex tasks that were previously impractical. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2025-12-03/11-ai-is-glue.md"
+    },
+    {
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "source": "Hacker News Show HN",
+      "url": "https://shahidhussain.com/projects/platen-reader/",
+      "date": "2026-12-02",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I’m a nerd, avid reader, occasional author. I created Platen Reader, a reading app for iOS and Mac. I created it because when I open an ebook, I just want it to open. I don’t want it to start Apple Books, sync to iCloud and try to sell me stuff. VLC is my spirit animal. Quick summary: - Includes a Read Aloud function with a natural voice so you don’t have... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-02/12-show-hn-platen-reader-a-free-and-oss-epub-reader-for-ios-and-mac.md"
+    },
+    {
+      "title": "modelwarden/modelwarden-ce",
+      "source": "GitHub Search API",
+      "url": "https://github.com/modelwarden/modelwarden-ce",
+      "date": "2026-12-05",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Headless local safety proxy for AI coding agents — shell/Python AST inspection, BYO judge, and FIPS 203 ML-KEM-768 post-quantum TLS (Community Edition) (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-05/13-modelwarden-modelwarden-ce.md"
+    },
+    {
+      "title": "SyzygyResearch/Majorana-1 Image-Text-to-Text • Updated about 17 hours ago • 901 • 197",
+      "source": "Hugging Face Trending Models",
+      "url": "https://huggingface.co/SyzygyResearch/Majorana-1",
+      "date": "2026-12-09",
+      "topic": "Local LLMs",
+      "type": "paper",
+      "read": false,
+      "summary": "SyzygyResearch/Majorana-1 Image-Text-to-Text • Updated about 17 hours ago • 901 • 197 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-09/14-syzygyresearch-majorana-1-image-text-to-text-updated-about-17-hours-ag.md"
+    },
+    {
+      "title": "b13104",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13104",
+      "date": "2026-12-09",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan: handle misaligned tensors in rope and rope fusion (#33234) * vulkan: handle misaligned tensors in rope and rope fusion rms_norm_mul_rope fusion requires mul operand to have contiguous rows. Enable rms_norm_mul_rope fusion for mrope/imrope. Helps qwen models a tiny bit. tg128 on an RTX 5090: Qwen3.6-35B-A3B +0.6%, Qwen3.5-35B-A3B +0.5% (10 full-att... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-09/15-b13104.md"
+    },
+    {
+      "title": "b13101",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13101",
+      "date": "2026-12-09",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "server: thin out old context checkpoints by the min-step spacing (#34101) The min-step spacing was only applied once a slot held n_ctx_checkpoints checkpoints, so every user message kept one. On hybrid models a long agent conversation then holds 20 to 24 recurrent states, and only a few conversations fit in the prompt cache. Keep the checkpoints of the cu... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-09/16-b13101.md"
+    },
+    {
+      "title": "b13099",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13099",
+      "date": "2026-12-09",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "argmax : fix returning -1 on all-neg-inf rows (metal, cuda, webgpu) (#33974) * metal : fix argmax returning -1 on all-neg-inf rows Allow each thread with larg =' scan never recorded -INFINITY elements, and threads that visited no column kept a (-1e9, -1) pair that won the reduction against recorded (-inf, col) pairs. Record the first visited element even... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-09/17-b13099.md"
+    },
     {
       "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "For a decade, progress in artificial intelligence has been measured by how much a machine can do on its own. Large foundation models now write code and run multistep tasks, and personal agents act on a person's behalf. Yet people still forget what they once knew, miss what they are not looking at, fail to find the right words, and face hard choices withou... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-03/07-from-autonomous-agents-to-cognitive-symbionts-toward-ai-augmented-huma.md"
-    },
-    {
-      "title": "Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.05275v1",
-      "date": "2026-11-03",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Artificial general intelligence (AGI) requires a method that can understand, generate, reason, and act across diverse domains and modalities. Rather than relying on a single model to master every capability, a promising path toward AGI now is to orchestrate a heterogeneous ecosystem of specialized models, tools, and policies (candidates) into a unified AI... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-03/08-route-anything-a-study-of-model-and-policy-routing-for-general-purpose.md"
-    },
-    {
-      "title": "Modelling lock-in of AI adoption through skill erosion",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.04886v1",
-      "date": "2026-11-03",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Generative AI can improve immediate performance but may erode the human skills required for future work. We study a model in which individuals tend to imitate successful peers, while their independent skills grow with practice and erode with reliance on AI. Because each agent's skill reflects their history, non-users and AI users develop different skill d... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-03/09-modelling-lock-in-of-ai-adoption-through-skill-erosion.md"
-    },
-    {
-      "title": "Show HN: Kairos – Open-source risk and fraud decisioning platform",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/finic-ai/kairos",
-      "date": "2026-11-03",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN, Ayan here from Finic. We’re launching Kairos, an open source alternative to Sift, Sardine, and other real-time fraud decisioning platforms. Kairos addresses two of the biggest problems facing traditional decisioning tools: a lack of labeled data to train on and dealing with fraudsters that are constantly changing their tactics. 1. Traditional frau... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-03/10-show-hn-kairos-open-source-risk-and-fraud-decisioning-platform.md"
-    },
-    {
-      "title": "Show HN: Lets1UP, birthday/party game kits that run on your TV",
-      "source": "Hacker News Show HN",
-      "url": "https://lets1up.com/",
-      "date": "2026-11-04",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN parents out there, I started making party kits for my kids birthday parties and get togethers and wanted to share it with other device-less families out there. Ironically, its a web-app to use your TV to facilitate device-less team building and face-to-face time. I've ran the games at our home a couple of times and its been a success, hence the mor... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-04/11-show-hn-lets1up-birthday-party-game-kits-that-run-on-your-tv.md"
-    },
-    {
-      "title": "Show HN: Pauseless – Free silence/filler-word remover from videos, on-browser",
-      "source": "Hacker News Show HN",
-      "url": "https://tahaygun.github.io/pauseless/",
-      "date": "2026-11-04",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I have been using some third part tools for the purpose of cutting out the silences and filler words from my amateur podcasts and wanted to give it a shot myself to build one that works on the browser. Ad-free, install-free and account-free version. And here is the result. It works completely on browser and has zero backend api connections. Everything sta... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-04/12-show-hn-pauseless-free-silence-filler-word-remover-from-videos-on-brow.md"
-    },
-    {
-      "title": "mr-varun/Varsha-php-Dev-Server",
-      "source": "GitHub Search API",
-      "url": "https://github.com/mr-varun/Varsha-php-Dev-Server",
-      "date": "2026-11-04",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "mr-varun/Varsha-php-Dev-Server Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-04/13-mr-varun-varsha-php-dev-server.md"
-    },
-    {
-      "title": "We’re the product team at Reflection, the lab behind Beam — Ask Us Anything!",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmwryg/were_the_product_team_at_reflection_the_lab/",
-      "date": "2026-11-03",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "https://preview.redd.it/aia08e347fzh1.png?width=1852&format=png&auto=webp&s=938615677062e82e35d8788a43ea9e98cd1277bc Hi r/LocalLLaMA 👋 We're the product team at Reflection. Earlier this month, we launched Beam , our first open-weight 501B model. We'd love to answer any questions folks might have for us about building with Beam. Who's here: - Sanyam Bhuta... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-03/14-we-re-the-product-team-at-reflection-the-lab-behind-beam-ask-us-anythi.md"
-    },
-    {
-      "title": "Using Strata IQ4 Qwen Flash to edit Qwen 3.5 0.6B weight based on MIT CSAIL",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xnjwte/using_strata_iq4_qwen_flash_to_edit_qwen_35_06b/",
-      "date": "2026-11-04",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "EDIT : NON COMPRESS GRAPH : https://n.uguu.se/ojTfpwwD.png Because why not. Preamble: DeepSeek Harness Creator Mode Strata IQ4 Qwen Flash Next 3090, Xeon E5, 96G (DDR4 2400 ECC, 3x32) \"Training Token\" 39.8M Context cache, 1.1M actual token. \"Time to traing\" 3h 12m Strata, 41 tok/s decode Qwen 0.6B Running fully on CPU on FP32 (old xeon dont have BF16) no... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-04/15-using-strata-iq4-qwen-flash-to-edit-qwen-3-5-0-6b-weight-based-on-mit-.md"
-    },
-    {
-      "title": "I tried MIT's \"weight-space programming\" on my own use case: Claude rewrote 8 neurons of Gemma 4 12B to change how it translates one Italian tense",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xn1gs9/i_tried_mits_weightspace_programming_on_my_own/",
-      "date": "2026-11-03",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Yesterday MIT CSAIL showed GPT-6 Astra editing the weights of a small model by hand. It changed a few neurons of Qwen3.5-0.8B, the model stopped looping on math problems, and its scores jumped. No training at all. I wanted to try the same thing on something closer to what I actually do with local models, which is translating into Italian. Gemma 4 has a ha... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-03/16-i-tried-mit-s-weight-space-programming-on-my-own-use-case-claude-rewro.md"
-    },
-    {
-      "title": "TinyWebUI - Lightweight Open WebUI alternative, just npx and go",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xnmre2/tinywebui_lightweight_open_webui_alternative_just/",
-      "date": "2026-11-04",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "While we cant quite match the feature set of Open WebUI, TinyWebUI can be installed with a simple npx command, \"npx tinywebui\". It comes with tinysearch and tinycontext preinstalled for fully local web search and memory, and can support multiple users with per user isolation. Also has other useful stuff like automations and a stats dashboard built in, and... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-04/17-tinywebui-lightweight-open-webui-alternative-just-npx-and-go.md"
-    },
-    {
-      "title": "Strategist: Evolving Reasoning with Agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.03618v1",
-      "date": "2026-11-02",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "A model is only half of an AI agent system. The other half is the inference strategy: the reasoning procedure that turns model calls into a response. Today that second half is written by hand, and the experience of building one strategy never carries to the next. We introduce Strategist, a meta-agent that evolves inference strategies across tasks. Each st... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-02/06-strategist-evolving-reasoning-with-agents.md"
-    },
-    {
-      "title": "Four Bridges: Measuring Deception Propensity in a Multi-Agent Game",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.03600v1",
-      "date": "2026-11-02",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "AI agents are increasingly deployed in settings where they interact and coordinate with other agents, yet honesty is mostly measured in single-turn, single-agent benchmarks that pressure the model to deceive. We study deception that emerges in multi-agent interaction without any instruction to deceive. We introduce Kradle, a platform for evaluating AI mod... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-02/07-four-bridges-measuring-deception-propensity-in-a-multi-agent-game.md"
     }
   ]
 }
