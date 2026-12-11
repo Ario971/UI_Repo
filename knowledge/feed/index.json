@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:25:09.368Z",
+  "updated_at": "2026-12-11T21:32:57.106Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,127 @@
     }
   ],
   "articles": [
+    {
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.17333v1",
+      "date": "2026-12-10",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the developm... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-10/06-mini-frontier-lab-can-agents-automate-ai-research-and-train-language-m.md"
+    },
+    {
+      "title": "How AI Agents Refactor, and How We Perceive It",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.17282v1",
+      "date": "2026-12-10",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workflows, there remains a limited understanding of how devel- opers articulate their refactoring needs when interacting with these... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-10/07-how-ai-agents-refactor-and-how-we-perceive-it.md"
+    },
+    {
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.17271v1",
+      "date": "2026-12-10",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To u... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-10/08-intervened-partial-replay-for-multi-turn-agent-trajectory-repair.md"
+    },
+    {
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.17181v1",
+      "date": "2026-12-10",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-10/09-3d-coding-foundations-representations-methods-benchmarks-and-applicati.md"
+    },
+    {
+      "title": "Show HN: Kavero Studio – Open-source design canvas where you own everything",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/Arnob1998/Kavero-Studio",
+      "date": "2026-12-11",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hey HN, Redwan here, While working on my previous startup working on social media and marketing took away a lot of time from our team. I built scrappy automation workflows which helped our company's LinkedIn page to over 2K followers with a 15% engagement rate - and this lead me to eventually create Kavero. Highlights: Canvas: compose designs with element... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-11/10-show-hn-kavero-studio-open-source-design-canvas-where-you-own-everythi.md"
+    },
+    {
+      "title": "Show HN: Binos – A SQL GUI for remote SQLite databases",
+      "source": "Hacker News Show HN",
+      "url": "https://binos.enzom.dev",
+      "date": "2026-12-11",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hello HN, This is a SQL GUI I created. I often use SQLite for my own software, but there did not seem to be a good GUI for SQLite that works for remote SQLite databases. Binos focuses on using your native browser tabs for window management. It provides URL addressability of databases, tables and queries. Tailscale is used to create a Tailscale private HTT... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-11/11-show-hn-binos-a-sql-gui-for-remote-sqlite-databases.md"
+    },
+    {
+      "title": "AI Slop Is a Process Problem, Not a People Problem",
+      "source": "Continue Blog",
+      "url": "https://blog.continue.dev/ai-slop-team-sport",
+      "date": "2026-02-27",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "CI/CD shifted blame from people to process. AI code quality needs the same shift: systematic checks, not individual vigilance. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-02-27/12-ai-slop-is-a-process-problem-not-a-people-problem.md"
+    },
+    {
+      "title": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
+      "source": "Hacker News Show HN",
+      "url": "https://news.ycombinator.com/item?id=50782864",
+      "date": "2026-12-06",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hi all, Clx 0.6.0 is out. It's an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries. The main highlight in 0.6.0 is that clx now pass the official Lua 5.5.1 test suite across Linux, macOS, and Windows. Website : https://samyeyo.github.io/clx Code and changelog: https://github.com/samyeyo/clx (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-06/13-show-hn-clx-0-6-lua-native-compiler-passes-lua-5-5-1-test-suite.md"
+    },
+    {
+      "title": "b13171",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
+      "date": "2026-12-11",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937) * vulkan : support LIGHTNING_INDEXER on devices without fp16 Assisted-by: Claude Opus 5.5 * vulkan : compute the exact lightning indexer shared memory size Assisted-by: Claude Opus 5.5 * vulkan : use FLOAT16 and FLOAT_TYPEV4 in the lightning indexer shader Assisted-by: Claude Opus 5.5 * v... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-11/14-b13171.md"
+    },
+    {
+      "title": "b13170",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13170",
+      "date": "2026-12-11",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "rpc : do not run custom ops on the server (#34302) The op params of a custom op are client pointers: a function and its userdata, or the id string of an internal op. The server called the backend supports_op on them, and the CPU backend read the id string of ggml_internal_top_k_rows (qwen4exp) at a client address: the server crashed in test-llama-archs --... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-11/15-b13170.md"
+    },
+    {
+      "title": "b13159",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13159",
+      "date": "2026-12-11",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "ggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13159/llama-b13159-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/ll... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-11/16-b13159.md"
+    },
     {
       "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
       "source": "Hacker News Top + Show HN",
@@ -4293,127 +4414,6 @@
       "read": false,
       "summary": "LLM-guided evolutionary search uses AI agents to improve programs for mathematical and computational problems by iteratively refining solutions and combining high-scoring methods. However, the process is often slow because the LLM generates a long textual chain of thought for each round and must repeat this generation many times to maintain population div... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-05/08-swarmevolve-latent-agent-swarms-for-evolutionary-discovery-and-optimiz.md"
-    },
-    {
-      "title": "Enhancing Local and Global Structure in Compressed AI Agent Memory",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.08341v1",
-      "date": "2026-11-05",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "AI agents store text as embedding vectors and compress them at scale. A compression is accepted when each item's nearest neighbors survive, but agents also consolidate, delete, and compare memories, tasks that depend on which items lie far apart. We evaluate both ends with two label-free fidelities from our prior work: the local fidelity $L$ at 10 neighbo... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-05/09-enhancing-local-and-global-structure-in-compressed-ai-agent-memory.md"
-    },
-    {
-      "title": "nodemode-dev/formcut",
-      "source": "GitHub Search API",
-      "url": "https://github.com/nodemode-dev/formcut",
-      "date": "2026-11-06",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "FormCut - instead of CapCut: the video editor from the FormAI family of apps. Multi-track timeline, one renderer for preview & export, grades, effects & transitions, local captions & cutout; agents edit over MCP. No account, no third-party uploading so you control where your media go. Free & open-source under Apache-2.0. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-06/10-nodemode-dev-formcut.md"
-    },
-    {
-      "title": "Show HN: A decent text-to-image model trained for ~$20K (Apache 2.0 Weights)",
-      "source": "Hacker News Show HN",
-      "url": "https://www.linum.ai/field-notes/pjit-21k",
-      "date": "2026-11-04",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "My brother and I run a 2-person lab that trains our own generative video models from scratch. The ultimate goal is a set of creative tools that make it easier for anyone to make animation. Video models today are too slow/expensive and lack sufficient controls. Creativity is an iterative process. You make, you tweak, you get better. In our opinion, they're... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-04/11-show-hn-a-decent-text-to-image-model-trained-for-20k-apache-2-0-weight.md"
-    },
-    {
-      "title": "siddeshthoratrsystem/conversational_ai",
-      "source": "GitHub Search API",
-      "url": "https://github.com/siddeshthoratrsystem/conversational_ai",
-      "date": "2026-11-06",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "A Repo to setup conversational AI system with agent-core for BCG and PFG (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-06/12-siddeshthoratrsystem-conversational-ai.md"
-    },
-    {
-      "title": "Munna-jayprakash/FastClaim",
-      "source": "GitHub Search API",
-      "url": "https://github.com/Munna-jayprakash/FastClaim",
-      "date": "2026-11-06",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Munna-jayprakash/FastClaim Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-06/13-munna-jayprakash-fastclaim.md"
-    },
-    {
-      "title": "Latest Open-Source Labs are gutting away cybersecurity and reverse-engineering capabilities",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xp9jt1/latest_opensource_labs_are_gutting_away/",
-      "date": "2026-11-06",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Kimi K3.1 and Tencent’s Hy4 are both gutting out cybersecurity, reverse engineering, and vulnerability-patching capabilities from their open-source models. This is becoming a really bad pattern across these latest Chinese open-weight models. If local models are stripped on their security data, we won't be able to properly audit our own code vulnerabilitie... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-06/14-latest-open-source-labs-are-gutting-away-cybersecurity-and-reverse-eng.md"
-    },
-    {
-      "title": "Following the 2026 U.S. elections, how do you think potential regulations on AI would affect local AI software?",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xp8e3y/following_the_2026_us_elections_how_do_you_think/",
-      "date": "2026-11-06",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Democrats had huge wins in the 2026 midterm elections. That has caused tech stocks to plummet , as many candidates promised to regulate data centers and AI. What do you think this means for local AI in the United States? Will it benefit local AI software by forcing big companies to rely more on user hardware, or will overbearing safety regulations hinder... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-06/15-following-the-2026-u-s-elections-how-do-you-think-potential-regulation.md"
-    },
-    {
-      "title": "5070 Ti vs 2x48gb DDR5 RAM vs 2x24gb DDR5 RAM",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xpb393/5070_ti_vs_2x48gb_ddr5_ram_vs_2x24gb_ddr5_ram/",
-      "date": "2026-11-06",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I’m trying to figure out what to upgrade first. I use the pc for hobby as well as work, work usually includes OCR batch jobs, quality assurance over scanning quality, extractions and so on, i use both online and offline models, usually the online ones to orchestrate the offline ones, so it depends on the task generally. I don't have a server, just a regul... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-06/16-5070-ti-vs-2x48gb-ddr5-ram-vs-2x24gb-ddr5-ram.md"
-    },
-    {
-      "title": "Made a fun tool using Steam tag data for finding game design ideas",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xp8dda/made_a_fun_tool_using_steam_tag_data_for_finding/",
-      "date": "2026-11-06",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Hey there ! Using a 100% local setup (Qwen3.8 FN + Strata + DeepSeek Harness on RX 9070XT + 64GB DDR4), I made a small open source tool to help with creativity for game dev using up-to-date Steam tag data. Everything is running statically in browser without any external dependencies, and the catalog is updated automatically every day. It also has addition... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-06/17-made-a-fun-tool-using-steam-tag-data-for-finding-game-design-ideas.md"
-    },
-    {
-      "title": "Show HN: Gauge – Open-Source CLI to recursively improve your docs",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/gauge-sh/gauge-cli",
-      "date": "2026-11-04",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, I’m Evan from Gauge. We’re open-sourcing our CLI to recursively improve your docs for coding agents. The CLI includes a local execution backend, so you don't need an account to try it. Explainer video here: https://youtu.be/zhLUlIKB1Mg The CLI supports a hillclimbing loop: - set up tasks for coding agents that would need your docs, like 'set up Gau... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-04/06-show-hn-gauge-open-source-cli-to-recursively-improve-your-docs.md"
-    },
-    {
-      "title": "FrontierPhysics: Evaluating Agents for End-to-End Physics Research",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.06910v1",
-      "date": "2026-11-04",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "AI agents are playing an increasingly important role in physics research. However, existing physics benchmarks only evaluate fixed questions, isolated sub-tasks, or paper reproduction with given solutions, and rarely check research quality alongside correctness. We introduce FrontierPhysics, an end-to-end benchmark with 56 tasks made by 42 physicists base... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-04/07-frontierphysics-evaluating-agents-for-end-to-end-physics-research.md"
     }
   ]
 }
