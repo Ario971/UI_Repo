@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:32:57.106Z",
+  "updated_at": "2026-12-12T20:16:01.789Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,94 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "date": "2026-12-12",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: I left AI agents running for 15 days to build a video codec (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-12/06-show-hn-i-left-ai-agents-running-for-15-days-to-build-a-video-codec.md"
+    },
+    {
+      "title": "Show HN: Agent Instincts – judgment reflexes for AI coding agents",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/Nom-nom-hub/agent-instincts",
+      "date": "2026-12-12",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Agent Instincts – judgment reflexes for AI coding agents (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-12/07-show-hn-agent-instincts-judgment-reflexes-for-ai-coding-agents.md"
+    },
+    {
+      "title": "Show HN: No Slop UI",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://no-slop-ui.dev/",
+      "date": "2026-12-12",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a comment or feedback what you think of this. Cheers! Leo. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-12/08-show-hn-no-slop-ui.md"
+    },
+    {
+      "title": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/gkurt/agent-hardware",
+      "date": "2026-12-12",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I built agent-hardware because some applications rely on hardware peripherals to test certain features. Agents often skip testing those parts, or test them with mocked code. Those untested cases are usually the edge cases that the agents are rarely trained on. Many bugs appear in those areas when such code is released to real users. By using agent-hardwar... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-12/09-show-hn-agent-hardware-virtual-peripherals-for-ai-agents.md"
+    },
+    {
+      "title": "Show HN: Hacker News Power Tools",
+      "source": "Hacker News Show HN",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "date": "2026-12-12",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads) split-view like inbox Graph view and hugging face type view keyboard shortcuts for navigation custom theme design - you... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-12/10-show-hn-hacker-news-power-tools.md"
+    },
+    {
+      "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
+      "source": "Hacker News Show HN",
+      "url": "https://producertube.org/",
+      "date": "2026-12-10",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Personally, I find ‘commercial’ recommendation engines and content discovery apps really s̶u̶c̶k̶ frustrating. HackerTube ( https://news.ycombinator.com/item?id=50319510 ) showed the experience can be better. So why can't this approach work elsewhere? HackerTube works because it uses recommendations from one good source. But there’s no equivalent if I wan... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-10/11-show-hn-my-experiment-in-adapting-hackertube-s-model-to-other-fields.md"
+    },
+    {
+      "title": "cghelp/containerwatch-sbom-archive",
+      "source": "GitHub Search API",
+      "url": "https://github.com/cghelp/containerwatch-sbom-archive",
+      "date": "2026-12-11",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Public historical CycloneDX SBOM archive, early access requests, and platform/container suggestions for Docker and SBOM CVE Tracker (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-11/12-cghelp-containerwatch-sbom-archive.md"
+    },
+    {
+      "title": "ShiveshParashar/codeai",
+      "source": "GitHub Search API",
+      "url": "https://github.com/ShiveshParashar/codeai",
+      "date": "2026-11-30",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "ShiveshParashar/codeai Stars: 0 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-30/13-shiveshparashar-codeai.md"
+    },
     {
       "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
       "source": "arXiv cs.AI/cs.CL/cs.LG",
@@ -4326,94 +4414,6 @@
       "read": false,
       "summary": "Milky Way Idle userscript: combat advisor and MWITools plan train (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-07/11-tarzanz-mwi-combat-advisor.md"
-    },
-    {
-      "title": "MoeDia/fedokawaii",
-      "source": "GitHub Search API",
-      "url": "https://github.com/MoeDia/fedokawaii",
-      "date": "2026-11-07",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Personal: minimal Fedora 44/45 Server → a retro pixel dwl Wayland desktop. Setup, theme, upkeep (Super+U) and the handbook. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-07/12-moedia-fedokawaii.md"
-    },
-    {
-      "title": "PLaMo 3 Translate - a pfnet Collection",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xpysba/plamo_3_translate_a_pfnet_collection/",
-      "date": "2026-11-07",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Overview We have released the weights for PLaMo 3 Translate , our translation-specialized LLM, on Hugging Face. The models come in four sizes—0.8B, 2B, 8B, and 31B. Even the smallest 0.8B model outperforms existing translation-specialized LLMs, including models with more than 30 times as many parameters, in Japanese–English translation and translation bet... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-07/13-plamo-3-translate-a-pfnet-collection.md"
-    },
-    {
-      "title": "We are in the golden age of Local LLM",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xppbht/we_are_in_the_golden_age_of_local_llm/",
-      "date": "2026-11-06",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Q4 of 2026 has been astronomical for local LLM. Qwen’s 27B and Flash-Next models are pushing local AI further. and most importantly the upcoming Qwen 4 release. We’re getting closer to having frontier-level capabilities in models that WE can run. Break down : Unsloth’s new Dynamic v3.1 quants for Qwen Flash-Next/Qwen-27b, alongside ISTA-DASLab’s advanced... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-06/14-we-are-in-the-golden-age-of-local-llm.md"
-    },
-    {
-      "title": "Mirage: A 22 MB visual-language model that runs scene descriptions + object detection + OCR + segmentation + spatial relations analysis + extractions + decisions, in a single pass.",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xpm8mw/mirage_a_22_mb_visuallanguage_model_that_runs/",
-      "date": "2026-11-06",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Hey all, Henry from Cactus Compute here. We released Mirage, a small vision model for phones, wearables, robots and other consumer devices. Mirage runs scene descriptions, object detection, OCR, segmentation, spatial relations and decisions, with a 22 MB weights file. Our end-to-end measurements on a Samsung Galaxy S26 are 74 ms on the NPU and 107 ms on i... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-06/15-mirage-a-22-mb-visual-language-model-that-runs-scene-descriptions-obje.md"
-    },
-    {
-      "title": "Oc-e-Non-v1: A language model that gets to the f*cking point",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xpfhpm/ocenonv1_a_language_model_that_gets_to_the_fcking/",
-      "date": "2026-11-06",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Richard I of England was called \"Oc-e-Non\" ( Yes and No in Occitan) by some of contemporaries, supposedly because he used few words. Wouldn't it be nice if LLMs followed his shining example? Oc-e-Non-v1 is a tersified version of Qwen3-4B-Instruct-2507. It reduces Qwen's mean response length by 50%. Output examples \"What is 1+1?\" GPT-5.6 Terra (reasoning o... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-06/16-oc-e-non-v1-a-language-model-that-gets-to-the-f-cking-point.md"
-    },
-    {
-      "title": "Show HN: Mantis – AI agents browse 36% faster than with Playwright MCP",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/perzianhq/mantis",
-      "date": "2026-11-06",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: Mantis – AI agents browse 36% faster than with Playwright MCP (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-06/06-show-hn-mantis-ai-agents-browse-36-faster-than-with-playwright-mcp.md"
-    },
-    {
-      "title": "Show HN: Nico – a two-agent type personal agent on your Mac",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://nico.app/",
-      "date": "2026-11-05",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN. I'm Brian, I make Xmind, the most popular mind mapping app, since 2006. This is my new project Nico, a personal agent for the Mac. Every huge companies are building personal agents right now. The part I think matters most is the two-agent structure, so that's what Nico is built around. The front agent talks to you. Always available, only one sessio... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-05/07-show-hn-nico-a-two-agent-type-personal-agent-on-your-mac.md"
-    },
-    {
-      "title": "SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.08483v1",
-      "date": "2026-11-05",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "LLM-guided evolutionary search uses AI agents to improve programs for mathematical and computational problems by iteratively refining solutions and combining high-scoring methods. However, the process is often slow because the LLM generates a long textual chain of thought for each round and must repeat this generation many times to maintain population div... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-05/08-swarmevolve-latent-agent-swarms-for-evolutionary-discovery-and-optimiz.md"
     }
   ]
 }
