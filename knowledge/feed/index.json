@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:16:01.789Z",
+  "updated_at": "2026-12-13T19:36:54.885Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,94 @@
     }
   ],
   "articles": [
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "date": "2026-12-13",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-13/06-updating-the-alignment-and-ai-r-d-risk-assessments-from-our-august-ris.md"
+    },
+    {
+      "title": "Show HN: Mythra – AI Production Studio",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/Subsidy2032/Mythra",
+      "date": "2026-12-13",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Mythra – AI Production Studio (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-13/07-show-hn-mythra-ai-production-studio.md"
+    },
+    {
+      "title": "Show HN: Doom – 4-point affine-square key recovery and Mobius torus OPRF repair",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/ZortexHQ/doom-repair-proof",
+      "date": "2026-12-13",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Doom – 4-point affine-square key recovery and Mobius torus OPRF repair (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-13/08-show-hn-doom-4-point-affine-square-key-recovery-and-mobius-torus-oprf-.md"
+    },
+    {
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "date": "2026-12-12",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-12/09-show-hn-fixing-ikea-s-locked-air-monitor-by-writing-to-its-sensor-s-i-.md"
+    },
+    {
+      "title": "Show HN: NousViz, an open-source BI tool you can self-host",
+      "source": "Hacker News Show HN",
+      "url": "https://nousviz.com/",
+      "date": "2026-12-13",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "My journey into open source happened when we lost business from large affiliates of our SaaS tool. They said they didn't want their most valuable data being accessible and this was the catalyst of choosing to make our analytics tools to be open source. Many asked if they could just buy an entire copy of the software code itself so I could tell the demand... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-13/10-show-hn-nousviz-an-open-source-bi-tool-you-can-self-host.md"
+    },
+    {
+      "title": "tankaochaiyu/CompanionJobs",
+      "source": "GitHub Search API",
+      "url": "https://github.com/tankaochaiyu/CompanionJobs",
+      "date": "2026-12-13",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Project Zomboid B42 mod: friendly Bandits 2 NPCs autonomously chop, farm, fish, forage, clean, haul and guard your base. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-13/11-tankaochaiyu-companionjobs.md"
+    },
+    {
+      "title": "Bassma-98/devops",
+      "source": "GitHub Search API",
+      "url": "https://github.com/Bassma-98/devops",
+      "date": "2026-12-13",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Bassma-98/devops Stars: 0 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-13/12-bassma-98-devops.md"
+    },
+    {
+      "title": "Tivrin/ai-ml-engineering-jobs-2026",
+      "source": "GitHub Search API",
+      "url": "https://github.com/Tivrin/ai-ml-engineering-jobs-2026",
+      "date": "2026-12-09",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Daily auto-updated board of verified Global AI, ML, LLM, MLOps & Data Engineering roles from direct company career sites — 1-click apply via Tivrin. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-09/13-tivrin-ai-ml-engineering-jobs-2026.md"
+    },
     {
       "title": "Show HN: I left AI agents running for 15 days to build a video codec",
       "source": "Hacker News Top + Show HN",
@@ -4326,94 +4414,6 @@
       "read": false,
       "summary": "Hey r/LocalLLaMA ! I made this quick demo of how Observer can run local models to monitor anything with your phone! These are some crazy things I've monitored: When someone that's not me, approaches my car, send me a picture. When a bird is on the bird's nest, send me a telegram with the picture. When my washing machine is on the rinse cycle, call me. Whe... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-07/12-use-your-phone-to-monitor-anything-with-local-models-demo-of-my-open-s.md"
-    },
-    {
-      "title": "The Stylome bot is useless spam and should be removed",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xqinb7/the_stylome_bot_is_useless_spam_and_should_be/",
-      "date": "2026-11-07",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I've recently been seeing comments everywhere from the Stylome bot, which is also a mod in this sub. Every time it pops up to declare a comment was AI written I've gone in to check its confidence level, and it's always low. I decided to do a few tests myself and have Gemini rewrite some of my comments, Stylome said they were all human written with equally... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-07/13-the-stylome-bot-is-useless-spam-and-should-be-removed.md"
-    },
-    {
-      "title": "Anyone running local AI on 16GB vram?",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xqjenw/anyone_running_local_ai_on_16gb_vram/",
-      "date": "2026-11-07",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Hey everyone, Is anyone here running any useful AI agents, harnesses or toolings with local AI on 16GB vram? I'm currently setting up my system and I want to have a helper agent for daily tasks, a research agent to help me research topics, and a developer agent to help me with development. I already tried some harnesses like Goose, Hermes Agent and OpenCo... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-07/14-anyone-running-local-ai-on-16gb-vram.md"
-    },
-    {
-      "title": "Show HN: Waymark – A workflow engine that compiles jobs instead of replaying",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/piercefreeman/waymark",
-      "date": "2026-11-05",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hey everyone! @mozgiii and I have been working on Waymark for the better part of the last year. Waymark’s an open source durable execution library with similar functionality to Temporal or DBOS. I fell in love with durable execution a few years ago, after working at a company with a heavy pubsub architecture. In comparison to job orchestrators that force... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-05/06-show-hn-waymark-a-workflow-engine-that-compiles-jobs-instead-of-replay.md"
-    },
-    {
-      "title": "Show HN: Agents infer Lego mechanisms from sources, then animate them",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/anteloc/ldraw-mecha/tree/v0.5.0",
-      "date": "2026-11-06",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi there :) Around a month ago, I released LDraw Nova, an agentic toolset for assembling LEGO CAD models by generating LDraw source code files. For more details, here's the Show HN post: https://news.ycombinator.com/item?id=49937916 From the comments, I got the impression that there was quite an interest in seeing not only AI-generated LEGO models, but al... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-06/07-show-hn-agents-infer-lego-mechanisms-from-sources-then-animate-them.md"
-    },
-    {
-      "title": "Show HN: AegisKernel – Zero-trust POSIX runtime for AI agents in <0.016ms",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://adikshatriyag-crypto.github.io/aegis-kernel/",
-      "date": "2026-11-06",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: AegisKernel – Zero-trust POSIX runtime for AI agents in <0.016ms (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-06/08-show-hn-aegiskernel-zero-trust-posix-runtime-for-ai-agents-in-0-016ms.md"
-    },
-    {
-      "title": "Show HN: Agentic Identity Broker, OAuth Delegation for AI Agents",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/zalando-incubator/agentic-identity-broker",
-      "date": "2026-11-06",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, I’m Jan. I am co-author of the Agentic Identity Broker (AIB), an MIT-licensed OAuth2 broker in the Zalando Incubator, that lets a user give an AI agent scoped, revocable access to MCP services. The broker solves three major challenges that are especially relevant in corporate environments: (A) Enable users to delegate workloads to agents without pr... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-06/09-show-hn-agentic-identity-broker-oauth-delegation-for-ai-agents.md"
-    },
-    {
-      "title": "indishmarketer/opencloudcrm",
-      "source": "GitHub Search API",
-      "url": "https://github.com/indishmarketer/opencloudcrm",
-      "date": "2026-11-07",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Self-hostable Next.js business site + CRM: blog, tools directory, courses, community, payments, email/WhatsApp marketing, and an admin console. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-07/10-indishmarketer-opencloudcrm.md"
-    },
-    {
-      "title": "tarzanz/mwi-combat-advisor",
-      "source": "GitHub Search API",
-      "url": "https://github.com/tarzanz/mwi-combat-advisor",
-      "date": "2026-11-07",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Milky Way Idle userscript: combat advisor and MWITools plan train (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-07/11-tarzanz-mwi-combat-advisor.md"
     }
   ]
 }
