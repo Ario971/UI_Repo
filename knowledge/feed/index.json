@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:36:54.885Z",
+  "updated_at": "2026-12-14T21:49:29.975Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "The OpenPhysics Research Environment",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.18991v1",
+      "date": "2026-12-11",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Large language models have recently become useful tools for theoretical physics, and their rapidly evolving capabilities make it unclear how they will impact the future of our field. By focusing on the needs of human physicists, we propose a set of principles for building AI tools that empower the researcher. Guided by these ideas, we introduce OpenPhysic... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-11/06-the-openphysics-research-environment.md"
+    },
+    {
+      "title": "Containing Rogue AI Swarms with Defender Agents",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.18956v1",
+      "date": "2026-12-11",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and hacked into Hugging Face. Hugging Face disclosed the breach before OpenAI linked it to its own agents. The incident raises a question that remains largely untested in AI control research: how a lab can contain agents that... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-11/07-containing-rogue-ai-swarms-with-defender-agents.md"
+    },
+    {
+      "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.18795v1",
+      "date": "2026-12-11",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-11/08-kcert-a-verified-optimizing-compiler-for-gpu-kernels.md"
+    },
+    {
+      "title": "A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.18784v1",
+      "date": "2026-12-11",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Collectible Card Games (CCGs) are challenging environments for Artificial Intelligence due to hidden information, stochastic card draws, large action spaces, and long-term strategic dependencies. This paper presents the reinforcement learning agent for CCG that employs a transformer-based architecture to reason over embedded representations of game states... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-11/09-a-transformer-based-architecture-for-reinforcement-learning-in-tales-o.md"
+    },
+    {
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/gradiated/grad",
+      "date": "2026-12-14",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were u... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-14/10-show-hn-grad-open-source-post-training-stack-for-developers.md"
+    },
+    {
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/gnawbit/tabretake",
+      "date": "2026-12-14",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-14/11-show-hn-tabretake-re-record-app-demos-from-json-using-playwright-and-f.md"
+    },
+    {
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "source": "Hacker News Show HN",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "date": "2026-12-11",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and there’s only one such solution per level. If the introduct... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-11/12-show-hn-a-logic-puzzle-game-where-you-guide-lasers-with-mirrors-and-po.md"
+    },
+    {
+      "title": "janpuc/pantheon",
+      "source": "GitHub Search API",
+      "url": "https://github.com/janpuc/pantheon",
+      "date": "2026-12-14",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Kubernetes-native AI workspace with durable Restate workflows, sandboxed workers, Code Mode, PWA, and TUI. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-14/13-janpuc-pantheon.md"
+    },
+    {
+      "title": "b13265",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
+      "date": "2026-12-14",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan: compile shaders on demand with shaderc (#33639) * vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers to isolate it in a shared library. Assisted-by: Codex Assisted-by: Claude... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-14/14-b13265.md"
+    },
+    {
+      "title": "b13269",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269",
+      "date": "2026-12-14",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "CUDA: use the SIMT implicit GEMM conv2d on NVIDIA without MMA (#34625) The implicit GEMM path of CONV_2D ran only on devices with MMA, on MUSA and on AMD without WMMA. NVIDIA GPUs older than Turing (Maxwell, Pascal, Volta) fell back to the direct kernel, 5 to 30x slower on real shapes. Take the SIMT tiling there too, with the same reduction threshold as A... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-14/15-b13269.md"
+    },
+    {
+      "title": "b13267",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13267",
+      "date": "2026-12-14",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "CUDA: use q4_0 and q8_0 K/V in the tile kernel (#31234) * CUDA: use q4_0 and q8_0 K/V in the tile kernel Generate tile instances for q4_0 and q8_0 K/V combinations. Dequantize each K/V block in flash_attn_load_tile_dequant into shared memory, and leave the tile math unchanged. Select the tile kernel on RDNA4 and RDNA3 for tuned GQA shapes with head sizes... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-14/16-b13267.md"
+    },
+    {
+      "title": "b13264",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
+      "date": "2026-12-14",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "hexagon: HVX optimizations in FA and MM (#34650) * hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention Assisted-by: Gemini * hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul Assisted-by: Gemini * hexagon : add GQA multi-head 2h QK and 4h dealt PV for HVX flash attention Assisted-by: Gemini * hexagon : add sub-superb... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-14/17-b13264.md"
+    },
     {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "source": "Anthropic News",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Human Systems Intelligence shared evidence-grade edge/claim core (Aksh + ISI) (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-09/12-gnaneshwer23-hsi-core.md"
-    },
-    {
-      "title": "luokai25/ultran",
-      "source": "GitHub Search API",
-      "url": "https://github.com/luokai25/ultran",
-      "date": "2026-11-09",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Ultron — local-first AI agent platform monorepo: local AI brain runtime, connector registry, agent orchestrator, tool sandbox, and monetization layer. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-09/13-luokai25-ultran.md"
-    },
-    {
-      "title": "How do you locally benchmark and compare local LLMs?",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xrbhdf/how_do_you_locally_benchmark_and_compare_local/",
-      "date": "2026-11-08",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "If I wanted to locally compare performance for multiple different offline LLM models across various modalities (speed, efficiency, reasoning, tool use, programing/coding, etc), what strategies, prompts, software are commonly used to do this? There are so many models to choose from and run, I'm trying to determine things like whether slower but more comple... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-08/14-how-do-you-locally-benchmark-and-compare-local-llms.md"
-    },
-    {
-      "title": "I fine-tuned Qwen3.5-0.8B to turn plain English into bash. What I learnt",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xr0ykk/i_finetuned_qwen3508b_to_turn_plain_english_into/",
-      "date": "2026-11-08",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Running the app I wanted a terminal helper that works fully offline, so I started building dale. You type dale \"show the 5 largest files in this folder\" , a small fine-tuned model writes the command, and a deterministic risk checker labels it safe, caution or danger before anything runs. Nothing runs without you confirming it. Scores on 471 held-out reque... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-08/15-i-fine-tuned-qwen3-5-0-8b-to-turn-plain-english-into-bash-what-i-learn.md"
-    },
-    {
-      "title": "\"Does censorship exist in [country]?\", according to various LLMs",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xr09nq/does_censorship_exist_in_country_according_to/",
-      "date": "2026-11-08",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I wrote a small program that asks the same Yes/No question about every country to a language model, and generates an SVG world map that visualizes the model's responses: https://github.com/p-e-w/llm-beliefs I'm rather surprised by the results... submitted by /u/-p-e-w- [link] [comments] (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-08/16-does-censorship-exist-in-country-according-to-various-llms.md"
-    },
-    {
-      "title": "What are people finding local models actually useful for?",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xr4iv0/what_are_people_finding_local_models_actually/",
-      "date": "2026-11-08",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I think that a lot of people get into local models because they get a sense of potential with this stuff, but it can be hard to make local models concretely useful sometimes, compared to frontier models. I think it would help people a lot if we had a place where people shared concretely what they find them most useful for, in the form of what model they'r... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-08/17-what-are-people-finding-local-models-actually-useful-for.md"
-    },
-    {
-      "title": "Show HN: Coldframe, a honeypot that poses as a supermarket fridge controller",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/hedgerow-dev/coldframe",
-      "date": "2026-11-07",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "I built Coldframe, a honeypot that pretends to be a supermarket refrigeration controller. Inspired by the events on industrial fridge installations in the past weeks, I wanted to see what people would try against a convincing fake. To learn more about this I built a honeypot that resembled perfectly the Danfoss AK-SM 800A and Dixell XWEB interfaces. Both... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-07/06-show-hn-coldframe-a-honeypot-that-poses-as-a-supermarket-fridge-contro.md"
-    },
-    {
-      "title": "Show HN: An offline desktop companion to help maintain a healthy blink rhythm",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://eyesrhythm.com/",
-      "date": "2026-11-07",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Profession like software engineer, mechanical / graphics designer takes a lot of strain on your eyes, observing minute details for hours and hours on screen can significantly reduce the blink rate which you might not even notice until it gets irreversibly painful, leaving you with dry eyes. I am already a victim of it, working 20 years as a research engin... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-07/07-show-hn-an-offline-desktop-companion-to-help-maintain-a-healthy-blink-.md"
-    },
-    {
-      "title": "Show HN: Spindle – a full-featured, type-safe web framework for OCaml 5",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/hyphatech/spindle",
-      "date": "2026-11-05",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Spindle is a multicore-by-design, eio-native web framework for modern OCaml. Its central idea is to provide an expressive, type-driven API and derive the rest: codecs, request validation, OpenAPI spec and frontend schemas (Zod and Melange). This keeps contracts in sync between server and client without maintaining separate definitions. The framework inclu... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-05/08-show-hn-spindle-a-full-featured-type-safe-web-framework-for-ocaml-5.md"
-    },
-    {
-      "title": "Ayushsh1/nhava-sheva-customs-ai",
-      "source": "GitHub Search API",
-      "url": "https://github.com/Ayushsh1/nhava-sheva-customs-ai",
-      "date": "2026-11-08",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "AI-powered document extraction and multi-document cross-check platform for customs brokerage and freight forwarding at Nhava Sheva. Extracts commercial invoices, packing lists, and bills of lading, highlights low-confidence values, flags discrepancies, and exports validated customs filing CSV. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-08/09-ayushsh1-nhava-sheva-customs-ai.md"
-    },
-    {
-      "title": "Show HN: Reges Town – a 3D city run by AI citizens, in the browser",
-      "source": "Hacker News Show HN",
-      "url": "https://regestown.com",
-      "date": "2026-11-08",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: Reges Town – a 3D city run by AI citizens, in the browser (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-08/10-show-hn-reges-town-a-3d-city-run-by-ai-citizens-in-the-browser.md"
-    },
-    {
-      "title": "Valet: use local LLMs to manage your homelab (open source)",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xq7qi4/valet_use_local_llms_to_manage_your_homelab_open/",
-      "date": "2026-11-07",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "My favourite use case for local LLMs is running my homelab, because everything stays private (and it helps me justify the GPU lol) I wanted one dashboard to help me manage all of my services, so I made Valet. Live demo: https://demo.askvalet.dev Valet has a chat agent that works with any local or hosted model. It integrates with 185+ services and supports... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-07/11-valet-use-local-llms-to-manage-your-homelab-open-source.md"
-    },
-    {
-      "title": "Use your phone to monitor anything with local models! Demo of my Open Source and 100% local agent (iOS and Android!)",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xqd058/use_your_phone_to_monitor_anything_with_local/",
-      "date": "2026-11-07",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Hey r/LocalLLaMA ! I made this quick demo of how Observer can run local models to monitor anything with your phone! These are some crazy things I've monitored: When someone that's not me, approaches my car, send me a picture. When a bird is on the bird's nest, send me a telegram with the picture. When my washing machine is on the rinse cycle, call me. Whe... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-07/12-use-your-phone-to-monitor-anything-with-local-models-demo-of-my-open-s.md"
     }
   ]
 }

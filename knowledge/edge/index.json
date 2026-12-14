@@ -1,10 +1,188 @@
 {
-  "last_checked_at": "2026-12-13T19:37:35.151Z",
+  "last_checked_at": "2026-12-14T21:49:55.215Z",
   "settings": {
     "max_cards": 3,
     "score_threshold": 65
   },
   "candidates": [
+    {
+      "id": "huggingface/transformers",
+      "name": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "date": "2026-12-14",
+      "source": "awesome-llm-agents",
+      "category": "awesome_lists",
+      "kind": "ai_dev_tool",
+      "compatibility": 80,
+      "momentum": 100,
+      "risk": 30,
+      "integration_effort": 54,
+      "expected_gain": 77,
+      "composite": 77,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "KhushiPatil2626/modelops-copilot",
+          "date": "2026-12-10",
+          "topic": "AI dev tools",
+          "similarity": 0.264,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-10/11-khushipatil2626-modelops-copilot.md"
+        },
+        {
+          "title": "AI for Biologists: The Knowledge Boundaries of Foundation Models in the Age of Agentic Systems",
+          "date": "2026-11-12",
+          "topic": "AI agents",
+          "similarity": 0.209,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-12/09-ai-for-biologists-the-knowledge-boundaries-of-foundation-models-in-the.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-14)",
+        "Apache-2.0 license",
+        "169820 GitHub stars",
+        "GitHub Actions/CI detected"
+      ],
+      "cons": [
+        "README mentions credentials or API tokens"
+      ],
+      "readme_quality": 100,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 1,
+      "dependency_files": [
+        {
+          "name": "pyproject.toml",
+          "summary": "python project; deps source, omit, exclude_lines, target-version, line-length, preview, explicit-preview-rules, select"
+        }
+      ],
+      "install_commands": [
+        "uv pip install \"transformers[torch]\"",
+        "pip install \"transformers[torch]\""
+      ],
+      "risk_flags": [
+        "README mentions credentials or API tokens"
+      ],
+      "why_it_matters": "You saved an article on 2026-12-10 about AI dev tools; this candidate overlaps with \"KhushiPatil2626/modelops-copilot\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-14/01-huggingface-transformers.md"
+    },
+    {
+      "id": "paullarionov/claude-certified-architect",
+      "name": "paullarionov/claude-certified-architect",
+      "url": "https://github.com/paullarionov/claude-certified-architect",
+      "date": "2026-12-14",
+      "source": "GitHub Trending",
+      "category": "github_discovery",
+      "kind": "ai_dev_tool",
+      "compatibility": 71,
+      "momentum": 100,
+      "risk": 32,
+      "integration_effort": 45,
+      "expected_gain": 77,
+      "composite": 76,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "Show HN: Mimzie, an agent-neutral alternative to the Claude Suite/Claude Cowork",
+          "date": "2026-11-11",
+          "topic": "AI agents",
+          "similarity": 0.196,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-11/09-show-hn-mimzie-an-agent-neutral-alternative-to-the-claude-suite-claude.md"
+        },
+        {
+          "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+          "date": "2026-12-08",
+          "topic": "AI agents",
+          "similarity": 0.195,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-08/07-show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-14)",
+        "5595 GitHub stars",
+        "GitHub Actions/CI detected",
+        "README mentions tests or validation"
+      ],
+      "cons": [
+        "License was not clearly detected by GitHub",
+        "No clear install command found in README"
+      ],
+      "readme_quality": 77,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 0,
+      "dependency_files": [],
+      "install_commands": [],
+      "risk_flags": [],
+      "why_it_matters": "You saved an article on 2026-11-11 about AI agents; this candidate overlaps with \"Show HN: Mimzie, an agent-neutral alternative to the Claude Suite/Claude Cowork\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-14/02-paullarionov-claude-certified-architect.md"
+    },
+    {
+      "id": "bnhoang2k/claude-env",
+      "name": "bnhoang2k/claude-env",
+      "url": "https://github.com/bnhoang2k/claude-env",
+      "date": "2026-12-14",
+      "source": "GitHub Trending",
+      "category": "github_discovery",
+      "kind": "claude_skill",
+      "compatibility": 84,
+      "momentum": 45,
+      "risk": 24,
+      "integration_effort": 36,
+      "expected_gain": 87,
+      "composite": 73,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents",
+          "date": "2026-11-16",
+          "topic": "AI agents",
+          "similarity": 0.263,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-16/07-when-tool-names-are-not-identities-measuring-provider-misbinding-in-mc.md"
+        },
+        {
+          "title": "Show HN: Memro – Persistent Memory for Claude Code, Cursor and Codex",
+          "date": "2026-11-14",
+          "topic": "AI agents",
+          "similarity": 0.24,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-14/06-show-hn-memro-persistent-memory-for-claude-code-cursor-and-codex.md"
+        },
+        {
+          "title": "AI Agents Can Self-Govern",
+          "date": "2026-12-04",
+          "topic": "AI agents",
+          "similarity": 0.235,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-04/07-ai-agents-can-self-govern.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-14)",
+        "MIT license",
+        "GitHub Actions/CI detected",
+        "README mentions tests or validation"
+      ],
+      "cons": [
+        "Repository description is sparse"
+      ],
+      "readme_quality": 85,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 2,
+      "dependency_files": [
+        {
+          "name": "package.json",
+          "summary": "deps none; scripts build, test"
+        }
+      ],
+      "install_commands": [
+        "claude plugin marketplace add bnhoang2k/claude-env",
+        "claude plugin install bnhoang2k@claude-env",
+        "claude plugin install ui-suite@claude-env",
+        "git push"
+      ],
+      "risk_flags": [],
+      "why_it_matters": "You saved an article on 2026-11-16 about AI agents; this candidate overlaps with \"When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-14/03-bnhoang2k-claude-env.md"
+    },
     {
       "id": "francis1998/nexus-llm-router",
       "name": "Francis1998/nexus-llm-router",
@@ -19403,199 +19581,6 @@
       "risk_flags": [],
       "why_it_matters": "You saved an article on 2026-08-28 about Local LLMs; this candidate overlaps with \"how to setup llama.cpp and blender to make lovely 3d stuff together\" and may turn that reading into a practical workflow improvement.",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-05/03-ivashhchenko-channelindex-mcp.md"
-    },
-    {
-      "id": "streamlit/streamlit",
-      "name": "streamlit/streamlit",
-      "url": "https://github.com/streamlit/streamlit",
-      "date": "2026-09-04",
-      "source": "GitHub Trending",
-      "category": "github_discovery",
-      "kind": "ai_dev_tool",
-      "compatibility": 80,
-      "momentum": 100,
-      "risk": 27,
-      "integration_effort": 44,
-      "expected_gain": 77,
-      "composite": 79,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Token-Efficient Data Reasoning Agents via Adaptive Structuring of Unstructured Data",
-          "date": "2026-08-31",
-          "topic": "AI agents",
-          "similarity": 0.308,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-31/08-token-efficient-data-reasoning-agents-via-adaptive-structuring-of-unst.md"
-        },
-        {
-          "title": "Show HN: macOS data protection keychain for Electron apps",
-          "date": "2026-08-18",
-          "topic": "AI agents",
-          "similarity": 0.252,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-18/06-show-hn-macos-data-protection-keychain-for-electron-apps.md"
-        },
-        {
-          "title": "Show HN: Mole – Deep research agent for your terminal",
-          "date": "2026-08-14",
-          "topic": "AI agents",
-          "similarity": 0.245,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-14/06-show-hn-mole-deep-research-agent-for-your-terminal.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-04)",
-        "Apache-2.0 license",
-        "45685 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "No obvious v1 warning, still review upstream code before use"
-      ],
-      "readme_quality": 100,
-      "has_ci": true,
-      "has_tests": false,
-      "setup_steps_count": 3,
-      "dependency_files": [
-        {
-          "name": "pyproject.toml",
-          "summary": "python project; deps name, version, description, requires-python, dependencies, default-groups, required-version, environments"
-        }
-      ],
-      "install_commands": [
-        "pip install streamlit"
-      ],
-      "risk_flags": [],
-      "why_it_matters": "You saved an article on 2026-08-31 about AI agents; this candidate overlaps with \"Token-Efficient Data Reasoning Agents via Adaptive Structuring of Unstructured Data\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-04/01-streamlit-streamlit.md"
-    },
-    {
-      "id": "virtuslab/sandcat",
-      "name": "VirtusLab/sandcat",
-      "url": "https://github.com/VirtusLab/sandcat",
-      "date": "2026-09-04",
-      "source": "GitHub Trending",
-      "category": "github_discovery",
-      "kind": "agent_framework",
-      "compatibility": 79,
-      "momentum": 89,
-      "risk": 48,
-      "integration_effort": 56,
-      "expected_gain": 77,
-      "composite": 71,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Show HN: Open tool for testing your AI Agents (No LLM)",
-          "date": "2026-08-28",
-          "topic": "AI agents",
-          "similarity": 0.224,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-28/06-show-hn-open-tool-for-testing-your-ai-agents-no-llm.md"
-        },
-        {
-          "title": "Show HN: p0rt – see every dev server, port and Docker container in your menu bar",
-          "date": "2026-08-11",
-          "topic": "AI dev tools",
-          "similarity": 0.218,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-08-11/10-show-hn-p0rt-see-every-dev-server-port-and-docker-container-in-your-me.md"
-        },
-        {
-          "title": "A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms",
-          "date": "2026-09-03",
-          "topic": "AI agents",
-          "similarity": 0.201,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-09-03/08-a-case-study-on-emergent-cheating-and-whistleblowing-in-autonomous-res.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-04)",
-        "Apache-2.0 license",
-        "190 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "Integration may take more than a quick install",
-        "README includes remote script execution pattern",
-        "README mentions credentials or API tokens",
-        "May require elevated privileges"
-      ],
-      "readme_quality": 100,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 4,
-      "dependency_files": [],
-      "install_commands": [
-        "git clone https://github.com/VirtusLab/sandcat.git",
-        "docker compose -f .devcontainer/compose-all.yml build agent",
-        "codex \"explain this codebase\"",
-        "claude-yolo",
-        "claude[\"~/.claude/<br/>CLAUDE.md, agents/, commands/\"]",
-        "claude -. \"bind-mount\" .-> agent"
-      ],
-      "risk_flags": [
-        "README includes remote script execution pattern",
-        "README mentions credentials or API tokens",
-        "May require elevated privileges"
-      ],
-      "why_it_matters": "You saved an article on 2026-08-28 about AI agents; this candidate overlaps with \"Show HN: Open tool for testing your AI Agents (No LLM)\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-04/02-virtuslab-sandcat.md"
-    },
-    {
-      "id": "galen-chu/ai-agent-skill",
-      "name": "Galen-Chu/AI-Agent-Skill",
-      "url": "https://github.com/Galen-Chu/AI-Agent-Skill",
-      "date": "2026-09-04",
-      "source": "GitHub Search API",
-      "category": "github_discovery",
-      "kind": "claude_skill",
-      "compatibility": 75,
-      "momentum": 49,
-      "risk": 30,
-      "integration_effort": 28,
-      "expected_gain": 81,
-      "composite": 70,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Show HN: Keen Code – an agentic-engineered coding agent",
-          "date": "2026-08-10",
-          "topic": "AI agents",
-          "similarity": 0.403,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-10/06-show-hn-keen-code-an-agentic-engineered-coding-agent.md"
-        },
-        {
-          "title": "WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution",
-          "date": "2026-08-27",
-          "topic": "AI agents",
-          "similarity": 0.34,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-27/07-wikiskill-compiling-agent-experience-into-persistent-knowledge-for-ski.md"
-        },
-        {
-          "title": "LamsonRetail/lsr-agent-platform",
-          "date": "2026-08-18",
-          "topic": "AI dev tools",
-          "similarity": 0.33,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-08-18/13-lamsonretail-lsr-agent-platform.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-04)",
-        "MIT license",
-        "1 GitHub stars",
-        "README mentions tests or validation"
-      ],
-      "cons": [
-        "No clear install command found in README",
-        "Repository description is sparse"
-      ],
-      "readme_quality": 55,
-      "has_ci": false,
-      "has_tests": true,
-      "setup_steps_count": 0,
-      "dependency_files": [],
-      "install_commands": [],
-      "risk_flags": [],
-      "why_it_matters": "You saved an article on 2026-08-10 about AI agents; this candidate overlaps with \"Show HN: Keen Code – an agentic-engineered coding agent\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-04/03-galen-chu-ai-agent-skill.md"
     }
   ]
 }
