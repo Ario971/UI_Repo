@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:49:29.975Z",
+  "updated_at": "2026-12-16T00:49:41.255Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "date": "2026-12-15",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can't even write a file outside /tmp? Come on! And keeping that... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-15/06-show-hn-dedalus-machines-putting-the-e-back-in-ec2.md"
+    },
+    {
+      "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.22831v1",
+      "date": "2026-12-14",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D brick structures in a shared environment, where their ac... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-14/07-constructionbench-how-does-collaborative-visual-construction-scale.md"
+    },
+    {
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.22806v1",
+      "date": "2026-12-14",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operat... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-14/08-operator-language-model-a-world-model-of-pdes-with-the-precision-of-nu.md"
+    },
+    {
+      "title": "Procedural VFX Generation with AI Agents",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.22765v1",
+      "date": "2026-12-14",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Professional visual effects (VFX) are authored as layered, procedural projects whose components, parameters, and timelines remain editable. Existing generative approaches instead synthesize flattened videos, limiting fine-grained control, reuse, and integration into authoring workflows. We introduce VFXGen, an agentic framework that generates editable 2D... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-14/09-procedural-vfx-generation-with-ai-agents.md"
+    },
+    {
+      "title": "viktor-svirsky/awesome-ios-device-automation",
+      "source": "GitHub Search API",
+      "url": "https://github.com/viktor-svirsky/awesome-ios-device-automation",
+      "date": "2026-12-16",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Tools for driving real iPhones and iPads in tests, CI and AI agents (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-16/10-viktor-svirsky-awesome-ios-device-automation.md"
+    },
+    {
+      "title": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/rajrajak99/kavach-ai",
+      "date": "2026-12-15",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hey HN, I built Kavach AI (Apache-2.0, https://github.com/rajrajak99/kavach-ai ) because most SAST tools I tried in CI either took 30-60+ seconds per run, uploaded source code to external clouds, or spammed pull requests with style/false-positive noise so devs muted the bot. What Kavach AI does differently: * Local-first deterministic AST + cross-file tai... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-15/11-show-hn-kavach-ai-local-ast-security-scanner-with-0-83-fpr-and-git-pat.md"
+    },
+    {
+      "title": "Show HN: Terno – a local email client for Mac, Windows and Linux",
+      "source": "Hacker News Show HN",
+      "url": "https://terno.app/",
+      "date": "2026-12-15",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I have 15 email accounts 14 Gmail and 1 IMAP, I've been just using whatever, lately apple mail because it was just simple, I usually get around 90 emails each day, and each day I have to go thru them to find out that only one actually requires my attention at all, so in October I started building my own, and I've used it for all my mail since about 1 mont... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-15/12-show-hn-terno-a-local-email-client-for-mac-windows-and-linux.md"
+    },
+    {
+      "title": "ULTRINH4/foundry-3d-view",
+      "source": "GitHub Search API",
+      "url": "https://github.com/ULTRINH4/foundry-3d-view",
+      "date": "2026-12-12",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Foundry VTT module: tactics-RPG style 3D view of the current scene (terrain heights, walls, live doors, paper-standee tokens, fog of war) (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-12/13-ultrinh4-foundry-3d-view.md"
+    },
+    {
+      "title": "b13358",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13358",
+      "date": "2026-12-15",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "mtmd : cast F32 K/V to F16 before attention permutation (#34737) * mtmd : cast F32 K/V to F16 before attention permutation Assisted-by: Codex * mtmd : always cast before permute and skip cast when already F16 Assisted-by: Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-15/14-b13358.md"
+    },
+    {
+      "title": "b13357",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13357",
+      "date": "2026-12-15",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "cuda : keep MUL_MAT_ID tiles contiguous per expert (#34805) Signed-off-by: ynankani **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13357/llama-b13357-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llam... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-15/15-b13357.md"
+    },
+    {
+      "title": "b13356",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13356",
+      "date": "2026-12-15",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "ci : split SpacemiT cross-build workflow and enable PR triggers (#34763) * ci : split SpacemiT cross-build workflow and enable PR triggers Move the SpacemiT RISC-V cross-build job from build-cross.yml into a dedicated build-riscv-spacemit.yml workflow with push and pull_request path triggers, and drop the SpacemiT path from build-riscv.yml since it does n... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-15/16-b13356.md"
+    },
+    {
+      "title": "b13355",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13355",
+      "date": "2026-12-15",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "ggml-cpu : support quantized and asymmetric KV in tiled flash attention (#33664) Assisted-by: Antigravity (Gemini) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13355/llama-b13355-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](h... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-15/17-b13355.md"
+    },
     {
       "title": "The OpenPhysics Research Environment",
       "source": "arXiv cs.AI/cs.CL/cs.LG",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "My oldest two kids are off to college and since leaving we've been playing the Wordle and 'sharing' our solutions with each other. It's been a fun way to stay connected with them, and it's become a bit of a challenge to see if we can beat each other's solutions. This got me thinking about other ways I could connect with them. The thing about the Wordle is... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-09/12-show-hn-totle-daily-math-puzzle-game-saturday-puzzles-have-the-fewest-.md"
-    },
-    {
-      "title": "sunkailun1992/user",
-      "source": "GitHub Search API",
-      "url": "https://github.com/sunkailun1992/user",
-      "date": "2026-11-10",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "sunkailun1992/user Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-10/13-sunkailun1992-user.md"
-    },
-    {
-      "title": "[Paper] Exploring Weight-Space Programming: Capabilities, Generalization, and Limitations",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xsl4qt/paper_exploring_weightspace_programming/",
-      "date": "2026-11-10",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Weight-Space Programming (WSP) enables reasoning agents to directly inspect and modify neural network parameters, offering an alternative to gradient-based model adaptation. However, its capabilities, cross-task generalization, and practical limitations remain insufficiently understood. We systematically investigate WSP through 16 editing trajectories acr... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-10/14-paper-exploring-weight-space-programming-capabilities-generalization-a.md"
-    },
-    {
-      "title": "Fable 5.2 not only has guardrails against AI acceleration, its capabilities were capped in training too",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xsjfwo/fable_52_not_only_has_guardrails_against_ai/",
-      "date": "2026-11-10",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "This seems excessive, especially if they trust their classification models for safeguards, why add both? However I guess it is to be expected from a private company. It's also \"yet another reason\" for open weight LLMs submitted by /u/EntropyMagnets [link] [comments] (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-10/15-fable-5-2-not-only-has-guardrails-against-ai-acceleration-its-capabili.md"
-    },
-    {
-      "title": "Got another good reminder why local matters today",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs3y17/got_another_good_reminder_why_local_matters_today/",
-      "date": "2026-11-09",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Apparently, they're threatening to ban me for merely red-teaming my own plugin. The appeal was immediately denied without any details. submitted by /u/stevie_balemi [link] [comments] (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-09/16-got-another-good-reminder-why-local-matters-today.md"
-    },
-    {
-      "title": "Same prompt, DeepSeek V4.1 Flash vs Qwen 3.8 FN: 94 tok/s vs 350 tok/s",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs7ffm/same_prompt_deepseek_v41_flash_vs_qwen_38_fn_94/",
-      "date": "2026-11-09",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I wanted to see how big of a difference there is between arguably two of the top MoE models that you can actually run locally, so I ran the same one shot prompt and left it unattended for a while. The prompt asks for a fully interactive V8 engine... yes, you're probably familiar with it and I'm aware this is not the best test and it only covers some of th... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-09/17-same-prompt-deepseek-v4-1-flash-vs-qwen-3-8-fn-94-tok-s-vs-350-tok-s.md"
-    },
-    {
-      "title": "Computer-Use Agents Are Embodied Generalists",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.09847v1",
-      "date": "2026-11-06",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "In many areas of AI, general-purpose models have increasingly replaced handcrafted methods and specialized architectures. We argue that embodied AI is poised for a similar shift. Our key claim is that embodied tasks can be formulated as interaction with digital software. Specifically, we build software that renders an agent's view of a physical environmen... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-06/06-computer-use-agents-are-embodied-generalists.md"
-    },
-    {
-      "title": "Agents on the Patch Path: Mining AI-Associated Security Remediation in GitHub Security Advisories",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.09808v1",
-      "date": "2026-11-06",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Autonomous coding agents are increasingly involved in software development, but their participation in real-world security remediation remains poorly understood. We investigate observable evidence of coding-agent involvement in commits referenced by reviewed GitHub Security Advisories (GHSAs), characterize the associated vulnerabilities, and examine revie... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-06/07-agents-on-the-patch-path-mining-ai-associated-security-remediation-in-.md"
-    },
-    {
-      "title": "Knowing When to Intervene: Causal Evaluation of AI Agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.09792v1",
-      "date": "2026-11-06",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Current evaluations of agentic AI systems primarily rely on benchmarks. However, the static nature of benchmarks makes them uninformative about the value of auditing interventions at deployment time. For reliable deployment, we often need to determine within an agent's trajectory whether or not to intervene, e.g., by verifying the agent's current output o... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-06/08-knowing-when-to-intervene-causal-evaluation-of-ai-agents.md"
-    },
-    {
-      "title": "CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat 2077AIDataFoundation • 7 days ago • 21",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/2077AIDataFoundation/cyberarena",
-      "date": "2026-11-09",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat 2077AIDataFoundation • 7 days ago • 21 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-09/09-cyberarena-benchmarking-ai-agents-in-live-symmetric-attack-and-defense.md"
-    },
-    {
-      "title": "SimpleAI2026/SimpleTools",
-      "source": "GitHub Search API",
-      "url": "https://github.com/SimpleAI2026/SimpleTools",
-      "date": "2026-11-09",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "纯前端离线开发者工具箱 · Front-end-only offline developer toolbox (Vue 3). Data never leaves your browser. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-09/10-simpleai2026-simpletools.md"
-    },
-    {
-      "title": "Show HN: JavaScript web apps with WASM layout and GPU rendering in 280 KB",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/rkaehn/uniform",
-      "date": "2026-11-07",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Over the past year, I have been working to find a better way to write cross-platform apps. The problems I am trying to solve: - Native frameworks only work on a subset of platforms, so a different implementation of the UI needs to be written per target. - They are updated at the same pace as the platform itself, which forces the developer to split the use... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-07/11-show-hn-javascript-web-apps-with-wasm-layout-and-gpu-rendering-in-280-.md"
-    },
-    {
-      "title": "gnaneshwer23/hsi-core",
-      "source": "GitHub Search API",
-      "url": "https://github.com/gnaneshwer23/hsi-core",
-      "date": "2026-11-09",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Human Systems Intelligence shared evidence-grade edge/claim core (Aksh + ISI) (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-09/12-gnaneshwer23-hsi-core.md"
     }
   ]
 }

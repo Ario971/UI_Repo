@@ -1,10 +1,202 @@
 {
-  "last_checked_at": "2026-12-14T21:49:55.215Z",
+  "last_checked_at": "2026-12-16T00:50:06.109Z",
   "settings": {
     "max_cards": 3,
     "score_threshold": 65
   },
   "candidates": [
+    {
+      "id": "openfabric-systems/simllm",
+      "name": "openfabric-systems/simllm",
+      "url": "https://github.com/openfabric-systems/simllm",
+      "date": "2026-12-16",
+      "source": "GitHub Search API",
+      "category": "github_discovery",
+      "kind": "agent_framework",
+      "compatibility": 92,
+      "momentum": 79,
+      "risk": 32,
+      "integration_effort": 48,
+      "expected_gain": 77,
+      "composite": 77,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "aswin-kevin/orchestrix",
+          "date": "2026-11-18",
+          "topic": "AI dev tools",
+          "similarity": 0.198,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/13-aswin-kevin-orchestrix.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-16)",
+        "Apache-2.0 license",
+        "53 GitHub stars",
+        "GitHub Actions/CI detected"
+      ],
+      "cons": [
+        "README mentions credentials or API tokens"
+      ],
+      "readme_quality": 100,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 2,
+      "dependency_files": [
+        {
+          "name": "pyproject.toml",
+          "summary": "python project; deps requires, build-backend, name, version, description, readme, requires-python, license"
+        }
+      ],
+      "install_commands": [
+        "git clone https://github.com/openfabric-systems/simllm.git",
+        "git submodule update --init third_party/atlahs third_party/htsim",
+        "pip install -e ."
+      ],
+      "risk_flags": [
+        "README mentions credentials or API tokens"
+      ],
+      "why_it_matters": "You saved an article on 2026-11-18 about AI dev tools; this candidate overlaps with \"aswin-kevin/orchestrix\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-16/01-openfabric-systems-simllm.md"
+    },
+    {
+      "id": "rockbenben/aishort-skills",
+      "name": "rockbenben/aishort-skills",
+      "url": "https://github.com/rockbenben/aishort-skills",
+      "date": "2026-12-16",
+      "source": "GitHub Search API",
+      "category": "github_discovery",
+      "kind": "claude_skill",
+      "compatibility": 92,
+      "momentum": 45,
+      "risk": 24,
+      "integration_effort": 40,
+      "expected_gain": 87,
+      "composite": 75,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "Show HN: Mimzie, an agent-neutral alternative to the Claude Suite/Claude Cowork",
+          "date": "2026-11-11",
+          "topic": "AI agents",
+          "similarity": 0.319,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-11/09-show-hn-mimzie-an-agent-neutral-alternative-to-the-claude-suite-claude.md"
+        },
+        {
+          "title": "Show HN: Appstore for your AI (that also checks for malware)",
+          "date": "2026-11-29",
+          "topic": "AI agents",
+          "similarity": 0.272,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-29/07-show-hn-appstore-for-your-ai-that-also-checks-for-malware.md"
+        },
+        {
+          "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+          "date": "2026-12-08",
+          "topic": "AI agents",
+          "similarity": 0.253,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-08/07-show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-16)",
+        "MIT license",
+        "GitHub Actions/CI detected",
+        "README mentions tests or validation"
+      ],
+      "cons": [
+        "No obvious v1 warning, still review upstream code before use"
+      ],
+      "readme_quality": 85,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 3,
+      "dependency_files": [
+        {
+          "name": "package.json",
+          "summary": "deps clawhub, js-yaml, semver, unbash; scripts test, validate, publish:skill, prepublish:skill"
+        }
+      ],
+      "install_commands": [
+        "npx skills add rockbenben/aishort-skills",
+        "npm ci",
+        "npm test",
+        "npm run validate"
+      ],
+      "risk_flags": [],
+      "why_it_matters": "You saved an article on 2026-11-11 about AI agents; this candidate overlaps with \"Show HN: Mimzie, an agent-neutral alternative to the Claude Suite/Claude Cowork\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-16/02-rockbenben-aishort-skills.md"
+    },
+    {
+      "id": "bjdealey/factory",
+      "name": "bjdealey/factory",
+      "url": "https://github.com/bjdealey/factory",
+      "date": "2026-12-16",
+      "source": "GitHub Search API",
+      "category": "github_discovery",
+      "kind": "claude_skill",
+      "compatibility": 92,
+      "momentum": 45,
+      "risk": 32,
+      "integration_effort": 44,
+      "expected_gain": 87,
+      "composite": 73,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "Show HN: Mimzie, an agent-neutral alternative to the Claude Suite/Claude Cowork",
+          "date": "2026-11-11",
+          "topic": "AI agents",
+          "similarity": 0.289,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-11/09-show-hn-mimzie-an-agent-neutral-alternative-to-the-claude-suite-claude.md"
+        },
+        {
+          "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+          "date": "2026-12-08",
+          "topic": "AI agents",
+          "similarity": 0.279,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-08/07-show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents.md"
+        },
+        {
+          "title": "aswin-kevin/orchestrix",
+          "date": "2026-11-18",
+          "topic": "AI dev tools",
+          "similarity": 0.255,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/13-aswin-kevin-orchestrix.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-16)",
+        "MIT license",
+        "GitHub Actions/CI detected",
+        "README mentions tests or validation"
+      ],
+      "cons": [
+        "README mentions credentials or API tokens"
+      ],
+      "readme_quality": 85,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 4,
+      "dependency_files": [
+        {
+          "name": "package.json",
+          "summary": "deps @eslint/js, @types/node, eslint, globals, prettier, typescript; scripts test, typecheck, lint, format, smoke:guard"
+        }
+      ],
+      "install_commands": [
+        "npm ci",
+        "npm test",
+        "npm run lint",
+        "npm run typecheck",
+        "claude plugin validate plugins/factory",
+        "claude plugin eval"
+      ],
+      "risk_flags": [
+        "README mentions credentials or API tokens"
+      ],
+      "why_it_matters": "You saved an article on 2026-11-11 about AI agents; this candidate overlaps with \"Show HN: Mimzie, an agent-neutral alternative to the Claude Suite/Claude Cowork\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-16/03-bjdealey-factory.md"
+    },
     {
       "id": "huggingface/transformers",
       "name": "huggingface/transformers",
@@ -19378,209 +19570,6 @@
       ],
       "why_it_matters": "You saved an article on 2026-09-06 about AI dev tools; this candidate overlaps with \"caiovicentino/opencode-remote\" and may turn that reading into a practical workflow improvement.",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-06/03-caiovicentino-opencode-remote.md"
-    },
-    {
-      "id": "aipoch/open-science",
-      "name": "aipoch/open-science",
-      "url": "https://github.com/aipoch/open-science",
-      "date": "2026-09-05",
-      "source": "GitHub Search API",
-      "category": "github_discovery",
-      "kind": "mcp_server",
-      "compatibility": 100,
-      "momentum": 100,
-      "risk": 30,
-      "integration_effort": 64,
-      "expected_gain": 87,
-      "composite": 84,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "U.S. Department of Energy Launches the Genesis Open Models Initiative and, with Arcee, Unveils Genesis-Science-1 — Its First Open-Weight Model for Scientific Research",
-          "date": "2026-08-08",
-          "topic": "Local LLMs",
-          "similarity": 0.339,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-08-08/17-u-s-department-of-energy-launches-the-genesis-open-models-initiative-a.md"
-        },
-        {
-          "title": "Show HN: Mole – Deep research agent for your terminal",
-          "date": "2026-08-14",
-          "topic": "AI agents",
-          "similarity": 0.293,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-14/06-show-hn-mole-deep-research-agent-for-your-terminal.md"
-        },
-        {
-          "title": "Show HN: Itsuki – open-source memory engine for AI agents (API and MCP)",
-          "date": "2026-08-29",
-          "topic": "AI agents",
-          "similarity": 0.234,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-29/06-show-hn-itsuki-open-source-memory-engine-for-ai-agents-api-and-mcp.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-05)",
-        "Apache-2.0 license",
-        "3541 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "Integration may take more than a quick install",
-        "README mentions credentials or API tokens"
-      ],
-      "readme_quality": 100,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 4,
-      "dependency_files": [
-        {
-          "name": "package.json",
-          "summary": "package metadata could not be parsed"
-        }
-      ],
-      "install_commands": [
-        "git clone https://github.com/aipoch/open-science.git",
-        "npm install",
-        "npm run dev",
-        "npm run build:web",
-        "npm run dev:web",
-        "claude setup-token"
-      ],
-      "risk_flags": [
-        "README mentions credentials or API tokens"
-      ],
-      "why_it_matters": "You saved an article on 2026-08-08 about Local LLMs; this candidate overlaps with \"U.S. Department of Energy Launches the Genesis Open Models Initiative and, with Arcee, Unveils Genesis-Science-1 — Its First Open-Weight Model for Scientific Research\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-05/01-aipoch-open-science.md"
-    },
-    {
-      "id": "orwa-mahmoud/nightshift",
-      "name": "orwa-mahmoud/nightshift",
-      "url": "https://github.com/orwa-mahmoud/nightshift",
-      "date": "2026-09-05",
-      "source": "GitHub Search API",
-      "category": "github_discovery",
-      "kind": "agent_framework",
-      "compatibility": 79,
-      "momentum": 74,
-      "risk": 40,
-      "integration_effort": 44,
-      "expected_gain": 77,
-      "composite": 71,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Bennyoooo/write-like-me",
-          "date": "2026-08-06",
-          "topic": "AI agents",
-          "similarity": 0.347,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-06/06-bennyoooo-write-like-me.md"
-        },
-        {
-          "title": "Show HN: Mint MCP – Generate 3D assets from coding agents",
-          "date": "2026-08-04",
-          "topic": "AI agents",
-          "similarity": 0.343,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-04/06-show-hn-mint-mcp-generate-3d-assets-from-coding-agents.md"
-        },
-        {
-          "title": "Show HN: Zaivern Code – a Rust cockpit for parallel AI coding agents",
-          "date": "2026-08-07",
-          "topic": "AI agents",
-          "similarity": 0.322,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-07/06-show-hn-zaivern-code-a-rust-cockpit-for-parallel-ai-coding-agents.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-05)",
-        "MIT license",
-        "51 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "README mentions credentials or API tokens",
-        "May require elevated privileges"
-      ],
-      "readme_quality": 100,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 4,
-      "dependency_files": [],
-      "install_commands": [
-        "codex plugin marketplace add orwa-mahmoud/nightshift",
-        "codex plugin add nightshift@nightshift",
-        "codex -a never -s danger-full-access",
-        "codex exec resume",
-        "docker ps"
-      ],
-      "risk_flags": [
-        "README mentions credentials or API tokens",
-        "May require elevated privileges"
-      ],
-      "why_it_matters": "You saved an article on 2026-08-06 about AI agents; this candidate overlaps with \"Bennyoooo/write-like-me\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-05/02-orwa-mahmoud-nightshift.md"
-    },
-    {
-      "id": "ivashhchenko/channelindex-mcp",
-      "name": "ivashhchenko/channelindex-mcp",
-      "url": "https://github.com/ivashhchenko/channelindex-mcp",
-      "date": "2026-09-05",
-      "source": "GitHub Trending",
-      "category": "github_discovery",
-      "kind": "mcp_server",
-      "compatibility": 88,
-      "momentum": 45,
-      "risk": 35,
-      "integration_effort": 48,
-      "expected_gain": 87,
-      "composite": 71,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "how to setup llama.cpp and blender to make lovely 3d stuff together",
-          "date": "2026-08-28",
-          "topic": "Local LLMs",
-          "similarity": 0.401,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-08-28/16-how-to-setup-llama-cpp-and-blender-to-make-lovely-3d-stuff-together.md"
-        },
-        {
-          "title": "qgeng1465/bio-mcp",
-          "date": "2026-08-11",
-          "topic": "AI dev tools",
-          "similarity": 0.364,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-08-11/13-qgeng1465-bio-mcp.md"
-        },
-        {
-          "title": "Show HN: MCP Tool Definition Quality Score (TDQS) Spec",
-          "date": "2026-09-03",
-          "topic": "AI dev tools",
-          "similarity": 0.346,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-09-03/10-show-hn-mcp-tool-definition-quality-score-tdqs-spec.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-05)",
-        "MIT license",
-        "README includes install commands",
-        "Matches 3 saved Feed article(s)"
-      ],
-      "cons": [
-        "No obvious v1 warning, still review upstream code before use"
-      ],
-      "readme_quality": 78,
-      "has_ci": false,
-      "has_tests": false,
-      "setup_steps_count": 2,
-      "dependency_files": [
-        {
-          "name": "package.json",
-          "summary": "deps none; scripts start, test"
-        }
-      ],
-      "install_commands": [
-        "npx channelindex-mcp"
-      ],
-      "risk_flags": [],
-      "why_it_matters": "You saved an article on 2026-08-28 about Local LLMs; this candidate overlaps with \"how to setup llama.cpp and blender to make lovely 3d stuff together\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-05/03-ivashhchenko-channelindex-mcp.md"
     }
   ]
 }
