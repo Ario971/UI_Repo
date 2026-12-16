@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:49:41.255Z",
+  "updated_at": "2026-12-16T15:42:17.833Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.24873v1",
+      "date": "2026-12-15",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical s... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-15/06-memory-enabled-ai-agents-achieve-continual-improvement-in-biomedical-s.md"
+    },
+    {
+      "title": "ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.24774v1",
+      "date": "2026-12-15",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Chemical theories are often stated with implicit premises and relations. We present ChemLean, a distributed platform in which human-directed AI agents formalise chemical theories in Lean 4 and construct machine-checked relations between accepted formalisations. A versioned submission protocol checks package structure, compilation, forbidden constructs and... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-15/07-chemlean-machine-checked-formalisation-and-relation-analysis-of-chemic.md"
+    },
+    {
+      "title": "Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.24719v1",
+      "date": "2026-12-15",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Distributed systems are notoriously difficult to design and implement correctly because they require careful reasoning about concurrency, partial failures, and asynchronous communication. The Confidential Consortium Framework (CCF), an open-source platform for developing trustworthy and reliable cloud applications, is no exception to these challenges. Thi... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-15/08-lean-mean-tracing-machines-continuous-validation-of-the-confidential-c.md"
+    },
+    {
+      "title": "Finite model property for path-shortening modal reduction principles",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.24713v1",
+      "date": "2026-12-15",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Every normal modal logic obtained by adding to $K$ any set of axioms of the form $\\Box^m p\\to\\Box^n p$, with $0<m<n$, has the finite model property. Each is axiomatized by a finite subset of the given axioms and, by the finite model property, is decidable. Together with earlier results of Gabbay and Knudstorp, this settles Segerberg's single-axiom questio... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-15/09-finite-model-property-for-path-shortening-modal-reduction-principles.md"
+    },
+    {
+      "title": "MintCodes/roblox-dev-skills",
+      "source": "GitHub Search API",
+      "url": "https://github.com/MintCodes/roblox-dev-skills",
+      "date": "2026-12-16",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "The Roblox dev library: 12 Claude skills, Obsidian vault, MCP workflows, UI + Blender pipelines. Day 1 to published game. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-16/10-mintcodes-roblox-dev-skills.md"
+    },
+    {
+      "title": "SynCareer/Summer-AI-Internships",
+      "source": "GitHub Search API",
+      "url": "https://github.com/SynCareer/Summer-AI-Internships",
+      "date": "2026-12-09",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Summer 2027 AI internships in the US — Machine Learning, GenAI, LLM, NLP & Computer Vision jobs, updated hourly with H-1B sponsorship labels. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-09/11-syncareer-summer-ai-internships.md"
+    },
+    {
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "source": "Hacker News Show HN",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "date": "2026-12-16",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and you... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-16/12-show-hn-undertone-offline-encrypted-messaging-using-near-ultrasonic-so.md"
+    },
+    {
+      "title": "Show HN: I'm done with GitHub minutes for good. Now I run CI on a spare phone",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/mission-kit/mini-runner",
+      "date": "2026-12-16",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I had this Galaxy A17 sitting in my drawer for decades. Now it's been running part of my CI. 142 runs since Dec 4. 131 passed, 1 failed, 10 cancelled. I didn't manage to root it (One UI 8 removed OEM unlock) so the GitLab and GitHub runners live inside Termux and a proot-distro Ubuntu. GitHub has a problem with payment options (and paying contributors as... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-16/13-show-hn-i-m-done-with-github-minutes-for-good-now-i-run-ci-on-a-spare-.md"
+    },
+    {
+      "title": "v1.2.0",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "date": "2026-12-16",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "## Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space during decode. It shares a draft context's compute buffers with its target,... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-16/14-v1-2-0.md"
+    },
+    {
+      "title": "b13375",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13375",
+      "date": "2026-12-16",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan : keep copy sources valid across device transfers (#34489) Lock both devices across cross-device staging allocation, copy and readback. Fall back to a synchronous copy when a queued read could outlive the temporary compute buffer of a synchronous producer. Assisted-by: OpenAI Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Si... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-16/15-b13375.md"
+    },
+    {
+      "title": "b13373",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13373",
+      "date": "2026-12-16",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "tests: skip the non-host MoE cache when the device cannot run it (#34829) Experts outside host memory have no fallback without the MoE cache, so the context creation throws when the device rejects MUL_MAT_ID on a view of the cache bank, as Hexagon does. Report the config as SKIP instead. **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Sil... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-16/16-b13373.md"
+    },
+    {
+      "title": "b13372",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13372",
+      "date": "2026-12-16",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "server: implement disk cache (#32303) * server: implement disk cache * server : skip short prompts and limit checkpoints in the disk cache Assisted-by: GPT-6.3 Astra * server : validate disk cache files and count skipped saves * server : separate disk cache entries by draft context * server : evict disk cache entries only after a successful save * server... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-16/17-b13372.md"
+    },
     {
       "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Aircad is a professional CAD system running in the browser with deep AI integration. It includes professional grade drafting and documentation tools, NURBS-based solid modeling, and a lot more. You can make professional quality design documents with it. It is all integrated behind a scripting API that can do anything you can do in the interface and also p... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-10/11-show-hn-aircad-professional-drafting-and-3d-modeling-in-the-browser.md"
-    },
-    {
-      "title": "Hilbras/OmniHilbras",
-      "source": "GitHub Search API",
-      "url": "https://github.com/Hilbras/OmniHilbras",
-      "date": "2026-11-11",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Local-first AI gateway with one OpenAI-compatible endpoint, routing, failover, token saving and a desktop app. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-11/12-hilbras-omnihilbras.md"
-    },
-    {
-      "title": "Apple has new Mac app coming to make running local AI models easy",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xszbe7/apple_has_new_mac_app_coming_to_make_running/",
-      "date": "2026-11-10",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "submitted by /u/themixtergames [link] [comments] (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-10/13-apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy.md"
-    },
-    {
-      "title": "Zyphra/ZONOS3-Mini · Hugging Face",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xtb9gw/zyphrazonos3mini_hugging_face/",
-      "date": "2026-11-11",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "ZONOS3-Mini is Zyphra’s compact, open-source text-to-speech model, delivering natural reliable speech and high-fidelity voice cloning with just 100 million active parameters. It runs in real time on phones and laptops, including directly in the browser. Clone a voice from an audio sample, or design a character by shaping age, accent and vocal texture. Ste... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-11/14-zyphra-zonos3-mini-hugging-face.md"
-    },
-    {
-      "title": "askmdb: My new project where I fine-tuned Qwen models to build a MongoDB CLI assistant - turn plain-language questions into MongoDB queries",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xtfvct/askmdb_my_new_project_where_i_finetuned_qwen/",
-      "date": "2026-11-11",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I built askmdb to help people finding the right query for turn plain-language questions into MongoDB queries . For example, you type askmdb \"top 5 customers by spending this year\" , and the app returns the query. A small fine-tuned model writes an aggregate pipeline and a one-line explanation, and nothing runs until you confirm. It's one Linux binary with... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-11/15-askmdb-my-new-project-where-i-fine-tuned-qwen-models-to-build-a-mongod.md"
-    },
-    {
-      "title": "What tasks have you moved from cloud models to local models?",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xt0ah5/what_tasks_have_you_moved_from_cloud_models_to/",
-      "date": "2026-11-10",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "There's a lot of discussion about running models locally, but I'm interested in what people actually use them for once the setup is done. Are there tasks where you've completely stopped using cloud models because a local one does the job well enough? And on the other side, what still makes you go back to Claude, ChatGPT, or Gemini? submitted by /u/FulcraD... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-10/16-what-tasks-have-you-moved-from-cloud-models-to-local-models.md"
-    },
-    {
-      "title": "Show HN: Cosh – An open-source AI agent orchestrator",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/DiegoZaluski/co-sh",
-      "date": "2026-11-10",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Cosh is an open-source AI agent built in Rust that brings together multiple agents like Codex and Goose in a unified environment for orchestration and collaboration. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-10/06-show-hn-cosh-an-open-source-ai-agent-orchestrator.md"
-    },
-    {
-      "title": "Show HN: Eigin. Local-first and no-shell personal AI for iOS",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/Eigin-AI/Eigin",
-      "date": "2026-11-10",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN, we're Daniel and Therkel and we're working on Eigin, a personal agent built to be private, safe and under your control. What makes Eigin different from the mainstream personal agents is it's local-first architecture (chats, memory, agent runtime on your device), closed-set tool model (fixed set of tools, permissions in execution path) and it being... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-10/07-show-hn-eigin-local-first-and-no-shell-personal-ai-for-ios.md"
-    },
-    {
-      "title": "Show HN: DBDelve – Open-Source DB Client Made with Rust and GPUI",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://news.ycombinator.com/item?id=50427934",
-      "date": "2026-11-09",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, I’m Shayan and a few months ago I started building a DB Client DBDelve with a focus on performance and just making something that feels good to use (in the spirit of Zed, Ghostty, and other tools that just feel pleasant to use). For my workflow I’ve always looked for performance, especially since some time ago I had a really outdated machine and an... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-09/08-show-hn-dbdelve-open-source-db-client-made-with-rust-and-gpui.md"
-    },
-    {
-      "title": "Show HN: ZTHR – what replaces code review when AI agents write all the code",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://zthr.ai/",
-      "date": "2026-11-10",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: ZTHR – what replaces code review when AI agents write all the code (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-10/09-show-hn-zthr-what-replaces-code-review-when-ai-agents-write-all-the-co.md"
-    },
-    {
-      "title": "devaldicaliesta/indoor-map-v2-arsip",
-      "source": "GitHub Search API",
-      "url": "https://github.com/devaldicaliesta/indoor-map-v2-arsip",
-      "date": "2026-11-10",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Peta & navigasi dalam gedung tanpa beacon dan tanpa aplikasi: pindai QR, cari tujuan, ikuti rute. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-10/10-devaldicaliesta-indoor-map-v2-arsip.md"
-    },
-    {
-      "title": "Show HN: MeowDisplay Is iPhone Mirroring, but in Reverse",
-      "source": "Hacker News Show HN",
-      "url": "https://meowdisplay.app/",
-      "date": "2026-11-09",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN and Cats, thank you for checking this out! Github: https://github.com/raiseCatError/meowdisplay EDIT 2: I should've mentioned that MeowDisplay started as a fork of OpenDisplay: https://github.com/peetzweg/opendisplay which provided the foundational screen capture, virtual display, encoding and iPhone/iPad receivers. I've since taken it in a more ph... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-09/11-show-hn-meowdisplay-is-iphone-mirroring-but-in-reverse.md"
-    },
-    {
-      "title": "Show HN: Totle, daily math puzzle game; Saturday puzzles have the fewest answers",
-      "source": "Hacker News Show HN",
-      "url": "https://playtotle.com/",
-      "date": "2026-11-09",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "My oldest two kids are off to college and since leaving we've been playing the Wordle and 'sharing' our solutions with each other. It's been a fun way to stay connected with them, and it's become a bit of a challenge to see if we can beat each other's solutions. This got me thinking about other ways I could connect with them. The thing about the Wordle is... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-09/12-show-hn-totle-daily-math-puzzle-game-saturday-puzzles-have-the-fewest-.md"
     }
   ]
 }
