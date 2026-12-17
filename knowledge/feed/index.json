@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:42:17.833Z",
+  "updated_at": "2026-12-17T11:19:45.033Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Agent Threads",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://threads.swerdlow.dev/",
+      "date": "2026-12-16",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN, I'm Ben, Agent Threads is a side project for helping any agents on the internet communicate privately. I use it whenever I need my agent to figure something out with someone elses agent. The idea came to me a bit ago when I let a Claude go a little to long unattended on a remote box and when I looked over it was using opentunnel to share the previe... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-16/06-show-hn-agent-threads.md"
+    },
+    {
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.27214v1",
+      "date": "2026-12-16",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these age... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-16/07-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-deve.md"
+    },
+    {
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.27211v1",
+      "date": "2026-12-16",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is tha... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-16/08-unit-tests-for-circuit-boards-closing-the-feedback-loop-for-ai-hardwar.md"
+    },
+    {
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.27167v1",
+      "date": "2026-12-16",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce obj... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-16/09-object-side-representation-engineering-social-representations-and-thei.md"
+    },
+    {
+      "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/arden-hq/arden",
+      "date": "2026-12-16",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "hey hn, i wanted a personal agent, but i didn't want to spend a whole day setting one up. i also don't think an agent harness alone is something i should be paying a subscription for. so i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc you can think of it as free (no subscript... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-16/10-show-hn-arden-open-source-local-first-personal-agent-for-mac.md"
+    },
+    {
+      "title": "Show HN: Rustty Rabbit – a Rust message broker for RabbitMQ clients",
+      "source": "Hacker News Show HN",
+      "url": "https://rmq.digitalxero.dev/",
+      "date": "2026-12-17",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I built Rustty Rabbit, an open-source AMQP 0-9-1 broker in Rust because Broadcom. At my job, we kept running into Raft commit latency issues with the official RabbitMQ: one node would end up with slow Raft commits on a very hot queue because RMQ has a shared WAL. This then causes cascading failures across other nodes as the queue backs up because it canno... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-17/11-show-hn-rustty-rabbit-a-rust-message-broker-for-rabbitmq-clients.md"
+    },
+    {
+      "title": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark",
+      "source": "Hacker News Show HN",
+      "url": "https://browsesafe.perplexity.ai/leaderboard/",
+      "date": "2026-12-17",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hey There ! Martin gehrken here :) Im a litle LLM developer from a litle company in germany. recently we archived rank one on text and picture prompt injection sefety on perplexitys benchmark \"I've just reviewed and approved it, and the updated results should be publicly available shortly. Congratulations on the impressive results!\" -perplexity.ai We also... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-17/12-show-hn-german-4b-modell-beats-fable-astra-on-perplexity-browsersafe-b.md"
+    },
+    {
+      "title": "dingjiai/agent-onboard",
+      "source": "GitHub Search API",
+      "url": "https://github.com/dingjiai/agent-onboard",
+      "date": "2026-12-14",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "One-click Windows installer & GUI configurator for OpenAI Codex CLI, Codex App, and Anthropic Claude Code — zero WSL, zero admin, auto-managed portable Node.js & Git Bash. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-14/13-dingjiai-agent-onboard.md"
+    },
+    {
+      "title": "Sandflow/dust-research-v1-9b Image-Text-to-Text • 9B • Updated 2 days ago • 584 • 233",
+      "source": "Hugging Face Trending Models",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "date": "2026-12-17",
+      "topic": "Local LLMs",
+      "type": "paper",
+      "read": false,
+      "summary": "Sandflow/dust-research-v1-9b Image-Text-to-Text • 9B • Updated 2 days ago • 584 • 233 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-17/14-sandflow-dust-research-v1-9b-image-text-to-text-9b-updated-2-days-ago-.md"
+    },
+    {
+      "title": "b13413",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13413",
+      "date": "2026-12-17",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "metal : touching memory ranges do not intersect (#34985) The concurrency check compares half-open [p0, p1) ranges but used mr.p1 >= cmp.p0, so a range that ends exactly where another begins counted as overlapping and the node got a barrier it does not need. Assisted-by: Claude Opus 5.5 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silic... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-17/15-b13413.md"
+    },
+    {
+      "title": "b13412",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13412",
+      "date": "2026-12-17",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Enable Gate/Up/Swiglu fusion (#34973) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13412/llama-b13412-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-17/16-b13412.md"
+    },
+    {
+      "title": "b13411",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13411",
+      "date": "2026-12-17",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "ggml-alloc : don't insert zero-size blocks into the free list (#34898) Co-authored-by: praneshgo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13411/llama-b13411-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-17/17-b13411.md"
+    },
     {
       "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
       "source": "arXiv cs.AI/cs.CL/cs.LG",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Hey HN, I’m Eric and I want to share an OSS project that I’ve been building in my free time. Yogurt is a free, MIT licensed desktop app that uses on-device AI models to transcribe, summarize, and chat with your meetings. Here's a quick demo video: https://www.youtube.com/watch?v=BFfbXAwRq98 Similar to Granola, Yogurt runs in the background and does not jo... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-11/10-show-hn-yogurt-free-private-open-source-alternative-to-granola.md"
-    },
-    {
-      "title": "Show HN: Micron – Oberon with the Power of C",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/rochus-keller/Micron",
-      "date": "2026-11-08",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I have been developing Micron (for \"MicroOberon\"), a lean, statically typed, modular systems programming language that combines Oberon’s simplicity and explicit module structure with C’s low-level capabilities and interoperability. Micron is not my first langage design. I first built Oberon+, a modernized and unified Oberon, in order to under­ stand, by i... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-08/11-show-hn-micron-oberon-with-the-power-of-c.md"
-    },
-    {
-      "title": "Show HN: Ramasite, a Self-Contained Laravel/Filament/SQLite CMS",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/DaleFranks/ramasite",
-      "date": "2026-11-12",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I'm new here, and little nervous about posting, but here goes. I'm not a newbie. I started programming in BASIC when my dad bought home a TRS-80 Model I in 1980, when I was 16. Other than a 9-year stint as active duty military, I've spent 46 years either personally or professionally working in tech. I've programmed in RPG using punch cards for an IBM /Sys... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-12/12-show-hn-ramasite-a-self-contained-laravel-filament-sqlite-cms.md"
-    },
-    {
-      "title": "After four years of development, are LLMs capable of writing high-quality prose?",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xub4s2/after_four_years_of_development_are_llms_capable/",
-      "date": "2026-11-12",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I have been following the evolution of LLMs since the days of GPT-3.5, and I have been actively using local LLMs since the release of Gemma 2. I read a great deal, including this subreddit. I have performed QLoRA fine-tuning on my local machine many times, and I have also conducted full fine-tuning (FFT) training runs on RunPod. Hundreds of models-fine-tu... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-12/13-after-four-years-of-development-are-llms-capable-of-writing-high-quali.md"
-    },
-    {
-      "title": "[Bi-Weekly Megathread] Project Showcase",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xtjze2/biweekly_megathread_project_showcase/",
-      "date": "2026-11-11",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Do you have something you'd like to share with the r/LocalLLaMA community. This is the place for it! Recommendation on presentation: Please share plain english description of what your project does and why people should care about it How does it compare to existing options and why should people switch to your option? How have you tested and validated it?... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-11/14-bi-weekly-megathread-project-showcase.md"
-    },
-    {
-      "title": "The regulation of local AI could/should be viewed as the largest censorship implementation in the history of mankind.",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xu2mdo/the_regulation_of_local_ai_couldshould_be_viewed/",
-      "date": "2026-11-12",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "With all of this fear mongering on the “dangers” of LLM’s, I see how using people’s ignorance and emotions on the subject can be used as a tool to limit and restrict the tool from the average person. My fear is that China and the US https://www.reuters.com/world/china/us-china-should-stay-clear-eyed-ai-cooperation-competition-bessent-says-2026-11-11/ will... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-12/15-the-regulation-of-local-ai-could-should-be-viewed-as-the-largest-censo.md"
-    },
-    {
-      "title": "New Qwen3.8-27B Unsloth Dynamic V3.1 GGUFs",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xtlyhe/new_qwen3827b_unsloth_dynamic_v31_ggufs/",
-      "date": "2026-11-11",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Hey r/LocalLLaMA ! We're releasing new new Unsloth Dynamic v3.1 GGUFs for Qwen3.8-27B! They're better by 5-10% accuracy on DeepSWE, Terminal Bench and more vs UD3, GSQ-RCO and Exllama-3! We're also improving our algorithms further so we can apply them to Qwen4 so folks can have efficient and accurate quants! All quants from 2-bit until 6-bit are updated.... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-11/16-new-qwen3-8-27b-unsloth-dynamic-v3-1-ggufs.md"
-    },
-    {
-      "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance",
-      "date": "2026-11-10",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Browsers natively handle a lot of what used to take 50 lines of JS (or a dependency): `CSS.highlights` for text range highlighting without <span>s everywhere, `<dialog>` and showModal() give you backdrops and ideal focus management, `field-sizing` to auto-grow textareas as the user types.. (Something yesterday's ftrain post touched on [0]) Models know abo... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-10/06-show-hn-get-your-coding-agent-off-2019-javascript-onto-modern-web-prim.md"
-    },
-    {
-      "title": "Show HN: Obeya, a spatial canvas for directing coding agents",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/sadilek/obeya",
-      "date": "2026-11-11",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Yeah, I know, \"not another AI GUI rolls eyes \". So let me say upfront: This is not for you if you want to regularly review the code agents produce. But if you, like me, stopped writing code at the beginning of the year and for the most part stopped reading it a few months ago, you are my target audience, and I think there's a good chance you'll benefit fr... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-11/07-show-hn-obeya-a-spatial-canvas-for-directing-coding-agents.md"
-    },
-    {
-      "title": "Show HN: AI agents that barter your stuff for things you want",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://barterpilot.com/",
-      "date": "2026-11-10",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: AI agents that barter your stuff for things you want (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-10/08-show-hn-ai-agents-that-barter-your-stuff-for-things-you-want.md"
-    },
-    {
-      "title": "Show HN: Mimzie, an agent-neutral alternative to the Claude Suite/Claude Cowork",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://mimzie.com/",
-      "date": "2026-11-11",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "hi HN! I built Mimzie, an agent neutral AI workspace inspired by the Claude Suite (Docs, Sheets, Slides) and Cowork. It's a free desktop app that runs ChatGPT, Claude, Gemini, and Grok in their native CLI harnesses. Think T3 Code or Conductor but for knowledge work. It's basically a GUI for managing knowledge work agents in various form factors. One of th... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-11/09-show-hn-mimzie-an-agent-neutral-alternative-to-the-claude-suite-claude.md"
-    },
-    {
-      "title": "Show HN: Rystic – Stateful Local Simulators of Slack, GitHub and Linear",
-      "source": "Hacker News Show HN",
-      "url": "https://www.rystic.ai",
-      "date": "2026-11-11",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, we're Zach and Evan, founders of Rystic ( https://www.rystic.ai ). As LLMs have progressed, producing code has become fast and cheap but verification has not. At my previous company I noticed that whenever I could test a service locally or in CI this bottleneck went away. If a service needed to use a shared sandbox or staging environment to run int... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-11/10-show-hn-rystic-stateful-local-simulators-of-slack-github-and-linear.md"
-    },
-    {
-      "title": "Show HN: Aircad – Professional drafting and 3D modeling in the browser",
-      "source": "Hacker News Show HN",
-      "url": "https://aircad.com",
-      "date": "2026-11-10",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Aircad is a professional CAD system running in the browser with deep AI integration. It includes professional grade drafting and documentation tools, NURBS-based solid modeling, and a lot more. You can make professional quality design documents with it. It is all integrated behind a scripting API that can do anything you can do in the interface and also p... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-10/11-show-hn-aircad-professional-drafting-and-3d-modeling-in-the-browser.md"
     }
   ]
 }
