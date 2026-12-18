@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:19:45.033Z",
+  "updated_at": "2026-12-18T10:52:12.865Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://whiteboard.build/",
+      "date": "2026-12-17",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a ma... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-17/06-show-hn-whiteboard-yc-w26-code-review-for-the-10k-line-pr.md"
+    },
+    {
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://www.impulselabs.ai/",
+      "date": "2026-12-17",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP. Coding agents are g... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-17/07-show-hn-we-built-an-ml-engineer-agent-that-topped-openai-s-mle-bench.md"
+    },
+    {
+      "title": "Show HN: Turf – a new OpenTofu-based engine, MCP-native",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://turf.build/get-started/",
+      "date": "2026-12-17",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hi, let me introduce Turf, a new IaC tool derived from OpenTofu and designed to power autonomous infrastructure agents. Turf provides: - an MCP-native interface for planning and applying HCL configurations - a new TF engine built upon a durable execution framework (restate.dev) - functionality rivaling HCP Terraform incl. continuous drift detection, multi... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-17/08-show-hn-turf-a-new-opentofu-based-engine-mcp-native.md"
+    },
+    {
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.29424v1",
+      "date": "2026-12-17",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world ta... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-17/09-frontiercutbench-benchmarking-ai-agents-for-professional-video-editing.md"
+    },
+    {
+      "title": "igal-abachi-dev/Orion-OS",
+      "source": "GitHub Search API",
+      "url": "https://github.com/igal-abachi-dev/Orion-OS",
+      "date": "2026-12-18",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Orion-OS - future-ready ai native OS with Quartz kernel: a capability-based Rust microkernel (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-18/10-igal-abachi-dev-orion-os.md"
+    },
+    {
+      "title": "firstAbbdullah/aitools",
+      "source": "GitHub Search API",
+      "url": "https://github.com/firstAbbdullah/aitools",
+      "date": "2026-12-09",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "firstAbbdullah/aitools Stars: 0 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-09/11-firstabbdullah-aitools.md"
+    },
+    {
+      "title": "lesong521-cell/COMSOL-MCP",
+      "source": "GitHub Search API",
+      "url": "https://github.com/lesong521-cell/COMSOL-MCP",
+      "date": "2026-12-18",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Verification-first COMSOL Multiphysics MCP server (6.1-6.4). 24 tools, offline Mock & .mph inspector, live COMSOL 6.4 benchmarks, Python & Java export. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-18/12-lesong521-cell-comsol-mcp.md"
+    },
+    {
+      "title": "hlangdev/h-lang",
+      "source": "GitHub Search API",
+      "url": "https://github.com/hlangdev/h-lang",
+      "date": "2026-12-18",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "A hybrid high-level and low-level language for x86_64 and ARM. Built to scale up or down as you need it. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-18/13-hlangdev-h-lang.md"
+    },
+    {
+      "title": "b13435",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+      "date": "2026-12-17",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "common : add --moe-cache-fit to pick the MoE cache arguments (#34318) * common : add --moe-cache-fit to pick the MoE cache arguments - common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in the CPU, --moe-cache-mib, --moe-cache-cpu-share, --load-mode, --threads, -... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-17/14-b13435.md"
+    },
+    {
+      "title": "b13433",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
+      "date": "2026-12-17",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "models: add Aion Instruct support (#34205) * Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f * Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f * Aion Instruct architecture coverage tests. Assisted-by: MAI Code 2 Copilot-Session: 38acba0... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-17/15-b13433.md"
+    },
+    {
+      "title": "b13432",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
+      "date": "2026-12-17",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "cuda, ggml : fix compiler warnings (#34896) * cuda : fix unused variable warnings - fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage loading path, so declare it there instead of at function scope - mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the BF16 path - norm.cu: mark mul4 as maybe_unused, matching mulc/addc Assisted... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-17/16-b13432.md"
+    },
+    {
+      "title": "b13418",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13418",
+      "date": "2026-12-17",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751) * hip : avoid RDNA3 MMQ spills in the J=32 kernel * hip : use a constexpr unroll count for the J=32 MMQ loop **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-macos-arm64.tar.gz) - macOS App... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-17/17-b13418.md"
+    },
     {
       "title": "Show HN: Agent Threads",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Hello! All started with 4 million requests / day on rocketgit.com (AGPL git hosting). Instead of thousands. Enough is enough! Presentation (8 pages): https://rocketgit.com/user/catalinux/ai-drop/artefacts/downl... So, I built AI-drop free-software project (AGPL) to block this kind of crawlers. rocketgit.com has a very restrictive robots.txt (only around 1... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-13/08-show-hn-ai-drop-project-drop-traffic-fast-from-misbehaving-crawlers-ag.md"
-    },
-    {
-      "title": "Show HN: Cerulion – ROS 2-compatible robotics runtime with multi-process replay",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/cerulion-inc/cerulion",
-      "date": "2026-11-12",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN! I'm Lakshay. Raveen and I have built Cerulion, a ROS2-compatible robotics runtime written in Rust. We've worked hard on lowering IPC transport latencies without making the single process tradeoff or forcing POD message types. These fast multi-process graphs can then be resimmed deterministically, and existing ROS2 nodes/launch files can run unmodi... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-12/09-show-hn-cerulion-ros-2-compatible-robotics-runtime-with-multi-process-.md"
-    },
-    {
-      "title": "Show HN: Grow any hobby (skills for humans not AI)",
-      "source": "Hacker News Show HN",
-      "url": "https://grow-bonsai.app/",
-      "date": "2026-11-13",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "\"Skills for humans\" is what originally sparked me to create this app. Everyone was so focused on AI skills that it was kinda sad. I wanted to create an app focused on people and to help people grow. Let me know what you think! Developing this helped me stay sane. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-13/10-show-hn-grow-any-hobby-skills-for-humans-not-ai.md"
-    },
-    {
-      "title": "alejandro-technology/poe-core",
-      "source": "GitHub Search API",
-      "url": "https://github.com/alejandro-technology/poe-core",
-      "date": "2026-11-13",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Poe's core engine, a local AI assistant built on the Headless Agent Runtime architecture: it exposes a local HTTP API that can be used by any standalone UI (e.g., `poe-ui`, a Tauri + React desktop client). Primary LLM: Anthropic Claude via `@anthropic-ai/sdk`. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-13/11-alejandro-technology-poe-core.md"
-    },
-    {
-      "title": "Jensen Huang's mistake was being too pro LocalAI, which was a threat to companies like ClosedAI and Anthropic which are about to go IPO",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xujb7c/jensen_huangs_mistake_was_being_too_pro_localai/",
-      "date": "2026-11-12",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "submitted by /u/Limp_Classroom_2645 [link] [comments] (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-12/12-jensen-huang-s-mistake-was-being-too-pro-localai-which-was-a-threat-to.md"
-    },
-    {
-      "title": "I trained DiffusionGemma to be an abstract expressionist",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xv5svo/i_trained_diffusiongemma_to_be_an_abstract/",
-      "date": "2026-11-13",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "DiffusionGemma, a text diffusion model built on a Gemma 4 backbone, can be adapted into a shitty image generation model. Maybe the ship sank? You may be asking yourself, \"WTF, why would you want to do that?\" And you would be right to ask. This is honestly kinda useless, but I still think it's pretty neat . Also, fair warning, being on a team of one means... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-13/13-i-trained-diffusiongemma-to-be-an-abstract-expressionist.md"
-    },
-    {
-      "title": "Lawyer with too many GPUs, part 5: DeepSeek-V4.1-Flash at near-NVFP4 quality on eight V100s from 2018. 524K context, 100+ tok/s decode, ~160 tok/s with two chats at once, and my legal harness now runs on it, 100% local",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xus81t/lawyer_with_too_many_gpus_part_5_deepseekv41flash/",
-      "date": "2026-11-12",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "From about February 2026 to July 2026, I spent an immense amount of time building a legal harness to make Claude more predictable. It worked well. I tried to build the same thing that ran local models. That did not work. And then Opus improved so much that it would often skip my harness without me noticing. It still has a harness with hooks, but it's loos... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-12/14-lawyer-with-too-many-gpus-part-5-deepseek-v4-1-flash-at-near-nvfp4-qua.md"
-    },
-    {
-      "title": "I ran the same Halloween animation prompt through five coding agents on one local Qwen model",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xv5dsb/i_ran_the_same_halloween_animation_prompt_through/",
-      "date": "2026-11-13",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I gave Claude Code, OpenCode, GitHub Copilot Desktop, Pi, and Codex the same prompt to build a looping pixel-art Halloween diorama. I pointed all five at the same local model, Qwen3.8 Flash Next (Unsloth UD-Q4_K_XL) , served by Halogen. The attached video shows 30 seconds of each result playing together. ### My setup - CPU/GPU: AMD Ryzen AI Max+ 395 (Stri... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-13/15-i-ran-the-same-halloween-animation-prompt-through-five-coding-agents-o.md"
-    },
-    {
-      "title": "Show HN: Klad, a paint app your coding agent can drive (source-available)",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/klad-app/klad",
-      "date": "2026-11-11",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "I've been developing applications for a long time and have turned to game development as well lately. One of the things that frustrated me the most was that using AI agents for game development is very annoying in the art department. Your only options right now are to either use an image genAI model and roll the dice every time you want to make an edit, o... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-11/06-show-hn-klad-a-paint-app-your-coding-agent-can-drive-source-available.md"
-    },
-    {
-      "title": "Show HN: Aq – an attention queue TUI for Claude Code",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/nodo-labs-uk/attention-queue",
-      "date": "2026-11-11",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi, here's a TUI we originally created for internal use. The goal is to be able to control multiple Claude Code sessions running in parallel while being able to review the changes and to understand the design choices the agents make. The key design principles are: - the programmer's attention is the bottleneck, so instead of cycling between sessions to fi... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-11/07-show-hn-aq-an-attention-queue-tui-for-claude-code.md"
-    },
-    {
-      "title": "Verifiable Agentic Traffic Class: A Policed Quality-of-Service Mechanism for Agentic AI Traffic, Evaluated from Simulation to Real-Kernel Adversarial Testing",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.14211v1",
-      "date": "2026-11-10",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Software agents built on large language models generate traffic unlike human web traffic, yet routers have no class for it and cannot verify a sender's claim to be an agent. This paper proposes the Verifiable Agentic Traffic Class (VATC), which combines a reserved Differentiated Services Code Point (DSCP) value declaring agent traffic, a router-side class... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-10/08-verifiable-agentic-traffic-class-a-policed-quality-of-service-mechanis.md"
-    },
-    {
-      "title": "BioXArena-Pro: a research-grade benchmark for autonomous biomedical machine learning agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.13994v1",
-      "date": "2026-11-10",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Coding agents are increasingly proposed as autonomous builders of biomedical models, but existing benchmarks are small, near saturation or open to leaked information. We present BioXArena-Pro, 64 research-level modelling tasks from eight biomedical domains, each rebuilt from a published study; most hold out whole biological units such as species or cohort... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-10/09-bioxarena-pro-a-research-grade-benchmark-for-autonomous-biomedical-mac.md"
-    },
-    {
-      "title": "Show HN: Yogurt – Free, private, open-source alternative to Granola",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/FrigadeHQ/yogurt",
-      "date": "2026-11-11",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN, I’m Eric and I want to share an OSS project that I’ve been building in my free time. Yogurt is a free, MIT licensed desktop app that uses on-device AI models to transcribe, summarize, and chat with your meetings. Here's a quick demo video: https://www.youtube.com/watch?v=BFfbXAwRq98 Similar to Granola, Yogurt runs in the background and does not jo... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-11/10-show-hn-yogurt-free-private-open-source-alternative-to-granola.md"
     }
   ]
 }

@@ -1,0 +1,12 @@
+---
+title: "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench"
+source: "Hacker News Top + Show HN"
+url: "https://www.impulselabs.ai/"
+date: "2026-12-17"
+topic: "AI agents"
+type: "article"
+read: false
+summary: "Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP. Coding agents are g... (Local summary fallback used.)"
+---
+
+Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP. Coding agents are great at writing the training code part. But we found that if you don't have ML experience it's not easy to figure out which models to try, train and evaluate them, make sure the data is cleaned and prepped properly, ensure there's no data leakage, and validation is happening correctly among other things. We tested it on MLE-bench, a benchmark by OpenAI with 75 different ML tasks. On High, the 15 hardest tasks, we medaled on 10 of 15 (66.7%), vs 46.7% for the best agent on the leaderboard. On Lite we medaled on 19 of 22 (86.4%), vs 80.3%. For comparison, Claude Code alone got 14 of 22 and Codex 13 of 22 on Lite in our tests on a fresh run. Please try it and offer feedback! You can get started for free without having to put a credit card. Github link if you want to reproduce: https://github.com/impulse-ai/mlebench-medals MLE-bench interactive demo: https://mlebench.impulselabs.ai/#open/1 - Disclaimer 1: We topped MLE-bench after OpenAI closed submissions so we're not on the official leaderboard - Disclaimer 2: Many people will say the improvement in the models between April and October will be the big difference. In our case, the model improvements didn't improve our medal rate. We ran Claude Code with Fable 5.1 and Codex with Sol 6, and they did worse than agents on the leaderboard with Gemini 3, as well as worse than we did with Gemini 3.1 Pro. - Disclaimer 3: Even though we topped MLE-bench High, which is mostly deep learning, our product doesn't support it yet. Deep learning is coming soon :)
