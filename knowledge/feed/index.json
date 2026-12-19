@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:52:12.865Z",
+  "updated_at": "2026-12-19T10:23:46.646Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://mlnews.fyi/",
+      "date": "2026-12-19",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts. It also has: * A dashboard (also updated dail... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-19/06-show-hn-ml-news-hacker-news-for-machine-learning-related-content.md"
+    },
+    {
+      "title": "Show HN: Assert – A new way to review software",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://news.ycombinator.com/item?id=50957838",
+      "date": "2026-12-18",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas: 1. Review the product before the code. Source code is often complex; good products are usually s... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-18/07-show-hn-assert-a-new-way-to-review-software.md"
+    },
+    {
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.29398v1",
+      "date": "2026-12-17",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-17/08-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md"
+    },
+    {
+      "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.29306v1",
+      "date": "2026-12-17",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. We introduce PluribusBench, a suite of six consensus-building environments in... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-17/09-pluribusbench-can-ai-agents-competently-represent-your-interests-in-mu.md"
+    },
+    {
+      "title": "abdulrehmanux-dev/abdulrehmanux-dev",
+      "source": "GitHub Search API",
+      "url": "https://github.com/abdulrehmanux-dev/abdulrehmanux-dev",
+      "date": "2026-12-19",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "GitHub profile README: UX Engineer building end-to-end websites & SaaS products. Free tools & assets. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-19/10-abdulrehmanux-dev-abdulrehmanux-dev.md"
+    },
+    {
+      "title": "Show HN: Femto – Pico CSS rewritten as vanilla CSS",
+      "source": "Hacker News Show HN",
+      "url": "https://femto.style",
+      "date": "2026-12-18",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "femto is a rewrite of my beloved late Pico CSS 2.1.1 but as plain CSS, without Sass nor any build step. It uses modern vanilla features such as :has() and light-dark(). It targets Baseline Widely Available browsers (Chrome 125, Firefox 128, Safari 17.5). I'm aware of other Pico successors such as blades.dev, but I'm taking quite a different approach. Inst... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-18/11-show-hn-femto-pico-css-rewritten-as-vanilla-css.md"
+    },
+    {
+      "title": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/benkilcoyne10-dev/tactwell",
+      "date": "2026-12-18",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "\"open-source JARVIS\" I wanted a JARVIS for my first home I bought as a 31-year-old army veteran. I was starting my own personal training company, applying to part time jobs in the meanitime, wanted security, music, my garmin data, all in one place so that one assistant can handle the small stuff so I could focus on what really matters. It's in beta right... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-18/12-show-hn-tactwell-open-source-home-assistant-that-runs-on-your-windows-.md"
+    },
+    {
+      "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+      "date": "2026-12-18",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-18/13-show-hn-local-ai-terminal-tools-over-llama-cpp-and-markdown-knowledge.md"
+    },
+    {
+      "title": "b13504",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13504",
+      "date": "2026-12-19",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "opencl : fix group norm fusion and partial groups (#35169) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13504/llama-b13504-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-19/14-b13504.md"
+    },
+    {
+      "title": "b13502",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13502",
+      "date": "2026-12-19",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "CUDA: few-row MMQ for MXFP4 (#34768) Assisted-by: Gemini 4 Neon **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13502/llama-b13502-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) -... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-19/15-b13502.md"
+    },
+    {
+      "title": "b13501",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13501",
+      "date": "2026-12-19",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vocab : initialize regex match outputs (#35193) Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (RTX 5090 32GB, DDR5 128GB) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13501/llama-b13501-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm6... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-19/16-b13501.md"
+    },
+    {
+      "title": "b13494",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
+      "date": "2026-12-19",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "webgpu : enable tuning wg_size for MMVQ path (#33423) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13494/llama-b13494-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFra... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-19/17-b13494.md"
+    },
     {
       "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Show HN: Portal2Bench – Can AI agents solve Portal 2? (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-14/08-show-hn-portal2bench-can-ai-agents-solve-portal-2.md"
-    },
-    {
-      "title": "Paper-Faithful Federated Learning: Scientific Checks for Practitioner and Agent Development",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.17129v1",
-      "date": "2026-11-12",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Federated learning experiments can produce reasonable-looking results even when the experiment implementation differs from the intended experimental protocol. Small errors in configuration, data partitioning, aggregation, randomness, evaluation, or checkpoint recovery may therefore affect a comparison without causing the program to fail. We present FedBre... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-12/09-paper-faithful-federated-learning-scientific-checks-for-practitioner-a.md"
-    },
-    {
-      "title": "Show HN: EDNA – 100% on-device human sensing so AI can perceive the user",
-      "source": "Hacker News Show HN",
-      "url": "https://openos.space",
-      "date": "2026-11-14",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: EDNA – 100% on-device human sensing so AI can perceive the user (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-14/10-show-hn-edna-100-on-device-human-sensing-so-ai-can-perceive-the-user.md"
-    },
-    {
-      "title": "smilne1975/ai-brain-ui",
-      "source": "GitHub Search API",
-      "url": "https://github.com/smilne1975/ai-brain-ui",
-      "date": "2026-11-12",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "smilne1975/ai-brain-ui Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-12/11-smilne1975-ai-brain-ui.md"
-    },
-    {
-      "title": "Show HN: Isometric SF – A pixel-art map of the SF Bay Area",
-      "source": "Hacker News Show HN",
-      "url": "https://isometricsf.com/",
-      "date": "2026-11-13",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Technical Write-up: https://www.justinchavez.com/blog/isometric-sf-how/ Hi HN! Showcasing this fun project. I took 1300 square miles of the SF Bay Area from Google Photorealistic 3D Tiles and transformed them into a cohesive pixel map. It's really fun to explore and stumble upon various famous landmarks like Apple Park, Palace of Fine Arts, or UC Berkeley... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-13/12-show-hn-isometric-sf-a-pixel-art-map-of-the-sf-bay-area.md"
-    },
-    {
-      "title": "Show HN: I have trained 15 blood glucose forecasting models on my own data",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/0xdeadf1sh/T1DMAI",
-      "date": "2026-11-10",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: I have trained 15 blood glucose forecasting models on my own data (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-10/13-show-hn-i-have-trained-15-blood-glucose-forecasting-models-on-my-own-d.md"
-    },
-    {
-      "title": "llama.cpp v1.0 is here 🦙",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xv8t2e/llamacpp_v10_is_here/",
-      "date": "2026-11-13",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Hey folks, it's Merve from Hugging Face. Today, llama.cpp releases v1! Moving forward, we’ll keep covering every platform and every model type, while keeping llama.cpp robust and lean for downstream applications that build on it. While I'm here, want to announce that we've been shipping Llama desktop apps to lower the barrier of entry to local AI to few c... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-13/14-llama-cpp-v1-0-is-here.md"
-    },
-    {
-      "title": "Look what my son gave me!",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xvbcfp/look_what_my_son_gave_me/",
-      "date": "2026-11-13",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I told my son I was playing around with local AI on a 3090. He told me he used to mine Ethereum and had a shed full of 3090's. He asked me if I wanted a couple. Ummm... let me think about it... OH YES I DO! Now a few new fans and a bit of a clean-up... grab a couple risers and a power supply... pop in a bit more RAM.. wow. https://preview.redd.it/6jtwj6uf... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-13/15-look-what-my-son-gave-me.md"
-    },
-    {
-      "title": "Qwen 3.8 Flash Next for gamedev - it's very capable!",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xvyol3/qwen_38_flash_next_for_gamedev_its_very_capable/",
-      "date": "2026-11-14",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I've shared the project I'm working on approx a month ago, today it's completed. I wanted to know a simple thing: how good is Qwen 3.8FN at gamedev? And I had so much fun in the process that I am shipping a finished product, free to play. tl,dr + link at the bottom. My experience with Qwen 3.8FN follows. Data Model Used: Qwen 3.8 Flash Next - Unsloth Quan... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-14/16-qwen-3-8-flash-next-for-gamedev-it-s-very-capable.md"
-    },
-    {
-      "title": "Can open-weight LLMs can predict the effects of weight edits without running the model (9B–30B)",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xvxyhj/can_openweight_llms_can_predict_the_effects_of/",
-      "date": "2026-11-14",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I’ve been experimenting with weight-space reading using Qwen and Muse models (9B–30B). The goal: can an LLM inspect raw model weights and predict the behavioral effects of weight edits without running the target model? A few findings: 🔹Qwen 27B reached 73.0% balanced accuracy on subtle edits with weight access, vs. 57.8% from text descriptions. 🔹We coul... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-14/17-can-open-weight-llms-can-predict-the-effects-of-weight-edits-without-r.md"
-    },
-    {
-      "title": "Show HN: AgentRun – open-source, Self-improving Managed Agents",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/Parcha-ai/agentrun/blob/main/README.md",
-      "date": "2026-11-12",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "We (GREP.AI, YC F26) are open-sourcing AgentRun and turning it into a full managed agents platform. Read more about it in this post: https://agentrun.ai/blog/introducing-agentrun-run-smarter-ag... . It includes what we originally built for our own agent harness: - Self-improving agents - Web-grounded workflows - A range of sandboxes and computer environme... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-12/06-show-hn-agentrun-open-source-self-improving-managed-agents.md"
-    },
-    {
-      "title": "Show HN: Kapso – Iterative learning from enterprise data",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://news.ycombinator.com/item?id=50471281",
-      "date": "2026-11-12",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN! We're Alireza and Majid building Leeroo ( https://leeroo.com/ ). Previously we’ve built AI systems for products with millions of users, including at LinkedIn and Meta. We’re now focusing on building AI systems for enterprise data. Today, we're open-sourcing Kapso ( https://github.com/Leeroo-AI/kapso ), an engine that runs experiments, deploys the... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-12/07-show-hn-kapso-iterative-learning-from-enterprise-data.md"
-    },
-    {
-      "title": "Show HN: AI-drop project – drop traffic fast from misbehaving crawlers (AGPL)",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://rocketgit.com/user/catalinux/ai-drop",
-      "date": "2026-11-13",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hello! All started with 4 million requests / day on rocketgit.com (AGPL git hosting). Instead of thousands. Enough is enough! Presentation (8 pages): https://rocketgit.com/user/catalinux/ai-drop/artefacts/downl... So, I built AI-drop free-software project (AGPL) to block this kind of crawlers. rocketgit.com has a very restrictive robots.txt (only around 1... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-13/08-show-hn-ai-drop-project-drop-traffic-fast-from-misbehaving-crawlers-ag.md"
     }
   ]
 }
