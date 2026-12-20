@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:23:46.646Z",
+  "updated_at": "2026-12-20T10:29:42.674Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Coordinating AI Agent Emergency Shutdowns",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.29291v1",
+      "date": "2026-12-17",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have proposed requiring \"kill switches\" that allow deployers to rapidly stop AI sy... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-17/06-coordinating-ai-agent-emergency-shutdowns.md"
+    },
+    {
+      "title": "snapWONDERS/intent-lock",
+      "source": "GitHub Trending",
+      "url": "https://github.com/snapWONDERS/intent-lock",
+      "date": "2026-12-20",
+      "topic": "AI agents",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Lock a function's intent to its code, so people and AI agents only re-check what changed. Research prototype + draft spec. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-20/07-snapwonders-intent-lock.md"
+    },
+    {
+      "title": "future-agi/omega",
+      "source": "GitHub Trending",
+      "url": "https://github.com/future-agi/omega",
+      "date": "2026-12-20",
+      "topic": "AI agents",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-20/08-future-agi-omega.md"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "date": "2026-12-20",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Expanding our safeguards on AI research (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-20/09-expanding-our-safeguards-on-ai-research.md"
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "source": "Hacker News Show HN",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "date": "2026-12-20",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a l... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-20/10-show-hn-a-web-browser-for-going-down-rabbit-holes.md"
+    },
+    {
+      "title": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
+      "source": "Hacker News Show HN",
+      "url": "https://colormatchinggame.app/",
+      "date": "2026-12-20",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN! I've always been curious about how close we can get to a target color just by eye. So I made this little browser game where you pick different paints, mix them together with a palette knife, and see how closely your result matches the target color. Everyone gets the same color to match each day. You can also mix your own color and send it to a frie... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-20/11-show-hn-color-matching-game-how-accurately-can-you-mix-colors-by-eye.md"
+    },
+    {
+      "title": "plaeroi/open-engineering-mcp",
+      "source": "GitHub Search API",
+      "url": "https://github.com/plaeroi/open-engineering-mcp",
+      "date": "2026-12-20",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Connect local engineering tools to MCP clients with explicit approval for supported operations. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-20/12-plaeroi-open-engineering-mcp.md"
+    },
+    {
+      "title": "Show HN: AI Singularity Dashboard – A two-track CES bottleneck index",
+      "source": "Hacker News Show HN",
+      "url": "https://dyz.io/en/singularity/",
+      "date": "2026-12-20",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: AI Singularity Dashboard – A two-track CES bottleneck index (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-20/13-show-hn-ai-singularity-dashboard-a-two-track-ces-bottleneck-index.md"
+    },
+    {
+      "title": "b13538",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13538",
+      "date": "2026-12-20",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "llama : check draft devices for DFlash feature buffer access (#35226) Exclude backends added only for ctx_other from the row access check. Otherwise the scheduler can copy the full target feature buffer to the draft device before gathering the requested rows. Assisted-by: OpenAI Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silico... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-20/14-b13538.md"
+    },
+    {
+      "title": "b13537",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
+      "date": "2026-12-20",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "sycl: add pragma to suppress compiler warning (#35186) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13537/llama-b13537-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFr... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-20/15-b13537.md"
+    },
+    {
+      "title": "b13536",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13536",
+      "date": "2026-12-20",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "opencl: perf optimization for the decode GEMVs (q4_0 / q4_K split-K, tiled q4_K / q6_K heads, f16 GEMV for f32 weights) (#35166) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13536/llama-b13536-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-20/16-b13536.md"
+    },
+    {
+      "title": "b13535",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13535",
+      "date": "2026-12-20",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "mtmd : transfer embeddings directly to llama_batch_ext (#35055) * llama : allow adding embedding rows from a tensor to llama_batch_ext * mtmd : transfer encoded embeddings directly to llama_batch_ext * mtmd : avoid graph reallocations with device embeddings and pass decoded ranges to callback * mtmd : reserve output buffer during warmup and reuse it acros... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-20/17-b13535.md"
+    },
     {
       "title": "Show HN: ML News – Hacker News for machine learning related content",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "As autonomous AI agents increasingly interact in persistent populations, their collective capabilities and alignment depend not only on individual models, but also on the institutions governing their interactions. Yet AI research has largely focused on individual agents. In this Perspective, we argue that institutional design must become a distinct focus... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-12/08-designing-institutions-for-autonomous-ai.md"
-    },
-    {
-      "title": "AI for Biologists: The Knowledge Boundaries of Foundation Models in the Age of Agentic Systems",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.17015v1",
-      "date": "2026-11-12",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Artificial intelligence (AI) is changing how biological research is done. Biological foundation models trained on millions of nucleotides, protein, and single-cell measurements predict protein structures, mutation effects, and cellular responses to genetic perturbations. Agentic systems, AI assistants built on large language models, can run multistep anal... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-12/09-ai-for-biologists-the-knowledge-boundaries-of-foundation-models-in-the.md"
-    },
-    {
-      "title": "Show HN: Carton Clock – A working pendulum clock made from empty drink cartons",
-      "source": "Hacker News Show HN",
-      "url": "https://www.niklasroy.com/carton-clock/",
-      "date": "2026-11-13",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "After my last trash clock ( https://news.ycombinator.com/item?id=49930439 ), I wanted to see how low I could go. My latest clock is built mainly from empty drink cartons, plus a few skewers, some paper straws, a piece of string, some nuts as weights, and lots of hot glue. It has a pendulum, an escapement, and hands for seconds, minutes, and hours, and run... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-13/10-show-hn-carton-clock-a-working-pendulum-clock-made-from-empty-drink-ca.md"
-    },
-    {
-      "title": "Show HN: Can a VPN be decentralised.. I think it's the best for homelabs",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/CLoaKY233/kith",
-      "date": "2026-11-15",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Can a VPN be decentralised... I was trying out tailscale for my homelab but I didn't really want a control plane. Tailscale, Headscale and others already do the Controlled VPN extremely well, and I've used them. but every one of them has a control plane that all the devices directly connect to. I wanted something where every device in the network can act... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-15/11-show-hn-can-a-vpn-be-decentralised-i-think-it-s-the-best-for-homelabs.md"
-    },
-    {
-      "title": "sakkshm/switchboard",
-      "source": "GitHub Search API",
-      "url": "https://github.com/sakkshm/switchboard",
-      "date": "2026-11-15",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Graph based MCP gateway that compiles tasks into ordered tool chains without context bloat. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-15/12-sakkshm-switchboard.md"
-    },
-    {
-      "title": "bhuvaneshmp15-glitch/Farm-Call",
-      "source": "GitHub Search API",
-      "url": "https://github.com/bhuvaneshmp15-glitch/Farm-Call",
-      "date": "2026-11-15",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Real-time multilingual voice AI & multi-agent platform for rural farmers. Features sub-800ms latency (Tamil/English), 6 autonomous MCP microservices (disease diagnosis, weather alerts, mandi rates, WPI price forecasting), and AES-256 PII encryption. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-15/13-bhuvaneshmp15-glitch-farm-call.md"
-    },
-    {
-      "title": "Hot take: frontier models haven’t actually become much smarter",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xwegdi/hot_take_frontier_models_havent_actually_become/",
-      "date": "2026-11-14",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I know this is a controversial take, but I would like to hear others’ opinions: LLMs have become much more useful, but I’m not convinced their “raw intelligence” has improved nearly as much as their overall performance suggests. Context: I work with LLMs as a SWE, as a hobbyist experimenting with local models, and professionally integrating AI into produc... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-14/14-hot-take-frontier-models-haven-t-actually-become-much-smarter.md"
-    },
-    {
-      "title": "RASA will cause total chaos to open LLMs and beyond",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xwmnkw/rasa_will_cause_total_chaos_to_open_llms_and/",
-      "date": "2026-11-15",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Commerce Moves to Finalize Rule Blocking Chinese AI Firms From Renting Nvidia GPUs Abroad https://explainx.ai/blog/commerce-final-rule-chinese-ai-firms-remote-nvidia-chips-the-information-2026 House Passes Remote Access Security Act to Limit Adversaries’ Remote Access to Critical Technology https://www.cmtradelaw.com/2026/01/house-passes-remote-access-sec... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-15/15-rasa-will-cause-total-chaos-to-open-llms-and-beyond.md"
-    },
-    {
-      "title": "Finally clicked for me: local AI is the future, not cloud AI",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xwf8bb/finally_clicked_for_me_local_ai_is_the_future_not/",
-      "date": "2026-11-14",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Maybe this is kind of obvious to others, but it just dawned on me even though I've been lurking this sub since the original LLaMA. I was watching this (excellent, as always) video by Gamers Nexus. Steve Burke was bashing on Tim Sweeney (CEO of Epic Games) for being so pro AI, and I found myself feeling a bit of cognitive dissonance. On the one hand I hate... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-14/16-finally-clicked-for-me-local-ai-is-the-future-not-cloud-ai.md"
-    },
-    {
-      "title": "Qwen3 4B / 8B / 14B at ~2.7 bits per weight with Leech lattice quantization. Beats IQ2_S on quality at the same size, loses on speed [open source, Rust + CUDA]",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xwerbo/qwen3_4b_8b_14b_at_27_bits_per_weight_with_leech/",
-      "date": "2026-11-14",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "https://preview.redd.it/dfiyzcvakn1i1.png?width=2356&format=png&auto=webp&s=41301d5648563b26353cba70079fb6afcd9bf329 hi r/LocalLLaMA , I've been working for a while on an independent Rust implementation of LLVQ, the Leech lattice quantization paper from Qualcomm ( arXiv:2603.11021 ), with my own CUDA kernel to actually run the result. Three Qwen3 models a... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-14/17-qwen3-4b-8b-14b-at-2-7-bits-per-weight-with-leech-lattice-quantization.md"
-    },
-    {
-      "title": "Show HN: Memro – Persistent Memory for Claude Code, Cursor and Codex",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/memrohq/memro",
-      "date": "2026-11-14",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Memro is go bases persistent memory system that lets ai agents share context acssion session using mcp, built on top of postgreSQL (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-14/06-show-hn-memro-persistent-memory-for-claude-code-cursor-and-codex.md"
-    },
-    {
-      "title": "Show HN: Log every LLM call with tokens, cost, latency, and time to first token",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/garritfra/llmtee",
-      "date": "2026-11-11",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, Llmtee is a lightweight llm proxy. I built this project because I needed a simple way to log llm calls across my agents. Existing options require running Postgres, ClickHouse and Redis, or have me use an SDK. llmtree is just a single binary. You point your provider base url to llmtee, it will pass the traffic through chunk by chunk and log the usag... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-11/07-show-hn-log-every-llm-call-with-tokens-cost-latency-and-time-to-first-.md"
-    },
-    {
-      "title": "Show HN: Portal2Bench – Can AI agents solve Portal 2?",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://kingstonyip.com/portal2bench",
-      "date": "2026-11-14",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: Portal2Bench – Can AI agents solve Portal 2? (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-14/08-show-hn-portal2bench-can-ai-agents-solve-portal-2.md"
     }
   ]
 }

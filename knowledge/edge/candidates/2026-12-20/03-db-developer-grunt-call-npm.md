@@ -1,0 +1,278 @@
+---
+id: "db-developer/grunt-call-npm"
+name: "db-developer/grunt-call-npm"
+url: "https://github.com/db-developer/grunt-call-npm"
+date: "2026-12-20"
+source: "awesome-llm-agents"
+category: "awesome_lists"
+kind: "agent_framework"
+compatibility: 90
+momentum: 45
+risk: 24
+integration_effort: 40
+expected_gain: 77
+composite: 72
+replacement_target: ""
+related_articles: [{"title":"Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits","date":"2026-12-08","topic":"AI agents","similarity":0.186,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-08/08-show-hn-ooz-run-ai-agents-like-docker-containers-fork-them-like-git-co.md"}]
+pros: ["Recently updated (2026-12-20)","MIT license","GitHub Actions/CI detected","README mentions tests or validation"]
+cons: ["No obvious v1 warning, still review upstream code before use"]
+readme_quality: 100
+has_ci: true
+has_tests: true
+setup_steps_count: 3
+dependency_files: [{"name":"package.json","summary":"deps @eslint/js, @rollup/plugin-commonjs, @rollup/plugin-terser, expect.js, globals, grunt, grunt-check-outdated, grunt-contrib-clean; scripts all, build, coverage, docs, test"}]
+install_commands: ["npm install grunt-call-npm --save-dev","npm <command>","npm <cmd> <args>"]
+risk_flags: []
+status: "new"
+---
+
+# db-developer/grunt-call-npm
+
+run npm commands (like install or update) from grunt
+
+URL: https://github.com/db-developer/grunt-call-npm
+
+## Why it matters
+You saved an article on 2026-12-08 about AI agents; this candidate overlaps with "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits" and may turn that reading into a practical workflow improvement.
+
+## Pros
++ Recently updated (2026-12-20)
++ MIT license
++ GitHub Actions/CI detected
++ README mentions tests or validation
+
+## Cons
+- No obvious v1 warning, still review upstream code before use
+
+## Repository Inspection
+README quality: 100/100
+CI detected: yes
+Tests mentioned: yes
+Setup steps estimate: 3
+
+Dependency files:
+- package.json: deps @eslint/js, @rollup/plugin-commonjs, @rollup/plugin-terser, expect.js, globals, grunt, grunt-check-outdated, grunt-contrib-clean; scripts all, build, coverage, docs, test
+
+Install commands found:
+- npm install grunt-call-npm --save-dev
+- npm <command>
+- npm <cmd> <args>
+
+Risk flags:
+- none detected
+
+## Install
+Nothing runs automatically. Review the upstream README before running any install command.
+
+## README
+# grunt-call-npm
+
+run npm commands (like `install` or `update`) from grunt.
+
+[![npm version](https://img.shields.io/npm/v/grunt-call-npm?color=blue)](https://www.npmjs.com/package/grunt-call-npm)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![jsdoc](https://img.shields.io/static/v1?label=jsdoc&message=%20api%20&color=blue)](https://jsdoc.app/)
+[![Built with Grunt](https://cdn.gruntjs.com/builtwith.svg)](https://gruntjs.com/)
+![Build & Test](https://github.com/db-developer/grunt-call-npm/actions/workflows/ci.yml/badge.svg)
+[![codecov](https://codecov.io/gh/db-developer/grunt-call-npm/branch/master/graph/badge.svg)](https://codecov.io/gh/db-developer/grunt-call-npm)
+
+[\[BOTTOM\]](#versioning) • [\[AGENTS\]](AGENTS.md) • [\[AI\]](AI.md) • [\[API\]](docs/api.index.md) • [\[CHANGELOG\]](CHANGELOG.md) • [\[LICENSE\]](LICENSE)
+
+This plugin is a fork of [grunt-npm-command](https://github.com/unindented/grunt-npm-command) (archived repository).  
+Reason: <https://nodejs.org/en/blog/vulnerability/april-2024-security-releases-2>
+
+Since the Node.js security release of April 2024, `npm.cmd` on Windows can only be spawned through a
+shell, and Node.js deprecates passing separate arguments to a shell (DEP0190).  
+This plugin therefore runs npm without a shell: it starts npm's own script `npm-cli.js` with the
+Node.js binary, so arguments reach npm unchanged on every platform, and npm invocation stays predictable
+inside Grunt-based build pipelines.
+
+## Content
+
+- Usage
+  - [Requirements](#requirements)
+  - [Getting started guide](#getting-started)
+  - [When to use this plugin](#when-to-use-this-plugin)
+  - [Usage and examples](#usage)
+  - [Versioning](#versioning)
+
+- Developers
+  - [Testing grunt-call-npm](docs/grunt.md#testing)
+  - [Code coverage of tests for grunt-call-npm](docs/grunt.md#code-coverage)
+  - [Build grunt-call-npm from scratch](docs/grunt.md#building)
+  - [NPM integration of grunt-call-npm](docs/grunt.md#npm_integration)
+  - [Frameworks used for testing, building, etc.](docs/frameworks.md)
+  - [Obsidian vault and its plugins](docs/obsidian.md)
+  - [API of package grunt-call-npm](docs/api.index.md)
+
+[Changelog](CHANGELOG.md)
+
+## Requirements
+
+- Node.js \>= 24 (npm comes with the Node.js installation)
+- Grunt 1.x
+
+npm is not a dependency of this plugin, so its version follows your Node.js installation. If a newer
+npm offers an argument that this plugin does not know, pass it with the option [`args`](#usage): its
+content is appended unchanged to the npm command line. To run a different npm than the one of your
+Node.js installation, set the option [`exec`](#how-npm-is-started).
+
+## Getting started
+
+This guide assumes that you are already familiar with the use of
+[npm](https://npmjs.com "Homepage of npm") and
+[grunt](https://gruntjs.com "Homepage of grunt").
+
+This plugin is intended for users who already work with Grunt-based build processes.
+It does not aim to abstract npm itself, but to integrate npm commands cleanly into
+existing Grunt workflows.
+
+The plugin can be installed using the following command:
+
+```bash
+npm install grunt-call-npm --save-dev
+```
+
+Once installed, the plugin can be loaded from within your Gruntfile:
+
+```javascript
+grunt.loadNpmTasks("grunt-call-npm");
+```
+
+Set up the task configuration as described below (see usage) and run the task:
+
+```bash
+grunt call_npm
+```
+
+Of course, the task can be integrated into any more complex build process.
+
+## When to use this plugin
+
+Use this plugin if your Grunt build needs to trigger npm commands as part of a reproducible workflow, for example:
+
+- installing or updating dependencies in sub-packages
+- preparing fixtures or test environments during a build
+- synchronizing npm-based steps with other Grunt tasks
+
+If you only need to run an occasional shell command, a generic `exec` task may be sufficient.
+This plugin is useful when npm invocation is a first-class part of your build logic.
+
+## Usage
+
+The following examples assume that the Grunt plugin
+[`load-grunt-config`](https://www.npmjs.com/package/load-grunt-config) is used.
+
+Alternatively, the configuration can be integrated directly into the `Gruntfile.js`.
+
+```javascript
+// file call_npm.js
+module.exports = function ( grunt, options ) {
+  return {
+    options: {
+      opts: {                     // options passed to Node.js 'child_process::spawn'
+        quiet: true               // will execute 'npm help' silently
+                                  // default: false
+        // ...                    // any other option supported by 'child_process::spawn'
+      }
+    },
+    always: {                     // target 'always' of Grunt multitask 'call_npm'
+      options: {
+        cmd:    "help",           // will run 'npm help'
+        args:   [],               // arguments appended to 'npm help'
+                                  // passed on unchanged, also arguments of newer npm versions
+        dryrun: true,             // prints the command without executing it
+        // exec: "/path/to/npm/bin/npm-cli.js", // runs a different npm (see "How npm is started")
+        opts: {                   // replaces the 'opts' of the task level (see below)
+          cwd:  "./path/to/pkg"   // working directory of the npm command
+        }                         // default: process.cwd()
+      }
+    }
+  };
+};
+```
+
+Grunt merges the options of the task level and of a target only at the top level. A target that
+sets `opts` replaces the whole `opts` of the task level: in the example above, `quiet: true` does
+not apply to the target `always`. Repeat the properties the target needs.
+
+The task fails if `opts.cwd` does not exist or is not a directory, e.g. with
+`cwd: './path/to/pkg' does not exist`. A dry run does not check the directory.
+
+For `npm <command>` and supported command-line arguments, see the
+[npm documentation](https://docs.npmjs.com/).
+
+### How npm is started
+
+The task spawns the Node.js binary with npm's script `npm-cli.js` and no shell. It looks for the
+script in this order:
+
+1. the option `exec`, if it is set
+2. the environment variable `npm_execpath`, if it names `npm-cli.js` (npm sets it when it runs Grunt)
+3. next to the Node.js binary: `node_modules/npm/bin/npm-cli.js` on Windows,
+   `../lib/node_modules/npm/bin/npm-cli.js` on Linux and macOS
+
+If the script is not found, the task spawns `npm` itself without a shell on Linux and macOS, and fails
+with an error that names the checked paths on Windows.
+
+Use `exec` to run a different npm, e.g. one installed as a `devDependency`. The package npm does not
+export the path of its script, so resolve its `package.json`:
+
+```javascript
+const path   = require( "path" );
+const npmdir = path.dirname( require.resolve( "npm/package.json" ));
+// ...
+options: { exec: path.join( npmdir, "bin", "npm-cli.js" )}
+```
+
+| Value of `exec` | Result |
+| --- | --- |
+| not set, `undefined`, `null` | the task searches for npm (steps 2 and 3) |
+| a non-empty string | the path to the `npm-cli.js` to run, passed on unchanged; a relative path refers to `opts.cwd` |
+| any other value | the task fails |
+
+`exec` names a script that the Node.js binary can run, not `npm.cmd` or the shell script `npm`.
+
+Do not set `opts.shell`. It is passed on to `child_process::spawn` unchanged: with a shell, Node.js
+only concatenates the arguments (deprecation warning DEP0190), and a Node.js path that contains spaces,
+such as `C:\Program Files\nodejs\node.exe`, breaks.
+
+## Versioning
+
+`grunt-call-npm` follows [Semantic Versioning](https://semver.org/).
+
+The public interface of the plugin is:
+
+- the task name `call_npm` and its registration with
+  `grunt.loadNpmTasks( "grunt-call-npm" )`
+- the task options documented in section [usage](#usage) (`cmd`, `args`,
+  `dryrun`, `exec` and `opts`), together with their defaults
+- the documented behavior: the task runs `npm <cmd> <args>` without a shell
+  as described in [How npm is started](#how-npm-is-started), passes `opts`
+  on to `child_process::spawn`, and fails if npm cannot be started or exits
+  with a code other than 0
+- the supported Node.js version (`engines` in `package.json`) and Grunt
+  version
+
+Not part of the public interface:
+
+- the modules in `src/lib/` and the API documentation generated from them
+- the output of npm and the log messages of the task
+- npm itself: its commands and arguments come with the npm version of the
+  Node.js installation
+
+Changes are classified as follows:
+
+- **Major:** removing or renaming the task or an option; changing a
+  documented default; changing how npm is started in a way that breaks
+  existing configurations; making the task fail where it succeeded before,
+  or the other way round; raising the minimum Node.js or Grunt version.
+- **Minor:** new options, additional accepted values for an option; marking
+  an option as deprecated without removing it.
+- **Patch:** bug fixes that restore documented behavior; documentation;
+  internal changes in `src/lib/` and changes to build and tests that leave
+  the public interface unchanged; updates of `devDependencies`.
+- In doubt, a change is major.
+
+[\[TOP\]](#grunt-call-npm) • [\[AGENTS\]](AGENTS.md) • [\[AI\]](AI.md) • [\[API\]](docs/api.index.md) • [\[CHANGELOG\]](CHANGELOG.md) • [\[LICENSE\]](LICENSE)
+
