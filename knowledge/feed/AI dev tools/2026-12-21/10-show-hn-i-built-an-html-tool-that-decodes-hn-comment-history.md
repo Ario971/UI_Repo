@@ -1,0 +1,12 @@
+---
+title: "Show HN: I built an HTML tool that decodes HN comment history"
+source: "Hacker News Show HN"
+url: "https://abixb.github.io/hindsight/"
+date: "2026-12-21"
+topic: "AI dev tools"
+type: "article"
+read: false
+summary: "Hello HN, This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet binge back in 2014, for reference. [0]. Anyway, I finally put together a project that I've been ideating for a long... (Local summary fallback used.)"
+---
+
+Hello HN, This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet binge back in 2014, for reference. [0]. Anyway, I finally put together a project that I've been ideating for a long time, and it's called "Hindsight: Everything you've said on Hacker News." This tool pulls all your comments, and then builds a prompt that you can paste into any LLM of your choice; it pulls a small sample of relevant comments using a round robin formula. I decided to build this because HN has been the only 'social media' that I've consistently had for almost a decade now (I've cycled through so many reddit accounts that I've lost track, and deleted them all for good earlier this year. Never had anything Meta platforms related since 2018.), so it is a fantastic candidate to analyze shifts in my own taste, judgement, interest and beliefs, per my comments. The very first search tool I tried found 61 of my 272 comments and that frustrated me, so I decided to build my own. It uses HN's API on Firebase [1]. It samples comments using a round robin formula (explained in "why I built this" page on the site) I hope you like it, and I hope you uncover new, interesting insights about your own shift in tastes, interests and your perspective, over the years, per your comments here on HN. There are also some sample accounts you can analyze, including sama (Sam Altman), pg (Paul Graham) and gdb (Greg D Brockman). Please let me know what you think, and improvements you feel could add value. All processing is done on device. Best, Abi [0] https://news.ycombinator.com/item?id=8710006 [1] https://github.com/HackerNews/API Disclosure: Claude (Opus 5.5) helped me build it, and Codex (Astra 6.3) reviewed it, before my own tests.

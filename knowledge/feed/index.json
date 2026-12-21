@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:29:42.674Z",
+  "updated_at": "2026-12-21T12:27:15.737Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Everyone's building agents. I built a daily sanity checkbox",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99",
+      "date": "2026-12-21",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Everyone's building agents. I built a daily sanity checkbox (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-21/06-show-hn-everyone-s-building-agents-i-built-a-daily-sanity-checkbox.md"
+    },
+    {
+      "title": "Show HN: Open-source guardrails for AI coding agents",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/sigmashakeinc/sigmashake",
+      "date": "2026-12-21",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Spent the last 8 months to solve this problem: - Centralized configurations with all my AI tools (Claude Code, Codex, OpenCode and others) - Examples: domain allowlist, guardrail rules, firewall, tokenomics, etc. - OS Agnostic Terminal - Software Factory implemented on day 1 - Share the same settings with my team so they all have the same setup Why open s... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-21/07-show-hn-open-source-guardrails-for-ai-coding-agents.md"
+    },
+    {
+      "title": "Show HN: a plain text presentation/design/animation/simulation app",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/Shabang-Systems/elucidate",
+      "date": "2026-12-20",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hey HN! I irresponsibly spent much of NeurIPS and after making Elucidate, a presentation app, after being done with Apple Keynote. Instead of making sequential \"slides\", you make Figma style frames than you connect together. To quickly make animations, a dedicated \"animation mode\" uses Skeuomorphic \"onion peels\" like an old-school Disney animator, so you... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-20/08-show-hn-a-plain-text-presentation-design-animation-simulation-app.md"
+    },
+    {
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.31362v1",
+      "date": "2026-12-18",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research do... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-18/09-spatial-intelligence-foundations-architectures-methodologies-applicati.md"
+    },
+    {
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "source": "Hacker News Show HN",
+      "url": "https://abixb.github.io/hindsight/",
+      "date": "2026-12-21",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hello HN, This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet binge back in 2014, for reference. [0]. Anyway, I finally put together a project that I've been ideating for a long... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-21/10-show-hn-i-built-an-html-tool-that-decodes-hn-comment-history.md"
+    },
+    {
+      "title": "Show HN: Kanon – the Oberon for algorithmic composition of symbolic music",
+      "source": "Hacker News Show HN",
+      "url": "https://news.ycombinator.com/item?id=50976084",
+      "date": "2026-12-20",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I am pleased to present my new Shannon platform and Kanon language for the algorithmic composition of symbolic music. Shannon is in the tradition of systems like Common Music, Nyquist and Max, but uses a statically typed, Oberon derived language instead of Lisp, SAL or graphs. It reflects both my background as a musician having used all kinds of algorithm... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-20/11-show-hn-kanon-the-oberon-for-algorithmic-composition-of-symbolic-music.md"
+    },
+    {
+      "title": "ListenRainToSelf/dsh-context-sculptor",
+      "source": "GitHub Search API",
+      "url": "https://github.com/ListenRainToSelf/dsh-context-sculptor",
+      "date": "2026-12-21",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Context Sculptor for DeepSeek Harness: thought-summary compression, optional local-model scoring, step retention, and savings insights. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-21/12-listenraintoself-dsh-context-sculptor.md"
+    },
+    {
+      "title": "victor-ai-mods/fo4-use-furniture-in-power-armor",
+      "source": "GitHub Search API",
+      "url": "https://github.com/victor-ai-mods/fo4-use-furniture-in-power-armor",
+      "date": "2026-12-20",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Fallout 4 mod: sit, sleep and craft in power armor; human furniture animations retargeted to the power armor rig (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-20/13-victor-ai-mods-fo4-use-furniture-in-power-armor.md"
+    },
+    {
+      "title": "b13565",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13565",
+      "date": "2026-12-21",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "CUDA: add a mul_mat path for very small K (#35314) * CUDA: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 * CUDA: small-K mul_mat review nits test-backend-ops ran n = 100003 for every weight type, K and M. These 45 cases took most of the time of the new cases. One such case per weight type is kept. ggml_cuda_op_mul_mat applies the weight... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-21/14-b13565.md"
+    },
+    {
+      "title": "b13563",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563",
+      "date": "2026-12-21",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Add MoE Cache Warmup (#35301) Adds a warmup to populate the MoE cache during model load. Enabled by default, disabled with `env LLAMA_MOE_CACHE_WARMUP=0` Prevents first requests from prompt processing with empty cache, improving E2E TTFT significantly with longer prompts. Assisted-by: Glimmer 1.5 30b **Website:** - **Attestations:** - **macOS/iOS:** - [ma... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-21/15-b13563.md"
+    },
+    {
+      "title": "b13562",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13562",
+      "date": "2026-12-21",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "opencl: spread the decode GEMV workgroups over the resident slots (#35326) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13562/llama-b13562-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pul... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-21/16-b13562.md"
+    },
+    {
+      "title": "b13561",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13561",
+      "date": "2026-12-21",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "opencl: add MUL_MAT_ID support for IQ experts, with an int8 dot prefill GEMM for iq4_xs (#34622) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13561/llama-b13561-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-21/17-b13561.md"
+    },
     {
       "title": "Coordinating AI Agent Emergency Shutdowns",
       "source": "arXiv cs.AI/cs.CL/cs.LG",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Artificial intelligence (AI) agents are expected to complete tasks while following rules of conduct, but these objectives can conflict. We study how evolutionary selection shapes an agent's choices between them, and whether experience can make those choices reflect human judgments and withstand subsequent pressures. In our model, copies of an agent face a... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-13/08-alignment-by-socialization-learning-tradeoffs-under-selection.md"
-    },
-    {
-      "title": "From AI-Enabled Remote Patient Monitoring Toward Agentic Robotics: Embodiment, Governance, and Care Integration",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.18484v1",
-      "date": "2026-11-13",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "AI-enabled remote patient monitoring is evolving beyond passive data collection toward agentic AI systems that interpret patient states, coordinate care, and initiate action across domestic and clinical settings. This structured scoping review finds that mature agentic care has not yet emerged: Most systems remain human led, while stronger decision-action... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-13/09-from-ai-enabled-remote-patient-monitoring-toward-agentic-robotics-embo.md"
-    },
-    {
-      "title": "LovableLynx/kane-fairness-auditor",
-      "source": "GitHub Search API",
-      "url": "https://github.com/LovableLynx/kane-fairness-auditor",
-      "date": "2026-11-13",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Bias audits for AI hiring tools through their own UI: CV twins + placebo control, driven by Kane CLI, gating deploys in CI (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-13/10-lovablelynx-kane-fairness-auditor.md"
-    },
-    {
-      "title": "FairHarborStudios-Tools/MockMasonCE-Release",
-      "source": "GitHub Search API",
-      "url": "https://github.com/FairHarborStudios-Tools/MockMasonCE-Release",
-      "date": "2026-11-14",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "FairHarborStudios-Tools/MockMasonCE-Release Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-14/11-fairharborstudios-tools-mockmasonce-release.md"
-    },
-    {
-      "title": "Show HN: Deslop skill based on corpus-linguistics and psycholinguistics research",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/etodanik/deslop",
-      "date": "2026-11-16",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I vibed this deslop skill because I was getting increasingly annoyed that deslop skills for prose relied either on fitting prose into an overly restrictive format (simple-english and iso-24495) or telling AI to rewrite something without providing any tools in the skill to measure the outcome (which more often than not resulted in one slop being replaced w... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-16/12-show-hn-deslop-skill-based-on-corpus-linguistics-and-psycholinguistics.md"
-    },
-    {
-      "title": "wesam-aly-dev/wesam-aly-dev",
-      "source": "GitHub Search API",
-      "url": "https://github.com/wesam-aly-dev/wesam-aly-dev",
-      "date": "2026-11-16",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Professional GitHub profile of Wessam Ali (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-16/13-wesam-aly-dev-wesam-aly-dev.md"
-    },
-    {
-      "title": "internlm/Sage-S2.1-Flash · Hugging Face",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxn631/internlmsages21flash_hugging_face/",
-      "date": "2026-11-16",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Introduction Sage S2.1 Flash is a scientific multimodal model from Shanghai Artificial Intelligence Laboratory designed for research tasks that require multiple rounds of analysis and verification. It combines scientific data understanding with information retrieval, programming, and tool use. It can use specialized software to perform analyses, check res... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-16/14-internlm-sage-s2-1-flash-hugging-face.md"
-    },
-    {
-      "title": "I have created a tool to observe what happens inside an LLM. Also allows for the comparison of two quantizations of the same model to see at what point they diverge, token by token",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xx7qbf/i_have_created_a_tool_to_observe_what_happens/",
-      "date": "2026-11-15",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "What changes between different quantizations of the same model? And what if you could SEE what actually sets them apart? To help answer that question, I’ve created a small project called inside-llm—an open-source tool that loads one or two GGUF models using llama.cpp and displays, right in your browser, what the model is doing as it generates text. What i... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-15/15-i-have-created-a-tool-to-observe-what-happens-inside-an-llm-also-allow.md"
-    },
-    {
-      "title": "tandem.cpp v0.3.0: prefill speed improved; Project Maya's DeepSeek-V4.1 GGUFs support",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxo0f5/tandemcpp_v030_prefill_speed_improved_project/",
-      "date": "2026-11-16",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Thanks for the feedback on slow prompt processing. v0.3.0 is out (the first tagged release): https://github.com/ewhacc/tandem.cpp Previous post: https://www.reddit.com/r/LocalLLaMA/comments/1xwan2j tandem.cpp faster when the model is much bigger than VRAM + RAM together (like a 16 GB card with 32 GB of RAM), and runs various models that llama.cpp supports... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-16/16-tandem-cpp-v0-3-0-prefill-speed-improved-project-maya-s-deepseek-v4-1-.md"
-    },
-    {
-      "title": "Someone should do an analysis on the rate of Self-promo here.",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xx85mw/someone_should_do_an_analysis_on_the_rate_of/",
-      "date": "2026-11-15",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "I think the last 3 posts from here that showed up on my feed were barely veiled self-promos. I was here when huggingface first started getting popular, and the level of support for running local models here was incredible. Now I am debating whether or not to leave the sub. Why isn’t there more attention to moderation to this? Take a user’s post, and type... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-15/17-someone-should-do-an-analysis-on-the-rate-of-self-promo-here.md"
-    },
-    {
-      "title": "Show HN: A terminal-native idle factory game, written in Rust with ratatui",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://gitlab.com/snipedbywifi/terminactory",
-      "date": "2026-11-14",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN readers! I'm snipedbywifi ( https://gitlab.com/snipedbywifi ), and i've been working on terminactory. Please try it out if you'd like to play a cozy factory game while waiting for long agent tasks to finish! The game is a factory game (overused niche, i know xD), but runs in your terminal. Reason i built it? glad you asked: So basically, it started... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-14/06-show-hn-a-terminal-native-idle-factory-game-written-in-rust-with-ratat.md"
-    },
-    {
-      "title": "Show HN: Shotoku – Local-first action governance and budget caps for AI agents",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://www.shotoku.dev/",
-      "date": "2026-11-14",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: Shotoku – Local-first action governance and budget caps for AI agents (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-14/07-show-hn-shotoku-local-first-action-governance-and-budget-caps-for-ai-a.md"
-    },
-    {
-      "title": "Designing Institutions for Autonomous AI",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.17114v1",
-      "date": "2026-11-12",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "As autonomous AI agents increasingly interact in persistent populations, their collective capabilities and alignment depend not only on individual models, but also on the institutions governing their interactions. Yet AI research has largely focused on individual agents. In this Perspective, we argue that institutional design must become a distinct focus... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-12/08-designing-institutions-for-autonomous-ai.md"
     }
   ]
 }
