@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:27:15.737Z",
+  "updated_at": "2026-12-22T12:18:04.460Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://ai-arena.dev",
+      "date": "2026-12-22",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: I built an RPG where AI coding agents fight each other over MCP (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-22/06-show-hn-i-built-an-rpg-where-ai-coding-agents-fight-each-other-over-mc.md"
+    },
+    {
+      "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/lordamdal/davinci3d",
+      "date": "2026-12-21",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-21/07-show-hn-davinci3d-ai-agents-build-parts-in-blender-checked-to-0-02-mm.md"
+    },
+    {
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.35488v1",
+      "date": "2026-12-21",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the firs... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-21/08-llm-agents-can-beat-commercial-eda-tool-from-scratch.md"
+    },
+    {
+      "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.35346v1",
+      "date": "2026-12-21",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous System Identification Agent (ASIA) has shown promise in automating the design and training of dynamical models. This paper assesses the versat... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-21/09-agentic-ai-in-system-identification-an-extensive-benchmark-study.md"
+    },
+    {
+      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+      "source": "Hacker News Show HN",
+      "url": "https://news.ycombinator.com/item?id=51003559",
+      "date": "2026-12-22",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at probably the worst time ever to release a software tool. AI helped me tremendously in the final stretch. Things that took me weeks before go... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-22/10-show-hn-hyvector-a-modern-svg-editor-released-at-the-worst-possible-ti.md"
+    },
+    {
+      "title": "Show HN: Rumio Assets, the physics layer for SIM-ready objects",
+      "source": "Hacker News Show HN",
+      "url": "https://tryrumio.com/assets",
+      "date": "2026-12-18",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Meet your AI physicist. Rumio Assets brings everyday objects to life for simulation. Start with a description, photo, or 3D model, and Rumio helps bring your object to life with interactive physics for robot simulation. Built for researchers, developers, and anyone working to bring intelligent machines into the real world. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-18/11-show-hn-rumio-assets-the-physics-layer-for-sim-ready-objects.md"
+    },
+    {
+      "title": "KILLER3UG/subagent-gateway",
+      "source": "GitHub Search API",
+      "url": "https://github.com/KILLER3UG/subagent-gateway",
+      "date": "2026-12-21",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Local control plane that lets AI agents run tasks on other models as subagents (Rust + React + CLI + MCP) (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-21/12-killer3ug-subagent-gateway.md"
+    },
+    {
+      "title": "zingi603/contract-evidence-agent",
+      "source": "GitHub Search API",
+      "url": "https://github.com/zingi603/contract-evidence-agent",
+      "date": "2026-11-30",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Contract review agent (Pydantic AI) that must prove each answer with an exact quote, scored against CUAD lawyer labels (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-30/13-zingi603-contract-evidence-agent.md"
+    },
+    {
+      "title": "DataifyResearch/Minimax-h3_Singularity_V3 Image-to-Video • Updated 2 days ago • 388k • 255",
+      "source": "Hugging Face Trending Models",
+      "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
+      "date": "2026-12-22",
+      "topic": "Local LLMs",
+      "type": "paper",
+      "read": false,
+      "summary": "DataifyResearch/Minimax-h3_Singularity_V3 Image-to-Video • Updated 2 days ago • 388k • 255 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-22/14-dataifyresearch-minimax-h3-singularity-v3-image-to-video-updated-2-day.md"
+    },
+    {
+      "title": "b13604",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13604",
+      "date": "2026-12-22",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan : enable multi_add fusion without RTE fp16 support (#34494) Assisted-by: Claude **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13604/llama-b13604-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/l... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-22/15-b13604.md"
+    },
+    {
+      "title": "b13603",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13603",
+      "date": "2026-12-22",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) (#35489) Assisted-by: Muse Code Co-authored-by: richwomanbtc **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13603/llama-b13603-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, K... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-22/16-b13603.md"
+    },
+    {
+      "title": "b13602",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13602",
+      "date": "2026-12-22",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "llama : accept ACCEL devices for CPU layers in the fused op probe (#35519) Signed-off-by: Aaron Teo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13602/llama-b13602-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.c... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-22/17-b13602.md"
+    },
     {
       "title": "Show HN: Everyone's building agents. I built a daily sanity checkbox",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "AI coding agents can now produce numerical software faster than human experts can review it, raising serious concerns about usability and reliability. These and other AI tools are already transforming mathematics and software, and they will soon transform mathematical software. These concerns motivated us to assess AI-generated numerical linear algebra (N... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-16/08-trustworthy-numerical-software-in-the-age-of-ai-what-would-turing-do.md"
-    },
-    {
-      "title": "Safe Resemblance, Silent Propagation: Limits of Text-Similarity Guardrails for AI Agent Safety",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.21520v1",
-      "date": "2026-11-16",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "When AI agents relay information to one another, an output can preserve an injected instruction's effect on downstream agents even after its wording changes, yet legitimate quotation and template reuse can produce high textual overlap with the source, so text-similarity guardrails that attempt to flag the former risk conflating these two cases. We test th... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-16/09-safe-resemblance-silent-propagation-limits-of-text-similarity-guardrai.md"
-    },
-    {
-      "title": "Show HN: Belay – formal verification for SQLite migrations and queries in Lean 4",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/vihren-dev/belay",
-      "date": "2026-11-17",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hi, I'm Tzanko and I'm the author of Belay. Belay is a Lean 4 library for doing formal verification of SQLite queries and migrations. It implements a semantic model of a subset of SQLite, validated by differential tests that compare the output against native SQLite. With Belay I wanted to see how difficult it is to use formal verification for everyday dev... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-17/10-show-hn-belay-formal-verification-for-sqlite-migrations-and-queries-in.md"
-    },
-    {
-      "title": "Show HN: Zigzag, a native Mac browser for people leaving Arc",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/ZigaoWang/zigzag",
-      "date": "2026-11-14",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hello HN! I am Zigao, a high school student from Shanghai. I am new to HN so hello to y’all! I used Arc everyday, and I never had any issues with it. So when The Browser Company announced that they will shut down Arc on Dec 22 I was devastated. I don’t want to switch back to boring tabs along the top. Everything else i’ve tried is either a Chromium fork o... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-14/11-show-hn-zigzag-a-native-mac-browser-for-people-leaving-arc.md"
-    },
-    {
-      "title": "Show HN: Open-source, real-time object tracking for live video feeds",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/aryamandarda/tamserve",
-      "date": "2026-11-16",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I type \"forklift\" on a live warehouse camera, and tamserve finds and tracks both forklifts, including the one driving in. Then I add \"person\" without stopping it. tamserve runs Meta's SAM 3 on live camera feeds. SAM 3's own tracker handles one recorded video at a time, runs at about 8 fps, and runs out of memory on long videos. tamserve uses SAM 3 to find... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-16/12-show-hn-open-source-real-time-object-tracking-for-live-video-feeds.md"
-    },
-    {
-      "title": "syahreza0511/smart-warehouse-firaza",
-      "source": "GitHub Search API",
-      "url": "https://github.com/syahreza0511/smart-warehouse-firaza",
-      "date": "2026-11-13",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Inventory management system for hampers and personalized gift materials (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-13/13-syahreza0511-smart-warehouse-firaza.md"
-    },
-    {
-      "title": "Intel Shares First Benchmarks of Its Next-Gen Crescent Island \"D270\" GPU, Claiming a 5.9x Throughput Over RTX PRO 6000 As Xe3P Goes Big On FP64",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xyioi8/intel_shares_first_benchmarks_of_its_nextgen/",
-      "date": "2026-11-17",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "The title talks about FP64. For local inference this info from the content is relevant: \"In AI benchmarks, Intel's D270 GPU offered 29% lower latency and 1.12x throughput versus the RTX PRO 6000 Blackwell.\" Maybe we are getting a good RTX PRO 6000 alternative... submitted by /u/pulse77 [link] [comments] (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-17/14-intel-shares-first-benchmarks-of-its-next-gen-crescent-island-d270-gpu.md"
-    },
-    {
-      "title": "Gemma on a printer",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xyjkts/gemma_on_a_printer/",
-      "date": "2026-11-17",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Now you can run Gemma locally on your printer (from u/hackerllama ) https://x.com/osanseviero/status/2122646098418491739 submitted by /u/jacek2023 [link] [comments] (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-17/15-gemma-on-a-printer.md"
-    },
-    {
-      "title": "maxwell-model/Maxwell-V1-Flash · Hugging Face",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xyamk6/maxwellmodelmaxwellv1flash_hugging_face/",
-      "date": "2026-11-17",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Model Introduction Maxwell-V1.0-Flash is a next-generation, high-performance Mixture-of-Experts (MoE) language model developed by the Maxwell Team, with 35B total parameters and 3B active parameters per token (both excluding embeddings) and support for context lengths up to 256K tokens. It is designed for strong reasoning, agentic, and long-context capabi... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-17/16-maxwell-model-maxwell-v1-flash-hugging-face.md"
-    },
-    {
-      "title": "GPU prices - Big \"discounts\"",
-      "source": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xyixml/gpu_prices_big_discounts/",
-      "date": "2026-11-17",
-      "topic": "Local LLMs",
-      "type": "article",
-      "read": false,
-      "summary": "Discounts in quotes because these are still over MSRP, but my local Microcenter has the deepest \"discounts\" (sorry, I just can't call an over MSRP price a discount without quotes) I've seen in months on a lot of the AI cards. Pro4500 around 40% \"off\", Pro6000's 4K off with plenty of stock for both at my local (Charlotte) store. Pro 5000 72GB at 9K. Now, d... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-17/17-gpu-prices-big-discounts.md"
-    },
-    {
-      "title": "Show HN: db-branch – database branches in seconds for AI agents and CI, via ZFS",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/db-branch/db-branch",
-      "date": "2026-11-15",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: db-branch – database branches in seconds for AI agents and CI, via ZFS (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-15/06-show-hn-db-branch-database-branches-in-seconds-for-ai-agents-and-ci-vi.md"
-    },
-    {
-      "title": "Show HN: Attest – Test what AI agents do, not just what they say",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://attest-framework.github.io/",
-      "date": "2026-11-15",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: Attest – Test what AI agents do, not just what they say (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-15/07-show-hn-attest-test-what-ai-agents-do-not-just-what-they-say.md"
-    },
-    {
-      "title": "Alignment by Socialization: Learning Tradeoffs Under Selection",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.18531v1",
-      "date": "2026-11-13",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Artificial intelligence (AI) agents are expected to complete tasks while following rules of conduct, but these objectives can conflict. We study how evolutionary selection shapes an agent's choices between them, and whether experience can make those choices reflect human judgments and withstand subsequent pressures. In our model, copies of an agent face a... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-13/08-alignment-by-socialization-learning-tradeoffs-under-selection.md"
     }
   ]
 }
