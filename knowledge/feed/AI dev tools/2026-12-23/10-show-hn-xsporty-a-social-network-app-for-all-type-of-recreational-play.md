@@ -1,0 +1,12 @@
+---
+title: "Show HN: Xsporty – A social network app for all type of recreational players"
+source: "Hacker News Show HN"
+url: "https://news.ycombinator.com/item?id=51019523"
+date: "2026-12-23"
+topic: "AI dev tools"
+type: "article"
+read: false
+summary: "For all of us who like sports, it gets increasingly difficult to play, especially as we get older. We just don't have the same number of available friends, our schedules may be a little more hectic, maybe we are not as good anymore, or we are trying something new where we just want to find people who want to sweat and have a good time, but don't want to g... (Local summary fallback used.)"
+---
+
+For all of us who like sports, it gets increasingly difficult to play, especially as we get older. We just don't have the same number of available friends, our schedules may be a little more hectic, maybe we are not as good anymore, or we are trying something new where we just want to find people who want to sweat and have a good time, but don't want to get injured. Sometimes, we don't know where to play or who will be there. My partner and I were having those issues; I moved to San Juan, Puerto Rico and I just did not know anybody. I play soccer, tennis, golf, pickleball, I run, I go to the gym, and sometimes even play basketball, and it was just hard for me to find people to play with. For my partner, it was very difficult to get all his friends to agree to a time and place; everybody was just busy with life. So we got together and developed Xsporty, a social network app which helps you find people who share those same sports or physical activity interests. Anytime, anywhere! We think it is easy to use. Most of our games are being organized in Puerto Rico, but you can create new games anywhere else, and a cool feature is that people can also rate you afterwards. It is not really used for skill level purposes—though it has that—but also to let other people know if you are responsible, are a team player, and have a great vibe! After games, you can also track partners, scores, vote for different types of MVPs, etc. This all goes into your personal profile so you don't have to be posting random pictures or videos on apps that are not meant to highlight your athletic prowess :) You can checkout the website: https://www.xsporty.com/ Or try the webapp: app.xsporty.com, Of course, we always recommend downloading the app in the App Store or Google Play!

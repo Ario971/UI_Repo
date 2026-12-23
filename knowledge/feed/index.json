@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:18:04.460Z",
+  "updated_at": "2026-12-23T11:55:13.163Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.37602v1",
+      "date": "2026-12-22",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-22/06-alienlab-discovering-counterfactual-scientific-laws-through-visually-g.md"
+    },
+    {
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.37536v1",
+      "date": "2026-12-22",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writ... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-22/07-learning-what-to-remember-dedicated-memory-writers-for-long-term-ai-ag.md"
+    },
+    {
+      "title": "Fast Machine Learning for Science: A Roadmap",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.37467v1",
+      "date": "2026-12-22",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "The fast machine learning (ML) community has demonstrated that ML can operate within the real-time constraints of scientific experiments. This roadmap draws on 65 contributions to the 7th Fast Machine Learning for Science Conference and looks ahead 5-10 years. Over this period, the field is expanding beyond particle physics into many other domains such as... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-22/08-fast-machine-learning-for-science-a-roadmap.md"
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "date": "2026-12-23",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Piloting a speed limit on AI self-improvement (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-23/09-piloting-a-speed-limit-on-ai-self-improvement.md"
+    },
+    {
+      "title": "Show HN: Xsporty – A social network app for all type of recreational players",
+      "source": "Hacker News Show HN",
+      "url": "https://news.ycombinator.com/item?id=51019523",
+      "date": "2026-12-23",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "For all of us who like sports, it gets increasingly difficult to play, especially as we get older. We just don't have the same number of available friends, our schedules may be a little more hectic, maybe we are not as good anymore, or we are trying something new where we just want to find people who want to sweat and have a good time, but don't want to g... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-23/10-show-hn-xsporty-a-social-network-app-for-all-type-of-recreational-play.md"
+    },
+    {
+      "title": "Aishor/xeiron",
+      "source": "GitHub Search API",
+      "url": "https://github.com/Aishor/xeiron",
+      "date": "2026-12-20",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "XEIRON — Polar weight quantization on the Clifford torus with on-the-fly GPU reconstruction for efficient AI inference. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-20/11-aishor-xeiron.md"
+    },
+    {
+      "title": "kursluzz/financial-research-assistant",
+      "source": "GitHub Search API",
+      "url": "https://github.com/kursluzz/financial-research-assistant",
+      "date": "2026-12-20",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "AI-powered financial research agent using RAG, Tavily web search, and LLM to answer questions about company 10-K filings with cited sources. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-20/12-kursluzz-financial-research-assistant.md"
+    },
+    {
+      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+      "source": "Hacker News Show HN",
+      "url": "https://random.earth/",
+      "date": "2026-12-22",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I originally built this in 2020 and have recently given it a complete overhaul. You can spin the globe and land somewhere random, or narrow things down to a particular country or category - ranging from castles and volcanoes to aircraft graveyards and impact craters. There's also a gallery of interesting places other people have stumbled across. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-22/13-show-hn-random-earth-spin-the-globe-and-zoom-in-on-a-random-place-on-e.md"
+    },
+    {
+      "title": "b13655",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13655",
+      "date": "2026-12-23",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "jinja : implement str.isalnum() (#35654) * jinja : implement str.isalnum() The Relic-Y2K-20B-Chat chat template calls it on tool schema keys, so a request with an array or object tool parameter failed with HTTP 500. ASCII only, like the byte-based string iteration. Assisted-by: Claude * jinja : move isalnum check into jinja::string Add string::is_alphanum... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-23/14-b13655.md"
+    },
+    {
+      "title": "b13654",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13654",
+      "date": "2026-12-23",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "imatrix : guard collect_imatrix against ops without sources (#35666) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13654/llama-b13654-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggm... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-23/15-b13654.md"
+    },
+    {
+      "title": "b13649",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13649",
+      "date": "2026-12-23",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "metal: fix misaligned matrix loads in mul_mm (#35659) The mul_mm kernels load src0 and src1 through matrix types, which need 16-byte aligned addresses for float and 8-byte for half and bfloat. Use the existing element-wise path when an address or a stride is not aligned, for MUL_MAT and MUL_MAT_ID. **Website:** - **Attestations:** - **macOS/iOS:** - [macO... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-23/16-b13649.md"
+    },
+    {
+      "title": "b13648",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648",
+      "date": "2026-12-23",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices (#35572) cublasSgemmBatched gets its matrix pointers from device memory, so it can not check their alignment on the host. A src0 view that is not 16-byte aligned, with a broadcast, aborts with \"misaligned address\". Run one cublasSgemm per matrix when a pointer or a batch stride is not 16-byte... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-23/17-b13648.md"
+    },
     {
       "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "We present StringQFT as a textbook collection for string constructions of quantum field theory and as infrastructure for AI-assisted theoretical physics. The collection comprises 18 volumes, 190 chapters and 3,795 pages, covering brane probes, brane webs, geometric engineering, F-theory constructions, wrapped M5-branes and exact worldsheet constructions.... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-17/08-stringqft-a-multiuse-textbook-resource-for-ai-assisted-theoretical-phy.md"
-    },
-    {
-      "title": "Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation, and Accountability Architecture for Cross-Organization Autonomous AI Agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.23202v1",
-      "date": "2026-11-17",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "AI agents increasingly collaborate across organizational boundaries, invoking tools and interacting with agents operated by independent entities. Although existing agent frameworks support planning and coordination, they lack a common mechanism for verifying cross-organizational agent identity, execution integrity, and authorization. We propose the Agent... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-17/09-agent-trust-infrastructure-ati-a-federated-identity-trust-attestation-.md"
-    },
-    {
-      "title": "shabbirmai124/S.H.A.M.I.A.-Personal-AI-Companion",
-      "source": "GitHub Search API",
-      "url": "https://github.com/shabbirmai124/S.H.A.M.I.A.-Personal-AI-Companion",
-      "date": "2026-11-18",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "An offline-capable, futuristic personal voice and device assistant with a Stark-inspired HUD, permission-gated phone controls, real-time English fluency coaching, mindful emotional support, and local open-source model support. Full Description (For RE (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/10-shabbirmai124-s-h-a-m-i-a-personal-ai-companion.md"
-    },
-    {
-      "title": "lychnion/lychnion",
-      "source": "GitHub Search API",
-      "url": "https://github.com/lychnion/lychnion",
-      "date": "2026-11-18",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "PoC: offline AI helper for disaster preparedness and the outdoors in Japan (Flutter, on-device LLM) (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/11-lychnion-lychnion.md"
-    },
-    {
-      "title": "Show HN: Director's Lookbook, named looks for image, video and music prompts",
-      "source": "Hacker News Show HN",
-      "url": "https://directorslookbook.app/",
-      "date": "2026-11-18",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "River Road Labs is a small artisanal studio based out of Central NJ. We built this tool to scratch our own itch. As AI video and image capabilities get more sophisticated we found that we struggled at times to find the words to describe the aesthetic style we were shooting (no pun) for. Other times it is good to just have a massive resource of styles and... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/12-show-hn-director-s-lookbook-named-looks-for-image-video-and-music-prom.md"
-    },
-    {
-      "title": "zakker111/freeway",
-      "source": "GitHub Search API",
-      "url": "https://github.com/zakker111/freeway",
-      "date": "2026-11-11",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Freeway — free models, real tools. A local and cloud chat workspace with Plan, Build, Preview, and Secrets. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-11/13-zakker111-freeway.md"
-    },
-    {
-      "title": "NousResearch/Arete-27B Text Generation • 27B • Updated 12 days ago • 12.2k • 704",
-      "source": "Hugging Face Trending Models",
-      "url": "https://huggingface.co/NousResearch/Arete-27B",
-      "date": "2026-11-18",
-      "topic": "Local LLMs",
-      "type": "paper",
-      "read": false,
-      "summary": "NousResearch/Arete-27B Text Generation • 27B • Updated 12 days ago • 12.2k • 704 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-18/14-nousresearch-arete-27b-text-generation-27b-updated-12-days-ago-12-2k-7.md"
-    },
-    {
-      "title": "b12503",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12503",
-      "date": "2026-11-18",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "ggml-openvino: expand model support, optimize NPU,GPU and memory usage (#32172) * ggml-openvino: fix SWA mask detection When the SWA cache size matches the full cache size, identify SWA layers by the number of layers using each mask instead of cache size; the larger group is SWA, and a tie leaves the layers unclassified. * ggml-openvino: fix SWA KV cache... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-18/15-b12503.md"
-    },
-    {
-      "title": "b12502",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12502",
-      "date": "2026-11-18",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "CUDA: use MMQ for MoE on V100 (#32504) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12502/llama-b12502-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel (x64)](https... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-18/16-b12502.md"
-    },
-    {
-      "title": "b12500",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12500",
-      "date": "2026-11-18",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "cuda: decode the conv2d patch indices with fastdiv (#32492) The implicit GEMM conv2d kernel recovers the channel and the kernel position of each reduction index with three integer divisions by runtime divisors, once per loaded row of every tile. Outside the 3x3 and 1x1 specializations this integer division bounds the kernel: removing it halves the time on... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-18/17-b12500.md"
-    },
-    {
-      "title": "Show HN: Hotline Computer – Rootless Linux desktop container with Nix for agents",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://computer.hotline.dev/",
-      "date": "2026-11-17",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: Hotline Computer – Rootless Linux desktop container with Nix for agents (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-17/06-show-hn-hotline-computer-rootless-linux-desktop-container-with-nix-for.md"
-    },
-    {
-      "title": "When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.21577v1",
-      "date": "2026-11-16",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Large language model (LLM) applications increasingly act as agents that select and invoke external tools. The Model Context Protocol (MCP) standardizes this interaction by allowing clients to compose tools advertised by multiple servers. However, tool metadata used for discovery and selection is not, by itself, necessarily bound to a verified provider ide... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-16/07-when-tool-names-are-not-identities-measuring-provider-misbinding-in-mc.md"
-    },
-    {
-      "title": "Trustworthy Numerical Software in the Age of AI: What Would Turing Do?",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.21570v1",
-      "date": "2026-11-16",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "AI coding agents can now produce numerical software faster than human experts can review it, raising serious concerns about usability and reliability. These and other AI tools are already transforming mathematics and software, and they will soon transform mathematical software. These concerns motivated us to assess AI-generated numerical linear algebra (N... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-16/08-trustworthy-numerical-software-in-the-age-of-ai-what-would-turing-do.md"
     }
   ]
 }
