@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:55:13.163Z",
+  "updated_at": "2026-12-24T11:59:57.020Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.39766v1",
+      "date": "2026-12-23",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference websit... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-23/06-websitebench-can-ai-agents-rebuild-websites-through-browser-exploratio.md"
+    },
+    {
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.39749v1",
+      "date": "2026-12-23",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-23/07-new-record-variational-energy-certificate-for-femoco-via-an-ai-discove.md"
+    },
+    {
+      "title": "WSDM Cup: Writing Agents for Community Notes",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.39668v1",
+      "date": "2026-12-23",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approaches, sometimes displacing professional fact-checkers. Contributors rate proposed... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-23/08-wsdm-cup-writing-agents-for-community-notes.md"
+    },
+    {
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.39625v1",
+      "date": "2026-12-23",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-23/09-agent-venus-advancing-the-capability-safety-frontier-in-efficient-agen.md"
+    },
+    {
+      "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/scottvr/vizbin",
+      "date": "2026-12-22",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "The 0.7.0 release is now on PyPi so `pip install vizbin` will get you a working copy of vizbin. The code and documentation is on github where linked above. The new features are exercised via a walk-through of a real blind recovery of the data inside an obsolete, proprietary, opaque binary file format, showing how each subcommand is used. There have been l... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-22/10-show-hn-recovering-your-data-from-an-undocumented-file-format-using-on.md"
+    },
+    {
+      "title": "jutuo815/Atoll",
+      "source": "GitHub Search API",
+      "url": "https://github.com/jutuo815/Atoll",
+      "date": "2026-12-23",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Atoll — 贴在屏幕边缘的 AI 仪表盘（Windows · Rust + Tauri v2） (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-23/11-jutuo815-atoll.md"
+    },
+    {
+      "title": "cbharshainfinity07/BoltAi",
+      "source": "GitHub Search API",
+      "url": "https://github.com/cbharshainfinity07/BoltAi",
+      "date": "2026-12-21",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "cbharshainfinity07/BoltAi Stars: 1 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-21/12-cbharshainfinity07-boltai.md"
+    },
+    {
+      "title": "Foreseas/Poneglyph",
+      "source": "GitHub Search API",
+      "url": "https://github.com/Foreseas/Poneglyph",
+      "date": "2026-12-13",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "A shared skill browser for AI agents: find and read the right skill for a task via CLI, local web UI or MCP. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-13/13-foreseas-poneglyph.md"
+    },
+    {
+      "title": "b13683",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683",
+      "date": "2026-12-24",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "opencl : fix remaining warm program cache misses (#35699) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13683/llama-b13683-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS X... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-24/14-b13683.md"
+    },
+    {
+      "title": "b13682",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
+      "date": "2026-12-24",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "opencl : fix Adreno 830 invalid work-group size in q6_K tiled GEMM (#31485) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13682/llama-b13682-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pu... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-24/15-b13682.md"
+    },
+    {
+      "title": "b13681",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
+      "date": "2026-12-24",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "llama : gather DFlash target features on the target device (#35642) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13681/llama-b13681-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-24/16-b13681.md"
+    },
+    {
+      "title": "b13680",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
+      "date": "2026-12-24",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "hex-gdn: use widening multiply on qf16 add result in f16 output path (#34902) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13680/llama-b13680-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-24/17-b13680.md"
+    },
     {
       "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
       "source": "arXiv cs.AI/cs.CL/cs.LG",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Agentic artificial intelligence (AI) is emerging in power electronics, where it drives the simulation loop that engineers used to close largely by hand. In this loop, a converter design, or a study of the network it connects to, is built, run, measured and revised until it satisfies its specification. Such an agent can be served from a cloud API or from a... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-18/08-local-ai-agents-in-power-electronics-simulation-deployment-measurement.md"
-    },
-    {
-      "title": "Vibe-Trading: Towards Agent-Native Trading",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.24845v1",
-      "date": "2026-11-18",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Existing AI agents can retrieve information, call tools, run experiments, and produce multi-step outputs. Yet most are built around relatively static workflows and struggle to preserve reliable state as the environment changes. Financial trading makes this limitation especially consequential: prices, news, market conditions, portfolio positions, and avail... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-18/09-vibe-trading-towards-agent-native-trading.md"
-    },
-    {
-      "title": "Show HN: Nobody blocks a keyboard – Rooted Android as a physical USB Deck",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/mr-anjaneyam/Emittr",
-      "date": "2026-11-16",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN, I built Emittr because, i frequently deal with air-gapped or locked-down systems where USB storage is disabled and third party software cannot be installed. Nobody blocks a physical keyboard, so i used the Linux Kernel's USB gadget subsystem (ConfigFS at /dev/hidg0) to turn a rooted android phone to a real USB HID Keyboard and mouse. 1. No install... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-16/10-show-hn-nobody-blocks-a-keyboard-rooted-android-as-a-physical-usb-deck.md"
-    },
-    {
-      "title": "bianwuya/Eta-Workspace",
-      "source": "GitHub Search API",
-      "url": "https://github.com/bianwuya/Eta-Workspace",
-      "date": "2026-11-19",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Sanitized Eta workspace rules, agent skills, and cloud build and delivery workflow tools. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-19/11-bianwuya-eta-workspace.md"
-    },
-    {
-      "title": "OmegaSoftDLL/Lume",
-      "source": "GitHub Search API",
-      "url": "https://github.com/OmegaSoftDLL/Lume",
-      "date": "2026-11-18",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "🦎 Lume v1.1.0 — Sovereign AI-First, Systems & Quantum Programming Language · 100% Self-Hosted Zero-C Compiler (stage2 == stage3) · Compile-Time QF_LIA/QF_NIA Prover & lcert · 4-Tier Atomic Memory (31.8× Faster, 0B Int/SSO) · 9-Ecosystem Chameleon Polyglot FFI [I0003] · 27 Native Targets · LumeLabs R&D (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/12-omegasoftdll-lume.md"
-    },
-    {
-      "title": "Show HN: Take Voyager 1 apart, down to a single memory chip",
-      "source": "Hacker News Show HN",
-      "url": "https://rshekhar.com/voyager/",
-      "date": "2026-11-18",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Voyager 1 reached one light-day from Earth today. On the site you can: - see where both Voyagers are right now - open a nuclear battery to its 24 plutonium spheres - go into the data computer, down to a single memory chip - see how the Golden Record's cover explains how to play it - watch how Voyager 1 was fixed by radio - see which dish on Earth is liste... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/13-show-hn-take-voyager-1-apart-down-to-a-single-memory-chip.md"
-    },
-    {
-      "title": "b12541",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12541",
-      "date": "2026-11-19",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "ggml : IQ2 creation speedup through caching (#31910) * IQ2 quant creation speedup from caching * Rename variables for clarity * Explicit casts * Initialize all values, add comment to tolerance **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12541/llama-b12541-bin-ma... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-19/14-b12541.md"
-    },
-    {
-      "title": "b12540",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12540",
-      "date": "2026-11-19",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "llama : remove PATH_MAX (#32557) Signed-off-by: Adrien Gallouët **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12540/llama-b12540-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) -... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-19/15-b12540.md"
-    },
-    {
-      "title": "b12535",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12535",
-      "date": "2026-11-19",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "vulkan: Implement stream-k MUL_MAT (#28528) * vulkan: Implement stream-k MUL_MAT Stream-k tries to split chunks of 256 K elements evenly across all SMs. Workgroups that finish a tile write to dst, others write to scratch, and there's a resolve shader similar to split-k. The shader code is implemented for scalar+cm1+cm2, but only currently enabled for cm2.... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-19/16-b12535.md"
-    },
-    {
-      "title": "b12534",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12534",
-      "date": "2026-11-19",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "vulkan: use floating-point zero for storage-only FP16 in DIAG/TRI (#32379) * vulkan: Change integer zero to floating-point zero for storage-only FP16 in DIAG/TRI. Assisted-by: OpenAI Codex * delete narrow test **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12534/ll... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-19/17-b12534.md"
-    },
-    {
-      "title": "Show HN: TrnRT – An open-source LLM inference engine for AWS Trainium",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/RunanywhereAI/trnrt",
-      "date": "2026-11-17",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, Sanchit here from RunAnywhere (YC W26). We just open-sourced TrnRT: Trainium RunTime, our inference engine for AWS Trainium. We started 3 weeks back, and currently we’re able to serve and run GLM 5.3 flash (FP8) on AWS trn2.48xlarge, and will bring more models support soon. It’s open to contributions :) What it does today: - Serves 2 instances of G... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-17/06-show-hn-trnrt-an-open-source-llm-inference-engine-for-aws-trainium.md"
-    },
-    {
-      "title": "Show HN: Open-source multi-player artifacts that update themselves",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://rallywith.ai/",
-      "date": "2026-11-17",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Rally is a multi-player platform to build reactive micro-applications together that connects event streams to agents that then update the artifact. We've had pilots build a PR dashboard that sorts by risk assessment (an agent actually reads the code) per PR, a micro-CRM that pulls in live deals from multiple Gmail inboxes, and a shared grocery list that g... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-17/07-show-hn-open-source-multi-player-artifacts-that-update-themselves.md"
-    },
-    {
-      "title": "StringQFT: A Multiuse Textbook Resource for AI-Assisted Theoretical Physics",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.23225v1",
-      "date": "2026-11-17",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "We present StringQFT as a textbook collection for string constructions of quantum field theory and as infrastructure for AI-assisted theoretical physics. The collection comprises 18 volumes, 190 chapters and 3,795 pages, covering brane probes, brane webs, geometric engineering, F-theory constructions, wrapped M5-branes and exact worldsheet constructions.... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-17/08-stringqft-a-multiuse-textbook-resource-for-ai-assisted-theoretical-phy.md"
     }
   ]
 }

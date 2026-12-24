@@ -1,0 +1,232 @@
+---
+id: "gavinlorenzo/resumetron-9000"
+name: "gavinlorenzo/resumetron-9000"
+url: "https://github.com/gavinlorenzo/resumetron-9000"
+date: "2026-12-24"
+source: "awesome-claude-code"
+category: "awesome_lists"
+kind: "claude_skill"
+compatibility: 92
+momentum: 45
+risk: 32
+integration_effort: 40
+expected_gain: 69
+composite: 69
+replacement_target: ""
+related_articles: []
+pros: ["Recently updated (2026-12-24)","MIT license","GitHub Actions/CI detected","README mentions tests or validation"]
+cons: ["README mentions credentials or API tokens"]
+readme_quality: 100
+has_ci: true
+has_tests: true
+setup_steps_count: 3
+dependency_files: [{"name":"package.json","summary":"deps @anthropic-ai/sdk, commander, imapflow, mammoth, nodemailer, playwright, postal-mime, unpdf; scripts dev, build, prepare, typecheck, test, browsers"}]
+install_commands: ["npm install -g https://github.com/gavinlorenzo/resumetron-9000/releases/latest/download/resumetron-9000.tgz","git clone https://github.com/gavinlorenzo/resumetron-9000 && cd resumetron-9000","npm install                  # also builds dist/","npm test                     # end-to-end runs against a local fake job board","npm run dev -- <command>     # runs from source","npx skills add"]
+risk_flags: ["README mentions credentials or API tokens"]
+status: "new"
+---
+
+# gavinlorenzo/resumetron-9000
+
+If employers are screening with AI, I'm submitting with AI. Provider-agnostic job application agent with tailored resumes, cover letters, and form filling.
+
+URL: https://github.com/gavinlorenzo/resumetron-9000
+
+## Why it matters
+gavinlorenzo/resumetron-9000 matches your AI development source filters and scored strongly enough to review before it disappears into the daily noise.
+
+## Pros
++ Recently updated (2026-12-24)
++ MIT license
++ GitHub Actions/CI detected
++ README mentions tests or validation
+
+## Cons
+- README mentions credentials or API tokens
+
+## Repository Inspection
+README quality: 100/100
+CI detected: yes
+Tests mentioned: yes
+Setup steps estimate: 3
+
+Dependency files:
+- package.json: deps @anthropic-ai/sdk, commander, imapflow, mammoth, nodemailer, playwright, postal-mime, unpdf; scripts dev, build, prepare, typecheck, test, browsers
+
+Install commands found:
+- npm install -g https://github.com/gavinlorenzo/resumetron-9000/releases/latest/download/resumetron-9000.tgz
+- git clone https://github.com/gavinlorenzo/resumetron-9000 && cd resumetron-9000
+- npm install                  # also builds dist/
+- npm test                     # end-to-end runs against a local fake job board
+- npm run dev -- <command>     # runs from source
+- npx skills add
+
+Risk flags:
+- README mentions credentials or API tokens
+
+## Install
+Nothing runs automatically. Review the upstream README before running any install command.
+
+## README
+# The Resumetron 9000
+
+> If employers are screening with AI, I'm submitting with AI.
+
+The Resumetron is an open-source job application agent. Give it your resume and tell it what you want. It then runs on a schedule and:
+
+1. finds openings on employers' own job boards
+2. judges each one against your background and goals
+3. writes a one-page resume for that job, and a cover letter if the employer asks for one
+4. fills in the application and sends it
+5. finds out who is hiring, emails them if the employer publishes their address, and follows up
+6. reads the replies and tells you about interviews and offers
+
+It works with a Claude subscription, an API key or a local model.
+
+## Get started
+
+You need [Node](https://nodejs.org) 22.18 or later.
+
+```sh
+npm install -g https://github.com/gavinlorenzo/resumetron-9000/releases/latest/download/resumetron-9000.tgz
+```
+
+**With Claude Code.** Run `resumetron skill`, then start Claude Code and type `/resumetron`. It asks for your resume and three questions, and shows you finished applications before anything is sent.
+
+**By hand.**
+
+```sh
+resumetron init resume.pdf      # finds your AI provider, reads your resume, asks what you want
+resumetron run --dry-run        # a full pass that sends nothing
+resumetron queue                # what it found and what needs you
+resumetron finish               # send the ones whose site wants to see a person, one after another
+```
+
+<details>
+<summary>What to know before you install it</summary>
+
+The skill is also on skills.sh, where Snyk's automated audit rates it a critical risk, so `npx skills add` warns you or refuses to install it. The audit found no malicious intent. It lists what the tool really does:
+
+- It installs a package from this GitHub repository, which one person maintains.
+- With your permission, it opens accounts on employers' Workday sites, sends applications and email in your name, and runs on a schedule.
+- It reads job postings and emails that other people wrote. They are given to the model as data, and code checks what comes back, but no such check is perfect.
+
+Sending, email, accounts and the schedule are off until you turn them on, and the source is here to read.
+</details>
+
+When you're happy with what you see, set `submit: auto` in `~/.resumetron/config.yaml` and run `resumetron schedule install --every 6`. Until then, every application waits for `resumetron apply <id>`.
+
+## It does not lie for you
+
+Code enforces these rules. They don't depend on the model following a prompt.
+
+- **Every fact comes from you.** The model picks from your CV pool and may reword a bullet. Code rejects new wording that adds a number, a name, a tool or a bigger role, and a second model compares every reworded line with yours. If either finds an added claim, your own wording is used.
+- **Personal questions are yours.** Work authorization, sponsorship, pay, demographics, criminal history, relocation, start dates and legal agreements are answered only from what you said. A model reads each question closely, because "without sponsorship" and "in Canada" change the answer, and names the statement of yours that settles it. The answer is used only if that statement exists. Your background counts as complete: asked about a license, a tool or an employer that isn't in it, the tool answers "No". Otherwise you get the question.
+- **You can see why.** `resumetron show <id>` lists every answer with the statement or the part of your background behind it.
+- **One answer is enough.** `resumetron answer` lists each open question once, and your answer releases every application that was waiting on it.
+- **Checks for human applicants are left to you.** That includes questions meant to catch AI, and sites that ask for a human check.
+- **`submitted` means the employer's site confirmed it.** Without a confirmation the application is marked `unconfirmed`, and it isn't sent again.
+- **Postings are untrusted text.** Hidden text is removed before a model reads them, and that model has no tools.
+
+## Where jobs come from
+
+| Source | Key | Coverage | How it applies |
+|---|---|---|---|
+| Job index | None | About a million openings on employers' own boards, updated daily by the open-source [job-board-aggregator](https://github.com/Riley-Dorrington/job-board-aggregator). The AI reads the new titles closest to your goals and picks the ones worth opening | On Greenhouse, Lever, Ashby, Paylocity, BambooHR, Workable and Workday |
+| Greenhouse, Lever, Ashby, Paylocity, BambooHR and Workday boards | None | Employers you name or it discovers | Fills in and sends the form |
+| Workable boards | None | Employers you name or it discovers | Fills in the form, and you pass its human check with `resumetron finish` |
+| SmartRecruiters and Recruitee boards | None | Employers you name or it discovers | By email, or you finish it |
+| Himalayas | None | Remote jobs | Finds the employer's own form or address |
+| USAJOBS | Free | US federal jobs | You finish it |
+| Adzuna | Free | Most job sites | Finds the employer's own form or address |
+
+The index is downloaded once a day, and the openings in places you could work are picked out on your computer. The AI then reads their titles. LinkedIn and Indeed aren't searched, because they ban accounts that apply automatically. LinkedIn's job alert emails work, though: send them to the address you connect under [Email](#email), and each job that is also on the employer's own board joins the search.
+
+When a good match has no form the tool can fill in, it looks for the employer's own posting, follows the employer's website to its application form, and then looks for a published address to send the application to. If it finds neither, the job is listed under "Good matches" in `resumetron queue`, with links and contacts. Outside of tech, expect to finish more of the good matches yourself than it can send, because many employers use hiring systems it can't fill in, such as iCIMS and Taleo. SmartRecruiters forms are left to you because they block automated browsers, and Resumetron doesn't try to get around that.
+
+**What it turns down for free.** Code rejects postings that are closed, too old, in the wrong place, or that clearly require a clearance, degree or language you've said you don't have. The model checks licenses and the other requirements. It rejects postings that ask you to pay or deposit a check. It also ignores a Manatal or Breezy page unless the employer's own website links to it, because fake employers use those pages.
+
+**What the model judges.** It rates requirements, experience, education, field and your goals, and code combines the ratings into a fit score. Screening stops once about three days of applications are waiting, so you don't pay to judge jobs that would expire.
+
+## Email
+
+Email lets the Resumetron apply by email, write to the people hiring, follow up and read replies. Use a separate address for your job search if you can.
+
+```yaml
+email:
+  provider: gmail                 # or custom, then set imap and smtp
+  address: you@gmail.com
+  passwordEnv: RESUMETRON_EMAIL_PASSWORD
+```
+
+Put an app password (Google Account → Security → App passwords) in that environment variable and run `resumetron email test`. Outlook, Hotmail and Microsoft 365 accounts don't work, because Microsoft no longer lets apps sign in with a password.
+
+- **Contacts.** This part needs Claude Code, or another command with web search, as `sources.lookup`. After a strong application goes out, a web search looks for the hiring manager and recruiters. An address is used only when it appears on a public page about that employer. Addresses are never guessed, and nobody gets a second first email.
+- **Follow-ups.** One goes out after 7 quiet days and another 7 days later, in the same email thread. Any reply stops them.
+- **A summary to forward.** You get one short email for each of these jobs: what was sent, other places to apply, and each contact's email, phone and LinkedIn. Interview requests and offers are passed on the same way. Set `outreach.summaryTo` to send them to another address.
+- **Privacy.** Only messages about your applications, and LinkedIn job alerts, are opened. See [PRIVACY.md](PRIVACY.md).
+
+With `submit: review`, nothing is emailed to an employer unless you send it.
+
+<details>
+<summary>If your Google account can't make app passwords</summary>
+
+1. In your own Google Cloud project, enable the Gmail API.
+2. Configure the OAuth consent screen and publish it, so that the token doesn't expire after 7 days.
+3. Create a "Desktop app" OAuth client and save its JSON file in your workspace.
+4. Add `oauth: { clientFile: client.json }` under `email:`.
+5. Run `resumetron email authorize` and open the link it prints. Google warns that the app is unverified, because it is your own project.
+</details>
+
+## Workday
+
+Most employers on Workday need an account on their own site. Choose a password just for these accounts and put it in `RESUMETRON_WORKDAY_PASSWORD`. Set `workday.createAccounts: true` as well, and Workday jobs join the search. Until then the search leaves them out, and `apply <id> --create-account` handles a single one. The tool signs in before it registers, verifies the account by email, fills in each page, and checks Workday's Review page against your answers before it submits.
+
+## Strategy
+
+The search runs as a set of tracks. Each track is a bet, such as "entry-level legislative jobs, because of the city hall internship". Tracks that get interviews get more of the daily quota, and every active track keeps a share. A weekly review writes a memo and proposes changes, but only the numbers can retire a track or make it permanent. About 3% of applications lead to an interview (about 6% with a tailored resume), and half of interviews come after more than 23 days, so the verdict stays "too early" for a while.
+
+## After you apply
+
+| Command | What it does |
+|---|---|
+| `outcome <id> interview` | records news that didn't come by email |
+| `stories` | drafts interview stories from your pool |
+| `prep <id> --stage "phone screen"` | likely questions, your best story for each, and gaps to expect |
+| `thanks <id> --who "Dana Kim" --discussed "the zoning pilot"` | drafts a thank-you note |
+| `connections Connections.csv` | shows who you know at each employer, from LinkedIn's data export |
+| `stats` | interview rates by fit, source and channel |
+| `dashboard` | a password-protected web page showing everything above |
+
+## Settings
+
+Your data lives in `~/.resumetron` (or `--home`, or `$RESUMETRON_HOME`): `pool.yaml`, `goal.yaml`, `answers.yaml`, `config.yaml`, one folder for each application, and the `ledger.db` database. See the examples for [pool.yaml](examples/pool.example.yaml) and [goal.yaml](examples/goal.example.yaml). API keys and passwords come from environment variables.
+
+| In `config.yaml` | Default | |
+|---|---|---|
+| `provider.type` | `anthropic` | or `openai` for anything OpenAI-compatible (set `baseUrl`), or `command` for an agent CLI |
+| `provider.fastModel`, `fastCommand` | | a cheaper model for screening postings and sorting mail |
+| `submit` | `review` | `auto` sends without asking |
+| `quota.maxPerDay`, `maxPerRun` | 15, 5 | applications |
+| `quota.maxPerCompanyPer30Days` | 2 | |
+| `quota.maxTokensPerRun` | 400,000 | 1,000,000 when it runs through Claude Code, where web searches count too |
+| `matching.minFit`, `minFitBroad` | 70, 50 | lowest fit score worth applying to |
+| `outreach.enabled`, `minFit`, `maxPerDay` | true, 70, 10 | emails to people hiring |
+| `followup.afterDays`, `max` | 7, 2 | |
+| `sources.lookup` | | web search for employers' postings and contacts |
+
+[src/config.ts](src/config.ts) has the full list. Old postings, screenshots and logs are cleaned up after every run.
+
+**Without AI for each job.** `resumetron standard build` makes a few reusable resumes, and `mode: efficiency` matches each posting to one of them with no model calls.
+
+## Development
+
+```sh
+git clone https://github.com/gavinlorenzo/resumetron-9000 && cd resumetron-9000
+npm install                  # also builds dist/
+npm test                     # end-to-end runs against a local fake job board
+npm run dev -- <command>     # runs from source
+```
+
+You are the applicant, so read what goes out under your name, and keep the quota at a level where you could interview for every job you apply to.
+
