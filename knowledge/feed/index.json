@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:59:57.020Z",
+  "updated_at": "2026-12-25T11:52:03.037Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Ohmywired helps coding agents talk to each other",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/ohmywired/omw",
+      "date": "2026-12-25",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Who said that? I work with several AI assistants at once, using herdr and other tools to help them work together. One of the challenges I kept running into is the fact that agents couldn't easily identify, talk to each other, and most importantly be able to separate messages from me and from other agents. This caused my agents (mostly Claude) to spend val... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-25/06-show-hn-ohmywired-helps-coding-agents-talk-to-each-other.md"
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "date": "2026-12-24",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses?... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-24/07-rsibench-can-ai-agents-improve-their-own-harnesses.md"
+    },
+    {
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.41408v1",
+      "date": "2026-12-24",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. T... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-24/08-finite-groups-have-no-nontrivial-periodic-automorphism-towers.md"
+    },
+    {
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.41334v1",
+      "date": "2026-12-24",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU bas... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-24/09-numericbridge-mitigating-numerical-discrepancies-in-existing-gpu-and-n.md"
+    },
+    {
+      "title": "dgtlchika/trace-leftover",
+      "source": "GitHub Search API",
+      "url": "https://github.com/dgtlchika/trace-leftover",
+      "date": "2026-12-15",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Read-only scanner that finds secret-like leftovers in AI agent session records (Codex CLI / Claude Code). Masked output, offline. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-15/10-dgtlchika-trace-leftover.md"
+    },
+    {
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "source": "Hacker News Show HN",
+      "url": "https://pixelart.studio/",
+      "date": "2026-12-25",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-25/11-show-hn-open-source-pixel-art-games-harness.md"
+    },
+    {
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "source": "Hacker News Show HN",
+      "url": "https://wikimile.com/",
+      "date": "2026-12-24",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to wor... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-24/12-show-hn-wikimile-pok-mon-go-for-wikipedia.md"
+    },
+    {
+      "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+      "source": "Hacker News Show HN",
+      "url": "https://ravens.run/",
+      "date": "2026-12-25",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I built ravens.run because I kept switching between Claude Code, Codex, Antigravity, and sometimes Muse. It makes it easy for an AI to send information about what you're working on to ravens.run, which can then be picked up by a different AI elsewhere (\"send a raven\", \"run raven 4\"). You can also use it without signing in at all by telling an AI something... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-25/13-show-hn-ravens-start-a-task-in-one-ai-pick-it-up-in-another.md"
+    },
+    {
+      "title": "b13709",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13709",
+      "date": "2026-12-25",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "sycl: fix local memory size in SOFT_MAX (#35708) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13709/llama-b13709-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramewor... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-25/14-b13709.md"
+    },
+    {
+      "title": "FermionResearch/Neutrino-2 Text Generation • Updated 1 day ago • 802 • 353",
+      "source": "Hugging Face Trending Models",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "date": "2026-12-25",
+      "topic": "Local LLMs",
+      "type": "paper",
+      "read": false,
+      "summary": "FermionResearch/Neutrino-2 Text Generation • Updated 1 day ago • 802 • 353 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-25/15-fermionresearch-neutrino-2-text-generation-updated-1-day-ago-802-353.md"
+    },
+    {
+      "title": "b13710",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710",
+      "date": "2026-12-25",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "opencl : add CONV_3D GMEM bin kernel (#32269) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13710/llama-b13710-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-25/16-b13710.md"
+    },
+    {
+      "title": "b13708",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
+      "date": "2026-12-25",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "sycl: F16-KV and re-tiled Q8_0 decode arms for fattn-dpas on Xe2 (#32486) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13708/llama-b13708-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-25/17-b13708.md"
+    },
     {
       "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
       "source": "arXiv cs.AI/cs.CL/cs.LG",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Hi everyone, Alex here - I’m one of the founders of ThunderPhone. We’re excited to announce the launch of Zeus, a platform that makes AI phone calls actually work without extensive hand-tuning! You can see a head-to-head I made of the last version of ThunderPhone vs this one here: https://www.youtube.com/watch?v=YlkIc3L29lo A (somewhat long) summary: When... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-20/08-show-hn-zeus-claude-code-for-ai-voice-agents.md"
-    },
-    {
-      "title": "PlayCraft: Designing Engaging Games from Agent Play Experience",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.26624v1",
-      "date": "2026-11-19",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Recent AI agents can generate playable games, but these games are not necessarily engaging. Mastery is a key source of engagement, yet designing for it requires extensive human play and tuning. We propose PlayCraft, an automated framework that uses a vision-based agent to play games and draws on its detailed play experience to revise them for mastery. Sta... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-19/09-playcraft-designing-engaging-games-from-agent-play-experience.md"
-    },
-    {
-      "title": "Show HN: Radiotherapy Delivery Demo",
-      "source": "Hacker News Show HN",
-      "url": "https://tps.neuralrad.com",
-      "date": "2026-11-14",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "The treatment planning station (TPS) software field is currently monopolized by Varian's Eclipse and Raystation from Raysearch. Current software is still using technology stack 2 decades old. At UT Southwest Medical Center, we are working on a technology stack which is leveraging modern browser technology using WebAseembly and WebGPU for implementing not... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-14/10-show-hn-radiotherapy-delivery-demo.md"
-    },
-    {
-      "title": "Show HN: Foolscap – a writing app that reads your book and never writes for you",
-      "source": "Hacker News Show HN",
-      "url": "https://foolscap.works/",
-      "date": "2026-11-19",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "People are scared of their ability to write and think atrophying, so I wondered: what if I built something that enhanced human creativity instead of destroying it by doing the thinking and writing for people? Foolscap is the result, or at least the first version of that idea that's fleshed out enough to share here. It reads as you write and picks out the... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-19/11-show-hn-foolscap-a-writing-app-that-reads-your-book-and-never-writes-f.md"
-    },
-    {
-      "title": "timhanley/end-grain-calc",
-      "source": "GitHub Search API",
-      "url": "https://github.com/timhanley/end-grain-calc",
-      "date": "2026-11-13",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "End grain chopping board calculator: lay out a board, then get the timber order, cutting list, glue-ups and cost. Mac, Windows, Linux or your browser. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-13/12-timhanley-end-grain-calc.md"
-    },
-    {
-      "title": "WilliamSnail/MuseumWebGame",
-      "source": "GitHub Search API",
-      "url": "https://github.com/WilliamSnail/MuseumWebGame",
-      "date": "2026-11-13",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Secret museum game (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-13/13-williamsnail-museumwebgame.md"
-    },
-    {
-      "title": "b12568",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12568",
-      "date": "2026-11-20",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "model: add Domyn Edge 4B Model (#32559) * feat: add domyn-edge model * Generate tokenizer hash for conversion + fix tests * Address changes according to code-review skill * catch ValueError in convert_hf_to_gguf_update.py * renegerate fusion test baseline + fix model naming style **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (ar... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-20/14-b12568.md"
-    },
-    {
-      "title": "b12567",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12567",
-      "date": "2026-11-20",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "llamafile(s390x): add QK data type support (#32600) * llamafile: add QK support for s390x Signed-off-by: Aaron Teo * llamafile: clean up for s390x Signed-off-by: Aaron Teo --------- Signed-off-by: Aaron Teo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12567/llama... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-20/15-b12567.md"
-    },
-    {
-      "title": "b12566",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12566",
-      "date": "2026-11-20",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "kleidiai : allow OHOS (HarmonyOS) AArch64 target (#32265) * kleidiai : allow OHOS (HarmonyOS) AArch64 target * kleidiai : allow OHOS AArch64 target Assisted-by: GLM **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12566/llama-b12566-bin-macos-arm64.tar.gz) - macOS Ap... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-20/16-b12566.md"
-    },
-    {
-      "title": "b12565",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12565",
-      "date": "2026-11-20",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "webgpu : fix 2D indexing for copy kernel (#32576) * Only run webgpu CI on my fork * Add webgpu only workflow * resolve merge conflicts * Add 2d indexing to copy kernel * move test **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12565/llama-b12565-bin-macos-arm64.tar... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-20/17-b12565.md"
-    },
-    {
-      "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://news.ycombinator.com/item?id=50548660",
-      "date": "2026-11-18",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, we're Shane, Sam, and Abhi. Almost two years ago, we shared Mastra, our open-source TypeScript agent framework, on Show HN: https://news.ycombinator.com/item?id=43103073 . It got a few hundred upvotes; a couple of weeks later our downloads had doubled, and we were off to the races. Today we're sharing Mastra Factory, the open-source software factor... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-18/06-show-hn-mastra-factory-the-open-source-software-factory-we-use-to-buil.md"
-    },
-    {
-      "title": "Who are you? The Personal Imitation Game",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.24888v1",
-      "date": "2026-11-18",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Large Language Models (LLMs) now perform strongly on Alan Turing's 1950 Imitation Game, so we propose a harder challenge, the Personal Imitation Game, which asks whether a machine can replicate a specific individual in conversation rather than a generic human. Testing with 30 participants, we establish a human baseline and report the identity signals inte... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-18/07-who-are-you-the-personal-imitation-game.md"
-    },
-    {
-      "title": "Local AI Agents in Power Electronics Simulation: Deployment, Measurements and Costs",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.24880v1",
-      "date": "2026-11-18",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Agentic artificial intelligence (AI) is emerging in power electronics, where it drives the simulation loop that engineers used to close largely by hand. In this loop, a converter design, or a study of the network it connects to, is built, run, measured and revised until it satisfies its specification. Such an agent can be served from a cloud API or from a... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-18/08-local-ai-agents-in-power-electronics-simulation-deployment-measurement.md"
     }
   ]
 }
