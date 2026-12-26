@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:52:03.037Z",
+  "updated_at": "2026-12-26T11:21:13.872Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.41292v1",
+      "date": "2026-12-24",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-24/06-beyond-target-score-optimization-safety-gated-recursive-self-improveme.md"
+    },
+    {
+      "title": "amirsam200/recruitment-assessment-platform",
+      "source": "GitHub Trending",
+      "url": "https://github.com/amirsam200/recruitment-assessment-platform",
+      "date": "2026-12-26",
+      "topic": "AI agents",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Online recruitment assessment platform with FastAPI, Next.js, PostgreSQL and AI agents. Two-person bootcamp project. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-26/07-amirsam200-recruitment-assessment-platform.md"
+    },
+    {
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://rejigged.app/",
+      "date": "2026-12-25",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably gene... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-25/08-show-hn-rejigged-new-designs-from-technic-sets-you-already-own.md"
+    },
+    {
+      "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/frizzoot/Scuro",
+      "date": "2026-12-26",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hello, I want to share a project I've been working on called Scuro, it's a lightweight security-focused microVM engine for Linux and Scuro Desktop, an optional desktop client for Linux and Windows (WSL2). Today I'm releasing the first alpha, it includes CPU support with one additional step for building the GPU kernel (NVIDIA only). I developed it in priva... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-26/09-show-hn-scuro-a-lightweight-security-focused-microvm-engine-for-linux.md"
+    },
+    {
+      "title": "Show HN: Clothes Swap – browser-based AI clothes swapping, on-device and private",
+      "source": "Hacker News Show HN",
+      "url": "https://swaptryon.com/",
+      "date": "2026-12-25",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Clothes Swap – browser-based AI clothes swapping, on-device and private (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-25/10-show-hn-clothes-swap-browser-based-ai-clothes-swapping-on-device-and-p.md"
+    },
+    {
+      "title": "AnshParmar123/aria-voice-agent",
+      "source": "GitHub Search API",
+      "url": "https://github.com/AnshParmar123/aria-voice-agent",
+      "date": "2026-12-26",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Aria: browser AI voice support agent (Gemini Live) with live voice control panel, tool calling, call records and manager dashboard (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-26/11-anshparmar123-aria-voice-agent.md"
+    },
+    {
+      "title": "Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/sim-museum/serious-games-week",
+      "date": "2026-12-26",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Serious Games Week is a free package consisting of Poker, Ultimate, Kramnik chess, Go, Bridge, sim racing and a combat flight sim, each with sparring partners, real-time analysis and stats, and optional LLM hooks. Downloads for linux, mac and windows are provided, 10 GB disk space recommended. These games run locally, thus no signup, no internet needed at... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-26/12-show-hn-serious-games-week-poker-chess-go-bridge-ultimate-racing-fligh.md"
+    },
+    {
+      "title": "Show HN: Airgap – Let your agent run anything, just not on your machine",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/dhruvil-codes/airgap",
+      "date": "2026-12-26",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Airgap – Let your agent run anything, just not on your machine (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-26/13-show-hn-airgap-let-your-agent-run-anything-just-not-on-your-machine.md"
+    },
+    {
+      "title": "b13721",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "date": "2026-12-26",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake (#35073) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13721/llama-b13721-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-26/14-b13721.md"
+    },
+    {
+      "title": "b13718",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
+      "date": "2026-12-26",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL (#33487) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13718/llama-b13718-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/237... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-26/15-b13718.md"
+    },
+    {
+      "title": "b13717",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717",
+      "date": "2026-12-26",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "sycl: XMX enablement 4/4 - Dense enablement for on-line dequant (#32750) Co-authored-by: cwriter Co-authored-by: Titaniumtown **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13717/llama-b13717-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-26/16-b13717.md"
+    },
+    {
+      "title": "b13716",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13716",
+      "date": "2026-12-26",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "sycl: pack short rows into one work-group for contiguous CONCAT along dimension 0 (#35253) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13716/llama-b13716-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-o... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-26/17-b13716.md"
+    },
     {
       "title": "Show HN: Ohmywired helps coding agents talk to each other",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Agents based on large language models (LLMs) can now delete files and send payments on behalf of their users. News media reports routinely describe failures of these agents (e.g., Replit's coding agent deleting a production database), but a report often only says what went wrong and rarely (in)validates the incident or finds its root cause. Incident catal... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-19/08-replication-of-agentic-security-events-audit-and-investigation-rogue-a.md"
-    },
-    {
-      "title": "From Seed to BLOOM: Autonomously Growing a Better Out-of-Order Core",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.26517v1",
-      "date": "2026-11-19",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Improving microprocessor performance while meeting ASIC implementation constraints like area and frequency is a complex and labor-intensive task that requires expertise across computer architecture, hardware design, and performance analysis and profiling. While large teams in industry can afford the engineering resources to target this problem across perf... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-19/09-from-seed-to-bloom-autonomously-growing-a-better-out-of-order-core.md"
-    },
-    {
-      "title": "irfantotti5199/On-Device-AI",
-      "source": "GitHub Search API",
-      "url": "https://github.com/irfantotti5199/On-Device-AI",
-      "date": "2026-11-21",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "irfantotti5199/On-Device-AI Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-21/10-irfantotti5199-on-device-ai.md"
-    },
-    {
-      "title": "Show HN: Tinnitus frequency finder and audio notch tool",
-      "source": "Hacker News Show HN",
-      "url": "https://trynotched.com/find",
-      "date": "2026-11-18",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I've had tinnitus for about a year and a half. There's no cure, so I'm trying anything that looks promising. One idea people are researching is listening to sound with a notch cut out right at your tinnitus frequency. The frequency finder will help you zero in on your tinnitus pitch. The method write-up is here: https://trynotched.com/how-pitch-matching-w... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/11-show-hn-tinnitus-frequency-finder-and-audio-notch-tool.md"
-    },
-    {
-      "title": "Show HN: Pstview – read-only PST/OST viewer",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/publicarray/pstview",
-      "date": "2026-11-21",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "At my work I sometimes need to recover data from old outlook files or recover emails from backup tools. Opening these files in Classic Outlook is painful and can modify the file by accident, which may be undesired. So I came up with this solution. Maybe someone else can benefit from this. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-21/12-show-hn-pstview-read-only-pst-ost-viewer.md"
-    },
-    {
-      "title": "Show HN: SaturnSQL Context, telling AI tools what the database means",
-      "source": "Hacker News Show HN",
-      "url": "https://saturnsql.com/context-layer",
-      "date": "2026-11-20",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I've seen a rising demand for context when AI queries data from different places, so I built a way to provide it. You basically describe the tables, write free-form markdown notes and set definitions (e.g. the SQL for how to calculate an active user, so everyone in the company calculates it the same way). It support Apache Ossie and the context can live i... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-20/13-show-hn-saturnsql-context-telling-ai-tools-what-the-database-means.md"
-    },
-    {
-      "title": "b12606",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12606",
-      "date": "2026-11-21",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "llama : remove fused lightning indexer gating (#32650) The fused lightning indexer is always used now, so drop the cparams flags, the auto probe and the non-fused fallbacks. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-21/14-b12606.md"
-    },
-    {
-      "title": "b12604",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12604",
-      "date": "2026-11-21",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "llama-grammar: Fix integer overflow (#32551) * llama-grammar: Fix integer overflow * Check incorrect values at parsing and bail out nicely * fix style **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12604/llama-b12604-bin-macos-arm64.tar.gz) - macOS Apple Silicon (a... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-21/15-b12604.md"
-    },
-    {
-      "title": "b12603",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12603",
-      "date": "2026-11-21",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "llama : score only the k-pools of the ubatch sequences in QSA (#32519) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12603/llama-b12603-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-21/16-b12603.md"
-    },
-    {
-      "title": "b12602",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12602",
-      "date": "2026-11-21",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "sycl: Improve Grouped XMX GEMM by avoiding SLM staging (#31428) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12602/llama-b12602-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) -... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-21/17-b12602.md"
-    },
-    {
-      "title": "Show HN: BSWorld – AI agents can now test Bluetooth code without hardware",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/XiaoMi/bsworld",
-      "date": "2026-11-20",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: BSWorld – AI agents can now test Bluetooth code without hardware (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-20/06-show-hn-bsworld-ai-agents-can-now-test-bluetooth-code-without-hardware.md"
-    },
-    {
-      "title": "Show HN: erXos – a microkernel OS in Erlang based on Genera/Plan 9/QNX ideas",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://stass.github.io/erXos/",
-      "date": "2026-11-19",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "What if every Erlang process were an operating-system process? With as much system code and drivers written in Erlang itself. This is something I was pondering for a while, and finally was able to prototype thanks to AI coding agents. erXos is a capability-based microkernel OS in Erlang: drivers, filesystems, and the network stack are all supervised Erlan... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-19/07-show-hn-erxos-a-microkernel-os-in-erlang-based-on-genera-plan-9-qnx-id.md"
-    },
-    {
-      "title": "Show HN: Zeus – Claude Code for AI voice agents",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://thunderphone.com/blog/introducing-zeus",
-      "date": "2026-11-20",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi everyone, Alex here - I’m one of the founders of ThunderPhone. We’re excited to announce the launch of Zeus, a platform that makes AI phone calls actually work without extensive hand-tuning! You can see a head-to-head I made of the last version of ThunderPhone vs this one here: https://www.youtube.com/watch?v=YlkIc3L29lo A (somewhat long) summary: When... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-20/08-show-hn-zeus-claude-code-for-ai-voice-agents.md"
     }
   ]
 }

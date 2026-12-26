@@ -1,10 +1,224 @@
 {
-  "last_checked_at": "2026-12-25T11:52:34.650Z",
+  "last_checked_at": "2026-12-26T11:21:37.845Z",
   "settings": {
     "max_cards": 3,
     "score_threshold": 65
   },
   "candidates": [
+    {
+      "id": "yetone/alma",
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "date": "2026-12-26",
+      "source": "GitHub Trending",
+      "category": "github_discovery",
+      "kind": "mcp_server",
+      "compatibility": 100,
+      "momentum": 100,
+      "risk": 22,
+      "integration_effort": 44,
+      "expected_gain": 95,
+      "composite": 90,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces",
+          "date": "2026-12-02",
+          "topic": "AI agents",
+          "similarity": 0.217,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-02/07-show-hn-agentkit-sandboxing-ai-agents-with-linux-namespaces.md"
+        },
+        {
+          "title": "aswin-kevin/orchestrix",
+          "date": "2026-11-18",
+          "topic": "AI dev tools",
+          "similarity": 0.214,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/13-aswin-kevin-orchestrix.md"
+        },
+        {
+          "title": "Show HN: Agent Instincts – judgment reflexes for AI coding agents",
+          "date": "2026-12-12",
+          "topic": "AI agents",
+          "similarity": 0.203,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-12/07-show-hn-agent-instincts-judgment-reflexes-for-ai-coding-agents.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-26)",
+        "MIT license",
+        "5730 GitHub stars",
+        "GitHub Actions/CI detected"
+      ],
+      "cons": [
+        "No obvious v1 warning, still review upstream code before use"
+      ],
+      "readme_quality": 85,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 2,
+      "dependency_files": [
+        {
+          "name": "package.json",
+          "summary": "package metadata could not be parsed"
+        }
+      ],
+      "install_commands": [
+        "pnpm install",
+        "pnpm build:server              # bin/server.mjs, the alma-server bundle",
+        "pnpm exec vitest run                 # Node server and shared TypeScript",
+        "pnpm typecheck"
+      ],
+      "risk_flags": [],
+      "why_it_matters": "You saved an article on 2026-12-02 about AI agents; this candidate overlaps with \"Show HN: AgentKit – Sandboxing AI agents with Linux namespaces\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-26/01-yetone-alma.md"
+    },
+    {
+      "id": "velklish/backslop",
+      "name": "Velklish/backslop",
+      "url": "https://github.com/Velklish/backslop",
+      "date": "2026-12-26",
+      "source": "GitHub Search API",
+      "category": "github_discovery",
+      "kind": "claude_skill",
+      "compatibility": 92,
+      "momentum": 45,
+      "risk": 32,
+      "integration_effort": 44,
+      "expected_gain": 87,
+      "composite": 73,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "Foreseas/Poneglyph",
+          "date": "2026-12-13",
+          "topic": "AI dev tools",
+          "similarity": 0.244,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-13/13-foreseas-poneglyph.md"
+        },
+        {
+          "title": "dingjiai/agent-onboard",
+          "date": "2026-12-14",
+          "topic": "AI dev tools",
+          "similarity": 0.242,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-14/13-dingjiai-agent-onboard.md"
+        },
+        {
+          "title": "dgtlchika/trace-leftover",
+          "date": "2026-12-15",
+          "topic": "AI dev tools",
+          "similarity": 0.238,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-15/10-dgtlchika-trace-leftover.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-26)",
+        "MIT license",
+        "GitHub Actions/CI detected",
+        "README mentions tests or validation"
+      ],
+      "cons": [
+        "README mentions telemetry/analytics"
+      ],
+      "readme_quality": 85,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 4,
+      "dependency_files": [
+        {
+          "name": "package.json",
+          "summary": "deps @types/node, typescript; scripts build, prepare, pretest, typecheck, test, lint, release"
+        }
+      ],
+      "install_commands": [
+        "npx --yes github:Velklish/backslop#v2.0.0 init",
+        "npx skills add Velklish/backslop",
+        "npx --yes github:Velklish/backslop#v2.0.0 upgrade --to 2.0.0",
+        "npm ci",
+        "npm ci --ignore-scripts",
+        "npm run build"
+      ],
+      "risk_flags": [
+        "README mentions telemetry/analytics"
+      ],
+      "why_it_matters": "You saved an article on 2026-12-13 about AI dev tools; this candidate overlaps with \"Foreseas/Poneglyph\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-26/02-velklish-backslop.md"
+    },
+    {
+      "id": "creaml4tt3/thoth",
+      "name": "Creaml4tt3/thoth",
+      "url": "https://github.com/Creaml4tt3/thoth",
+      "date": "2026-12-26",
+      "source": "GitHub Search API",
+      "category": "github_discovery",
+      "kind": "mcp_server",
+      "compatibility": 94,
+      "momentum": 49,
+      "risk": 32,
+      "integration_effort": 68,
+      "expected_gain": 87,
+      "composite": 71,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "WSDM Cup: Writing Agents for Community Notes",
+          "date": "2026-12-23",
+          "topic": "AI agents",
+          "similarity": 0.299,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-23/08-wsdm-cup-writing-agents-for-community-notes.md"
+        },
+        {
+          "title": "xity4uu-a11y/nexus-agent-os",
+          "date": "2026-11-24",
+          "topic": "AI dev tools",
+          "similarity": 0.271,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-24/12-xity4uu-a11y-nexus-agent-os.md"
+        },
+        {
+          "title": "coduy96/parrotrank",
+          "date": "2026-12-05",
+          "topic": "AI dev tools",
+          "similarity": 0.236,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-05/13-coduy96-parrotrank.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-26)",
+        "Apache-2.0 license",
+        "1 GitHub stars",
+        "GitHub Actions/CI detected"
+      ],
+      "cons": [
+        "Integration may take more than a quick install",
+        "README mentions credentials or API tokens"
+      ],
+      "readme_quality": 100,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 5,
+      "dependency_files": [
+        {
+          "name": "package.json",
+          "summary": "deps @axe-core/playwright, @playwright/test, @thoth/agent-claude, @thoth/agent-codex, @thoth/agent-core, @thoth/content, @thoth/demo, @thoth/desktop; scripts test, test:watch, bench:memory, typecheck, check, check:static, turbo, schemas"
+        },
+        {
+          "name": "Cargo.toml",
+          "summary": "Rust project metadata detected"
+        }
+      ],
+      "install_commands": [
+        "docker compose up -d                                   # or: podman compose up -d",
+        "docker compose exec server node src/cli.ts create-user --name \"Ada\"                 # prints the user ID",
+        "docker compose exec server node src/cli.ts create-workspace --name \"Team\"           # prints the workspace ID",
+        "docker compose exec server node src/cli.ts add-member --workspace <workspace-id> --user <user-id> --role owner",
+        "docker compose exec server node src/cli.ts create-token --user <user-id> --out /data/ada.token",
+        "git clone https://github.com/Creaml4tt3/thoth && cd thoth"
+      ],
+      "risk_flags": [
+        "README mentions credentials or API tokens"
+      ],
+      "why_it_matters": "You saved an article on 2026-12-23 about AI agents; this candidate overlaps with \"WSDM Cup: Writing Agents for Community Notes\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-26/03-creaml4tt3-thoth.md"
+    },
     {
       "id": "yuxiaopeng/github-ranking-ai",
       "name": "yuxiaopeng/Github-Ranking-AI",
@@ -19252,177 +19466,6 @@
       "risk_flags": [],
       "why_it_matters": "You saved an article on 2026-08-28 about Local LLMs; this candidate overlaps with \"how to setup llama.cpp and blender to make lovely 3d stuff together\" and may turn that reading into a practical workflow improvement.",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-17/03-blahblahblahbb-design-production-mcp.md"
-    },
-    {
-      "id": "morluto/jacobian",
-      "name": "morluto/jacobian",
-      "url": "https://github.com/morluto/jacobian",
-      "date": "2026-09-16",
-      "source": "GitHub Search API",
-      "category": "github_discovery",
-      "kind": "mcp_server",
-      "compatibility": 80,
-      "momentum": 89,
-      "risk": 32,
-      "integration_effort": 60,
-      "expected_gain": 87,
-      "composite": 77,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "how to setup llama.cpp and blender to make lovely 3d stuff together",
-          "date": "2026-08-28",
-          "topic": "Local LLMs",
-          "similarity": 0.201,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-08-28/16-how-to-setup-llama-cpp-and-blender-to-make-lovely-3d-stuff-together.md"
-        },
-        {
-          "title": "The Natural Language Interaction Protocol and Standard for AI Agents",
-          "date": "2026-09-03",
-          "topic": "AI agents",
-          "similarity": 0.193,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-09-03/09-the-natural-language-interaction-protocol-and-standard-for-ai-agents.md"
-        },
-        {
-          "title": "Show HN: MCP Tool Definition Quality Score (TDQS) Spec",
-          "date": "2026-09-03",
-          "topic": "AI dev tools",
-          "similarity": 0.191,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-09-03/10-show-hn-mcp-tool-definition-quality-score-tdqs-spec.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-16)",
-        "MIT license",
-        "189 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "Integration may take more than a quick install"
-      ],
-      "readme_quality": 100,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 3,
-      "dependency_files": [
-        {
-          "name": "pyproject.toml",
-          "summary": "python project; deps requires, build-backend, name, version, description, readme, requires-python, license"
-        }
-      ],
-      "install_commands": [
-        "npx jacobian@latest setup",
-        "npx jacobian mcp",
-        "npx jacobian@latest setup --codex --dry-run",
-        "npx jacobian@latest upgrade"
-      ],
-      "risk_flags": [],
-      "why_it_matters": "You saved an article on 2026-08-28 about Local LLMs; this candidate overlaps with \"how to setup llama.cpp and blender to make lovely 3d stuff together\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-16/01-morluto-jacobian.md"
-    },
-    {
-      "id": "chicago-desktop/tui-desktop",
-      "name": "chicago-desktop/tui-desktop",
-      "url": "https://github.com/chicago-desktop/tui-desktop",
-      "date": "2026-09-16",
-      "source": "GitHub Trending",
-      "category": "github_discovery",
-      "kind": "claude_skill",
-      "compatibility": 89,
-      "momentum": 45,
-      "risk": 24,
-      "integration_effort": 28,
-      "expected_gain": 69,
-      "composite": 71,
-      "replacement_target": null,
-      "related_articles": [],
-      "pros": [
-        "Recently updated (2026-09-16)",
-        "MIT license",
-        "GitHub Actions/CI detected",
-        "README mentions tests or validation"
-      ],
-      "cons": [
-        "No clear install command found in README"
-      ],
-      "readme_quality": 85,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 0,
-      "dependency_files": [],
-      "install_commands": [],
-      "risk_flags": [],
-      "why_it_matters": "chicago-desktop/tui-desktop matches your AI development source filters and scored strongly enough to review before it disappears into the daily noise.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-16/02-chicago-desktop-tui-desktop.md"
-    },
-    {
-      "id": "komisio/komisio",
-      "name": "Komisio/komisio",
-      "url": "https://github.com/Komisio/komisio",
-      "date": "2026-09-16",
-      "source": "GitHub Trending",
-      "category": "github_discovery",
-      "kind": "mcp_server",
-      "compatibility": 72,
-      "momentum": 49,
-      "risk": 24,
-      "integration_effort": 60,
-      "expected_gain": 87,
-      "composite": 68,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Show HN: Itsuki – open-source memory engine for AI agents (API and MCP)",
-          "date": "2026-08-29",
-          "topic": "AI agents",
-          "similarity": 0.31,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-29/06-show-hn-itsuki-open-source-memory-engine-for-ai-agents-api-and-mcp.md"
-        },
-        {
-          "title": "Show HN: An open-source control plane for your company's AI agents",
-          "date": "2026-09-14",
-          "topic": "AI agents",
-          "similarity": 0.3,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-09-14/06-show-hn-an-open-source-control-plane-for-your-company-s-ai-agents.md"
-        },
-        {
-          "title": "Show HN: Open tool for testing your AI Agents (No LLM)",
-          "date": "2026-08-28",
-          "topic": "AI agents",
-          "similarity": 0.272,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-28/06-show-hn-open-tool-for-testing-your-ai-agents-no-llm.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-16)",
-        "AGPL-3.0 license",
-        "1 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "Integration may take more than a quick install"
-      ],
-      "readme_quality": 100,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 3,
-      "dependency_files": [
-        {
-          "name": "package.json",
-          "summary": "deps @modelcontextprotocol/server, @radix-ui/react-slot, @supabase/ssr, @supabase/supabase-js, class-variance-authority, clsx, lucide-react, next; scripts dev, build, start, lint, format, format:check, typecheck, test"
-        }
-      ],
-      "install_commands": [
-        "git clone https://github.com/Komisio/komisio.git",
-        "npm ci",
-        "npm run db:start",
-        "npm run db:migrate",
-        "npm run dev",
-        "npm run lint"
-      ],
-      "risk_flags": [],
-      "why_it_matters": "You saved an article on 2026-08-29 about AI agents; this candidate overlaps with \"Show HN: Itsuki – open-source memory engine for AI agents (API and MCP)\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-16/03-komisio-komisio.md"
     }
   ]
 }
