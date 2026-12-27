@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:21:13.872Z",
+  "updated_at": "2026-12-27T11:29:58.252Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/rockpunkgod/coevon",
+      "date": "2026-12-27",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-27/06-show-hn-coevon-zero-llm-repo-map-and-scope-guard-for-ai-coding-agents.md"
+    },
+    {
+      "title": "Show HN: UnitySvc – A marketplace for services too small for a subscription",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://unitysvc.com/",
+      "date": "2026-12-27",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I have been building software for 20+ years, and lately I have found myself competing with a lot of \"vibe-coded\" projects and seemingly omniscient (and free) personal AI agents like Muse. Fortunately, there's still something AI agents can't do: individuals and businesses have access to information that isn't readily available to them, and can provide in-d... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-27/07-show-hn-unitysvc-a-marketplace-for-services-too-small-for-a-subscripti.md"
+    },
+    {
+      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/boristsr/buncha.ai",
+      "date": "2026-12-26",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Hey all, I have something cool to share back to the community. I'm all in on local AI, and I've been working on an AI router for my brother and friends. It allows us to share our servers and models, assign priorities to tasks, and make better use of our mix of hardware. It’s built for self hosted AI first, which means I’ve tried to solve some of the probl... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-26/08-show-hn-buncha-ai-ai-router-built-for-self-hosted-ai-with-sharing.md"
+    },
+    {
+      "title": "TGwind/ai-keybox",
+      "source": "GitHub Trending",
+      "url": "https://github.com/TGwind/ai-keybox",
+      "date": "2026-12-27",
+      "topic": "AI agents",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Let AI agents use your servers, databases and API keys without reading the secrets. Local, open source, macOS Secure Enclave. 给 AI Agent 用的密钥管理工具 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-27/09-tgwind-ai-keybox.md"
+    },
+    {
+      "title": "shima-ai-labs/nanbeige-deq",
+      "source": "GitHub Search API",
+      "url": "https://github.com/shima-ai-labs/nanbeige-deq",
+      "date": "2026-12-20",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Strictly contractive O(1)-KV Deep Equilibrium conversion of looped Nanbeige4.3-3B (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-20/10-shima-ai-labs-nanbeige-deq.md"
+    },
+    {
+      "title": "tai20092003/hachimi-tl-vi",
+      "source": "GitHub Search API",
+      "url": "https://github.com/tai20092003/hachimi-tl-vi",
+      "date": "2026-12-27",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Vietnamese AI translation pipeline for Hachimi Edge (UM:PD JP) (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-27/11-tai20092003-hachimi-tl-vi.md"
+    },
+    {
+      "title": "vlln/ddp",
+      "source": "GitHub Search API",
+      "url": "https://github.com/vlln/ddp",
+      "date": "2026-12-27",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Verifiable decision-execution provenance for AI coding agents — Ed25519-signed causal ledger, Landlock/Seatbelt sandboxing, policy gates & offline-verifiable slices in a single Rust binary (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-27/12-vlln-ddp.md"
+    },
+    {
+      "title": "yukaisu/foreman",
+      "source": "GitHub Search API",
+      "url": "https://github.com/yukaisu/foreman",
+      "date": "2026-12-24",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "常駐的開發流程控制程式（Rust） (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-24/13-yukaisu-foreman.md"
+    },
+    {
+      "title": "b13729",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+      "date": "2026-12-27",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl (#34121) * vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl Assisted-by: Claude Opus 5.5 Assisted-by: OpenAI Codex (GPT-6) * vulkan: keep single-token IQ2 and IQ3 mat-vec on the dequant path on AMD The IQ2/IQ3 mix in Qwen3.8-27B UD-IQ3_XXS regressed on... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-27/14-b13729.md"
+    },
+    {
+      "title": "b13728",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728",
+      "date": "2026-12-27",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "SYCL: copy same-device tensors with a plain memcpy (#35865) Co-authored-by: cwriter **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13728/llama-b13728-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llam... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-27/15-b13728.md"
+    },
+    {
+      "title": "b13727",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727",
+      "date": "2026-12-27",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "sycl: decode IQ4_NL/IQ4_XS codes with bit logic instead of a table (#35201) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13727/llama-b13727-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pu... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-27/16-b13727.md"
+    },
+    {
+      "title": "b13726",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13726",
+      "date": "2026-12-27",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "opencl : avoid direct clCreateBufferWithProperties call in Conv3D_GMEM (#35899) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13726/llama-b13726-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cp... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-27/17-b13726.md"
+    },
     {
       "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
       "source": "arXiv cs.AI/cs.CL/cs.LG",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Skip to main content (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-22/07-skip-to-main-content.md"
-    },
-    {
-      "title": "Show HN: Compile the same source for GPUs and CPUs",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/ThrudTheBarbarian/xc",
-      "date": "2026-11-13",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "I'm writing a language called xc and its compiler, xcc for the last 6 months or so (full disclosure: with a lot of help from Claude). I've finally got version 1 (actually v1.0.1) out, for Linux (x86-64 and arm64, including the Pi 5), macOS and Windows. The idea: you write an ordinary loop, the compiler works out whether it can run in parallel, and it emit... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-13/08-show-hn-compile-the-same-source-for-gpus-and-cpus.md"
-    },
-    {
-      "title": "Show HN: An ASCII cell aquarium for your terminal",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/kborer/cells/",
-      "date": "2026-11-18",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "I made a virtual microscope slide for your terminal (inspired by asciiquarium and cbonsai). Cells divide, immune cells chase bacteria, and bacteriophages occasionally cause trouble. You can try it with: $ pipx install terminal-cells $ cells I'd appreciate any suggestions for additional animations to add, especially entities or events that would be visuall... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-18/09-show-hn-an-ascii-cell-aquarium-for-your-terminal.md"
-    },
-    {
-      "title": "Show HN: Npx.tools, a keyboard-friendly index of developer tools",
-      "source": "Hacker News Show HN",
-      "url": "https://npx.tools/",
-      "date": "2026-11-22",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: Npx.tools, a keyboard-friendly index of developer tools (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-22/10-show-hn-npx-tools-a-keyboard-friendly-index-of-developer-tools.md"
-    },
-    {
-      "title": "Show HN: It's now easy to install Linux on an Android Phone – Android2linux",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/android2linux/android2linux",
-      "date": "2026-11-21",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN! One of my biggest dreams (really) was to have a Linux phone. I tried to install on some phones in the past, even the ones that would be marked as compatible and it was always so difficult that I couldn't really do it. Yesterday I decided to try again, this time using Claude to do most of the work. A couple hours later it runs postmarketOS as my se... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-21/11-show-hn-it-s-now-easy-to-install-linux-on-an-android-phone-android2lin.md"
-    },
-    {
-      "title": "marcelodevops/pipebridge",
-      "source": "GitHub Search API",
-      "url": "https://github.com/marcelodevops/pipebridge",
-      "date": "2026-11-17",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "python cli to migrate declarative Jenkinsfile scripts to github actions workflows (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-17/12-marcelodevops-pipebridge.md"
-    },
-    {
-      "title": "b12631",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12631",
-      "date": "2026-11-22",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "webgpu : update GDN supports_op check (#32782) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12631/llama-b12631-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel (x64... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-22/13-b12631.md"
-    },
-    {
-      "title": "b12629",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12629",
-      "date": "2026-11-22",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "opencl: add coopmat GEMM for Adreno 850 (Q4_0, Q5_0, Q8_0, Q4_K, Q5_K, Q6_K) (#32686) * opencl: add Q4_0 coopmat GEMM for Adreno 850 Assisted-by: Claude Opus 5.5 * opencl: add Q5_0 coopmat GEMM for Adreno 850 * opencl: add Q8_0 coopmat GEMM for Adreno 850 * opencl: add Q4_K coopmat GEMM for Adreno 850 * opencl: add Q5_K coopmat GEMM for Adreno 850 * openc... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-22/14-b12629.md"
-    },
-    {
-      "title": "b12628",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12628",
-      "date": "2026-11-22",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "vulkan : support non-contiguous src in SCALE (#32735) Assisted-By: Opus 5.5 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12628/llama-b12628-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pu... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-22/15-b12628.md"
-    },
-    {
-      "title": "b12627",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12627",
-      "date": "2026-11-22",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "server : fit non-causal batches in one ubatch (#32713) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12627/llama-b12627-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS In... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-22/16-b12627.md"
-    },
-    {
-      "title": "Show HN: Trichroma, a Platformer of Light",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://trichroma.namirsab.dev/",
-      "date": "2026-11-20",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi Hackernews! I just wanted to share a game I've made over a few weeks just as a little side project. Of course it was developed using Agents Engineering. The idea of the game though comes from around 10 years ago, from conversations with my brother: he is an artist and back them he was experimenting with chromatic paintings that looked differently depen... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-20/06-show-hn-trichroma-a-platformer-of-light.md"
-    },
-    {
-      "title": "Show HN: Drive around my village in 3D",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://cherwellvalleymotorclub.app",
-      "date": "2026-11-20",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "So this started out just over a week ago, could I drive around my village in my old car on the web, and its expanded into a massive map, with races, events, different cars and multiplayer. I'm a web/app guy, backend guy, and yes I build it with Claude. I know I shouldn't be astounded by what these Ai agents can do as of today, but here I am still amazed.... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-20/07-show-hn-drive-around-my-village-in-3d.md"
-    },
-    {
-      "title": "Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.26553v1",
-      "date": "2026-11-19",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Agents based on large language models (LLMs) can now delete files and send payments on behalf of their users. News media reports routinely describe failures of these agents (e.g., Replit's coding agent deleting a production database), but a report often only says what went wrong and rarely (in)validates the incident or finds its root cause. Incident catal... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-19/08-replication-of-agentic-security-events-audit-and-investigation-rogue-a.md"
     }
   ]
 }
