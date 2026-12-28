@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:29:58.252Z",
+  "updated_at": "2026-12-28T13:46:46.511Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "vaidas919/team-kit",
+      "source": "GitHub Trending",
+      "url": "https://github.com/vaidas919/team-kit",
+      "date": "2026-12-28",
+      "topic": "AI agents",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Run several headless AI agents as a small team in plain text files: roles, inbox, daily spending limit, merge gate (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-28/06-vaidas919-team-kit.md"
+    },
+    {
+      "title": "MBOLANG30/screenaudit-agent",
+      "source": "GitHub Trending",
+      "url": "https://github.com/MBOLANG30/screenaudit-agent",
+      "date": "2026-12-28",
+      "topic": "AI agents",
+      "type": "release_notes",
+      "read": false,
+      "summary": "ScreenAudit Agent — visual UI audit (layout, contrast/WCAG, overlap, clipping, touch targets) powered by NVIDIA Nemotron 3.5 Super VL on Nebius Token Factory. Nebius AI Builder Hackathon entry. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-28/07-mbolang30-screenaudit-agent.md"
+    },
+    {
+      "title": "Show HN: Rewind – iPhone app that turns your photos into films, stories and maps",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://apps.apple.com/us/app/rewind-film/id6828028461",
+      "date": "2026-12-28",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I have thousands of photos and videos in my camera roll, but finding the best footage to share takes too much time. So I built Rewind, an iPhone app that does this for me. It analyzes your camera roll and picks the best shots to produce recap stories, maps, and a film to the beat of a song. All photos are kept private and are analyzed directly on your iPh... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-28/08-show-hn-rewind-iphone-app-that-turns-your-photos-into-films-stories-an.md"
+    },
+    {
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://chord.xerus.ai",
+      "date": "2026-12-28",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-28/09-show-hn-multiplayer-ade-for-teams-alignment.md"
+    },
+    {
+      "title": "anuragdevcode/Safar",
+      "source": "GitHub Search API",
+      "url": "https://github.com/anuragdevcode/Safar",
+      "date": "2026-12-25",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Voice-first agentic travel planner built on Sarvam AI. Turns code-mixed Indian voice notes and uploaded tickets into structured itineraries, conflict-checked routes, and interactive trip cards—using Saaras v4, Sarvam 105B, Prism, Vision, and Bulbul v4 Flash. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-25/10-anuragdevcode-safar.md"
+    },
+    {
+      "title": "molotow11/domain-recon-mcp",
+      "source": "GitHub Search API",
+      "url": "https://github.com/molotow11/domain-recon-mcp",
+      "date": "2026-12-28",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Passive domain recon and email-auth MCP tools for AI agents (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-28/11-molotow11-domain-recon-mcp.md"
+    },
+    {
+      "title": "Show HN: Obscreen, self-hosted digital signage in a single rust binary",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/obscreen/obscreen",
+      "date": "2026-12-28",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hello HN, I'm the developper of Obscreen. It let you turn TVs and monitors into screens you manage from a browser. You can upload images, videos or web pages, make playlists and schedule them. Each screen run a native player but also can just open a web page. Much work during this month and a massive rewrite of the server in rust. Client application (aka... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-28/12-show-hn-obscreen-self-hosted-digital-signage-in-a-single-rust-binary.md"
+    },
+    {
+      "title": "Asjad-Raza-0/MemVault",
+      "source": "GitHub Search API",
+      "url": "https://github.com/Asjad-Raza-0/MemVault",
+      "date": "2026-12-19",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Local-first, zero-cost persistent shared memory (MCP) for AI coding agents. Runs locally with SQLite or on your own Cloudflare Workers account, with optional Telegram bot approvals. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-19/13-asjad-raza-0-memvault.md"
+    },
+    {
+      "title": "b13753",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13753",
+      "date": "2026-12-28",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "convert : use ReLU for DistilBERT classification (#35946) * convert : use ReLU for DistilBERT classification Record the activation for checkpoints with a pre-classifier and load it for rank pooling. Preserve explicit overrides and the fallback for older GGUF files. Assisted-by: OpenAI Codex * tests : drop the DistilBERT conversion test Assisted-by: OpenAI... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-28/14-b13753.md"
+    },
+    {
+      "title": "b13752",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13752",
+      "date": "2026-12-28",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "convert, quantize : force plamo2 ssm_out to BF16/F32 (#36123) The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN. Store ssm_out as BF16 when the output type is BF16 and as F32 otherwise, and do not quantize it in llama-quantize. Assisted... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-28/15-b13752.md"
+    },
+    {
+      "title": "b13751",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13751",
+      "date": "2026-12-28",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "jinja : support dotted attribute paths in filters (#36069) Assisted-by: Claude Opus 5.6 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-28/16-b13751.md"
+    },
+    {
+      "title": "b13749",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13749",
+      "date": "2026-12-28",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "jinja : fix capitalize and title across string parts (#36066) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/l... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-28/17-b13749.md"
+    },
     {
       "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "People are increasingly working with AI agents as part of extended, asynchronous workflows. In these settings, shared access to information does not guarantee a shared basis for action: goals, plans, and roles may persist while their current significance changes. We introduce coordination continuity, the extent to which collaborators sustain a workable ba... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-20/07-shared-understanding-in-human-ai-teams-coordination-continuity-in-evol.md"
-    },
-    {
-      "title": "Do Alice and Bob Dream of the Oracle? Wishful Cryptanalysis",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.27729v1",
-      "date": "2026-11-20",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "For two millennia, offense and defense have forged cryptographic security boundaries. Tools automated calculation and search, while humans drove discovery. Foundation models now mark a shift from automated computation to intelligent scientific discovery. Because cryptanalysis rests on exact mathematical definitions and immediately executable truth, it off... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-20/08-do-alice-and-bob-dream-of-the-oracle-wishful-cryptanalysis.md"
-    },
-    {
-      "title": "Hierarchical Agentic Mid-Band Agility for Reliable Low-Latency Space-Air-Ground Integrated V2X Networks",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.27659v1",
-      "date": "2026-11-20",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Upper-mid-band spectrum offers bandwidth opportunities for the integrated networks of ground vehicles, unmanned aerial vehicles (UAVs), and low Earth orbit (LEO) satellites to support 6G wide-area vehicle-to-everything (V2X) connectivity. However, V2X services' latency and reliability are sensitive to the mid-band selection due to frequency-dependent prop... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-20/09-hierarchical-agentic-mid-band-agility-for-reliable-low-latency-space-a.md"
-    },
-    {
-      "title": "Show HN: SecureVibe – Find and trace vulnerabilities for vibe coded apps",
-      "source": "Hacker News Show HN",
-      "url": "https://securevibe-dev.vercel.app/",
-      "date": "2026-11-23",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hello HN, just wanted to share my project that I've been working on the past months, where I noticed the issue that now we ship faster than setting up the requirements for the project. So I thought of building secureVibe to find vulnerabilities in your codebase. Now I have a MVP where it doesn't just scan the code and show random analysis I used Tree-sitt... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-23/10-show-hn-securevibe-find-and-trace-vulnerabilities-for-vibe-coded-apps.md"
-    },
-    {
-      "title": "Show HN: Penelope, BYOK meetings transcriber as webapp",
-      "source": "Hacker News Show HN",
-      "url": "https://www.penelope.ink/",
-      "date": "2026-11-23",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Tech stack: clai[0] as AI backend, wasmer.sh[1] as runtime, slivingdoc[2] as durable persistence (optional, storing in local indexdb works just as well) [0]: https://clai.chat [1]: https://www.wasmer.sh/ [2]: https://slivingdoc.dev (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-23/11-show-hn-penelope-byok-meetings-transcriber-as-webapp.md"
-    },
-    {
-      "title": "Show HN: Biohacking in Chess – can coffee make you a better player?",
-      "source": "Hacker News Show HN",
-      "url": "https://plantsresearch.pro/chess-lab",
-      "date": "2026-11-23",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "In short: For the past few years, I've been building a biohacking platform called Plants Research Pro (PRP), designed to help people discover research on bioactive materials and put that research to practical use. Recently, I added a new feature to PRP which is turning out to be my favorite so far: The Chess Lab. This is essentially a set of tools and pro... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-23/12-show-hn-biohacking-in-chess-can-coffee-make-you-a-better-player.md"
-    },
-    {
-      "title": "Faizee-Asad/BharatSkills",
-      "source": "GitHub Search API",
-      "url": "https://github.com/Faizee-Asad/BharatSkills",
-      "date": "2026-11-21",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "India-first AI agent skills — GST, UPI, WhatsApp Business, school fees, Hindi typing & Indian workflows. English · Hinglish · Hindi (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-21/13-faizee-asad-bharatskills.md"
-    },
-    {
-      "title": "b12651",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12651",
-      "date": "2026-11-23",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "webgpu : add ROLL support (#31887) * webgpu : add ROLL support * tests : keep ROLL cases portable across backends **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12651/llama-b12651-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](ht... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-23/14-b12651.md"
-    },
-    {
-      "title": "b12650",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12650",
-      "date": "2026-11-23",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "chat : improve inkling parser/grammar (#32833) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12650/llama-b12650-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel (x64... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-23/15-b12650.md"
-    },
-    {
-      "title": "b12649",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12649",
-      "date": "2026-11-23",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "opencl: add xielu (#32791) Assisted-by: Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12649/llama-b12649-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel (x64)... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-23/16-b12649.md"
-    },
-    {
-      "title": "b12648",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12648",
-      "date": "2026-11-23",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "opencl: add q4_k coop-k c8 GEMM for spec verify (#32716) * opencl: add q4_k coop-k c8 GEMM for spec verify Co-authored-by: Hongqiang Wang Assisted-by: Codex * opencl: enable q4_k c8 GEMM for n >= 2 for X2 --------- Co-authored-by: Hongqiang Wang **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/l... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-23/17-b12648.md"
-    },
-    {
-      "title": "Krishnacore/memdusa",
-      "source": "GitHub Trending",
-      "url": "https://github.com/Krishnacore/memdusa",
-      "date": "2026-11-22",
-      "topic": "AI agents",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Memory & Durability for AI Agents: universal memory and durable execution for agents and harnesses (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-22/06-krishnacore-memdusa.md"
-    },
-    {
-      "title": "Skip to main content",
-      "source": "Anthropic News",
-      "url": "https://www.anthropic.com/news#main-content",
-      "date": "2026-11-22",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Skip to main content (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-22/07-skip-to-main-content.md"
     }
   ]
 }
