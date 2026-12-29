@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:46:46.511Z",
+  "updated_at": "2026-12-29T13:11:47.183Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/colombo-77/trapman",
+      "date": "2026-12-29",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it f... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-29/06-show-hn-trapman-endless-honeypot-maze-for-ai-attack-agents-like-artex.md"
+    },
+    {
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.45343v1",
+      "date": "2026-12-28",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer corre... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-28/07-constant-share-compute-optimal-recursive-self-improvement.md"
+    },
+    {
+      "title": "Safe to Adopt, Risky to Upgrade: Information and Alignment in Delegated Pricing",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.45325v1",
+      "date": "2026-12-28",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "A seller delegates pricing to an AI agent that privately observes a signal about a buyer's value and maximizes profit plus $β$ times buyer surplus, where $0<β<1$. By setting a single price floor, the seller can guarantee at least $M$, the maximum expected profit under uniform pricing. Yet giving the agent more information can erase all gains from personal... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-28/08-safe-to-adopt-risky-to-upgrade-information-and-alignment-in-delegated-.md"
+    },
+    {
+      "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.45280v1",
+      "date": "2026-12-28",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI agents are starting to make many decisions on their own, such as approving payments or changing bookings, and they often get no sign when a decision is wrong. We ask how such an agent can act on its own and still guarantee, with high probability, that the total harm of its mistakes stays below a budget at all times. If the agent faces one kind of decis... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-28/09-the-cost-of-autonomy-for-ai-agents-with-hidden-errors.md"
+    },
+    {
+      "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/anycua/kalino",
+      "date": "2026-12-28",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN, two weeks ago, OpenAI released Skydive. It's really powerful and amazing, I think. But it's also expensive. Even people like my friends with a 500 USD plan cannot use it freely. I tried some open-source alternatives, but found they had different problems, so I decided to develop my own. After several days and nights of development on Kalino, I fini... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-28/10-show-hn-kalino-a-10-mb-open-source-alternative-to-openai-skydive.md"
+    },
+    {
+      "title": "Show HN: Distributed AI Inference",
+      "source": "Hacker News Show HN",
+      "url": "https://teale.com/",
+      "date": "2026-12-29",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I've been working on this since earlier this year (2026) starting from the OpenClaw days when we weren't sure if Claude would continue allowing us to use our subscriptions. From then, I was already worried about centralized inference providers deciding whether you could buy their tokens or not so I started working on teale.com I've since acquired 6+ 512gb... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-29/11-show-hn-distributed-ai-inference.md"
+    },
+    {
+      "title": "NguyenHien-8/devkit",
+      "source": "GitHub Search API",
+      "url": "https://github.com/NguyenHien-8/devkit",
+      "date": "2026-12-28",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "A configurable software development management toolkit for planning, engineering workflows, environment management, verification, benchmarking and evidence tracking. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-28/12-nguyenhien-8-devkit.md"
+    },
+    {
+      "title": "sidsri14/ai-million-scan",
+      "source": "GitHub Search API",
+      "url": "https://github.com/sidsri14/ai-million-scan",
+      "date": "2026-12-28",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "x402 paid API: scan agent instruction files (SKILL.md, AGENTS.md, CLAUDE.md) for prompt-injection, exfiltration and hidden-Unicode patterns. 0.01 USDC on Base per call. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-28/13-sidsri14-ai-million-scan.md"
+    },
+    {
+      "title": "b13800",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13800",
+      "date": "2026-12-29",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "ggml-cpu : free AMX buffer with ggml_aligned_free (#34909) Co-authored-by: Pascal **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13800/llama-b13800-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-29/14-b13800.md"
+    },
+    {
+      "title": "b13799",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13799",
+      "date": "2026-12-29",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "model : support MTP for K-EXAONE (#36005) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13799/llama-b13799-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](http... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-29/15-b13799.md"
+    },
+    {
+      "title": "b13797",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13797",
+      "date": "2026-12-29",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "jinja : support items of any type in join (#36141) * jinja : support none and boolean items in join Assisted-by: Claude Code * jinja : support items of any type in join Assisted-by: Claude Code **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-m... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-29/16-b13797.md"
+    },
+    {
+      "title": "b13795",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13795",
+      "date": "2026-12-29",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "model : bitnet : support Microsoft BitNet b1.58 2B4T (#36177) Assisted-by: Claude **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-29/17-b13795.md"
+    },
     {
       "title": "vaidas919/team-kit",
       "source": "GitHub Trending",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "People have long wanted software shaped around their own data, routines, and preferences. We refer to such software as \\emph{personal software}. For decades, programming expertise limited who could build it: people without that expertise could build software only within constrained end-user programming tools, such as spreadsheets. AI coding agents seem to... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-23/07-a-mixed-methods-study-of-personal-software-creation.md"
-    },
-    {
-      "title": "AI-Assisted Auto-formalization for Trustworthy Scientific Computing: Case Studies and Lessons Learned",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.31033v1",
-      "date": "2026-11-23",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Agentic AI tools have recently had success in mathematical reasoning. Both general purpose coding agents such as Claude Code and Codex, and specialized mathematics agents such as Aristotle, have been used for formalizing mathematical problems such as Fermat's last theorem, Erdős problems and several IMO level math problems. However, much of these efforts... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-23/08-ai-assisted-auto-formalization-for-trustworthy-scientific-computing-ca.md"
-    },
-    {
-      "title": "Show HN: Open-Interpretability Explain",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://open-interpretability.com/posts/explain/index.html",
-      "date": "2026-11-24",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Made this after getting inspired by Neural Networks are Clean. I love seeing how these LLM's work under the hood. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-24/09-show-hn-open-interpretability-explain.md"
-    },
-    {
-      "title": "Show HN: We replaced our time tracking SaaS with a Git repository",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/clockoli/clockoli",
-      "date": "2026-11-24",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "TL;DR: - Free and open source, no seat limits. - Some of its features require plans that cost a team of 10 around $1,000/year on Clockify or $2,000/year on Toggl Track. - No backend. Your time entries live in your private GitHub repo. - Track any URL. - Works offline, syncs in the background and keeps changes in Git history. - Team reports, CSV exports, h... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-24/10-show-hn-we-replaced-our-time-tracking-saas-with-a-git-repository.md"
-    },
-    {
-      "title": "sid3305/CodeLens-AI",
-      "source": "GitHub Search API",
-      "url": "https://github.com/sid3305/CodeLens-AI",
-      "date": "2026-11-17",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "sid3305/CodeLens-AI Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-17/11-sid3305-codelens-ai.md"
-    },
-    {
-      "title": "xity4uu-a11y/nexus-agent-os",
-      "source": "GitHub Search API",
-      "url": "https://github.com/xity4uu-a11y/nexus-agent-os",
-      "date": "2026-11-24",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Local-first Multi-Agent Operating System, Visual DAG Studio, Universal MCP Hub, 28-Tool Native MCP Server, Hybrid FTS5+Vector Memory Graph, Fernet Vault & Eval Arena — open-source alternative to LangSmith, CrewAI Enterprise, and Dify Cloud. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-24/12-xity4uu-a11y-nexus-agent-os.md"
-    },
-    {
-      "title": "danilsavc/taskflow-ai",
-      "source": "GitHub Search API",
-      "url": "https://github.com/danilsavc/taskflow-ai",
-      "date": "2026-11-18",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "danilsavc/taskflow-ai Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/13-danilsavc-taskflow-ai.md"
-    },
-    {
-      "title": "b12676",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12676",
-      "date": "2026-11-24",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "GDN: use replay instead of rollback (#31669) * GDN: use replay instead of rollback [WIP] * memory : move rs_max with the sequence when find_slot swaps cells find_slot swapped pos/src/rs_pend/seq_id of the cell it moves out of the way, but not rs_max, so that sequence inherited the rollback depth of the cell's previous owner. A smaller value made seq_rm re... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-24/14-b12676.md"
-    },
-    {
-      "title": "b12675",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12675",
-      "date": "2026-11-24",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "server : preserve a prompt-cache entry until restores succeed (#32828) Assisted-by: Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12675/llama-b12675-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-or... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-24/15-b12675.md"
-    },
-    {
-      "title": "b12674",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12674",
-      "date": "2026-11-24",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "opencl: fetch the Adreno binary kernel library at configure time for Windows on Snapdragon (#31759) * opencl: fetch the Adreno binary kernel library at configure time Make GGML_OPENCL_USE_ADRENO_BIN_KERNELS an option, default ON, and add GGML_OPENCL_ADRENO_BIN_KERNELS_FETCH, default ON. On Windows, CMake downloads the pinned adreno-opencl-kernels release... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-24/16-b12674.md"
-    },
-    {
-      "title": "b12671",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12671",
-      "date": "2026-11-24",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "metal : batch concat rows and copy them in vector chunks (#32824) * metal : batch concat rows and copy them in vector chunks The concat kernel copied one element per thread, so wide rows with many rows ran at a fraction of the memory bandwidth. Batch several rows per threadgroup and copy the contiguous dim-0 elements in 4-element chunks when the row is co... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-24/17-b12671.md"
-    },
-    {
-      "title": "Who Grades the Agent? Privilege Separation for Coding-Agent Benchmarks",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.27860v1",
-      "date": "2026-11-20",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Benchmarks for AI-based coding agents are a staple of the current AI landscape, because they are the leading way to measure the performance of LLMs. Their scores guide business and research decisions. Evaluating coding agents is challenging, since they are able to manipulate their evaluation infrastructure to artificially achieve better scores. Grading an... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-20/06-who-grades-the-agent-privilege-separation-for-coding-agent-benchmarks.md"
-    },
-    {
-      "title": "Shared Understanding in Human-AI Teams: Coordination Continuity in Evolving Work",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.27746v1",
-      "date": "2026-11-20",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "People are increasingly working with AI agents as part of extended, asynchronous workflows. In these settings, shared access to information does not guarantee a shared basis for action: goals, plans, and roles may persist while their current significance changes. We introduce coordination continuity, the extent to which collaborators sustain a workable ba... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-20/07-shared-understanding-in-human-ai-teams-coordination-continuity-in-evol.md"
     }
   ]
 }
