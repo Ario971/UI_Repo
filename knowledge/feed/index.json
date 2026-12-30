@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:11:47.183Z",
+  "updated_at": "2026-12-30T12:24:42.063Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.46877v1",
+      "date": "2026-12-29",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Embodied AI agents must decide when and how to touch people. An explicit request for touch expresses a person's preference but does not make every form of touch appropriate. We investigated whether large language models (LLMs) adjust their social touch judgments in response to such requests in the same way humans do. We compared judgments from 400 Japanes... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-29/06-aligned-by-default-divergent-on-request-human-llm-judgments-of-social-.md"
+    },
+    {
+      "title": "Discovering explicit mechanics formulations with agentic AI",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.46805v1",
+      "date": "2026-12-29",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-29/07-discovering-explicit-mechanics-formulations-with-agentic-ai.md"
+    },
+    {
+      "title": "DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.46573v1",
+      "date": "2026-12-29",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Drug development objectives define which scientific questions must be answered and what evidence can support the next research action. We introduce DrugArc, an oncology-led benchmark of 191 research tasks spanning seven areas of therapeutic discovery and development. Tasks require evidence acquisition, quantitative analysis, biological or clinical interpr... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-29/08-drugarc-evaluating-ai-agents-from-scientific-investigation-to-drug-dev.md"
+    },
+    {
+      "title": "Skip to main content",
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/news#main-content",
+      "date": "2026-12-30",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Skip to main content (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-30/09-skip-to-main-content.md"
+    },
+    {
+      "title": "Show HN: Free practice tool with visual song maps and an instrument mixer",
+      "source": "Hacker News Show HN",
+      "url": "https://song-map.com/",
+      "date": "2026-12-30",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hey HN! I'm a musician and developer. I built SongMap because my band kept forgetting the structure of both new and old songs during rehearsals :D It's a free tool that lets you: - Visually map song structures (intro, verse, chorus, etc) - Upload recordings and control individual instrument volumes using AI stem separation - Loop tricky sections with a sy... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-30/10-show-hn-free-practice-tool-with-visual-song-maps-and-an-instrument-mix.md"
+    },
+    {
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "source": "Hacker News Show HN",
+      "url": "https://kantiai.com/",
+      "date": "2026-12-29",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the we... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-29/11-show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-model.md"
+    },
+    {
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/Kaiyao-Ge/vg-api",
+      "date": "2026-12-30",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-30/12-show-hn-vg-a-heterogeneous-parallel-language-for-cpus-and-gpus.md"
+    },
+    {
+      "title": "mohammedsamisami/MergeXcybe",
+      "source": "GitHub Search API",
+      "url": "https://github.com/mohammedsamisami/MergeXcybe",
+      "date": "2026-12-30",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "MergeXcybe is an open-source cybersecurity toolkit installer designed to simplify the deployment and management of security tools for penetration testing, digital forensics, reverse engineering, and security research on Linux systems. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-30/13-mohammedsamisami-mergexcybe.md"
+    },
+    {
+      "title": "b13812",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13812",
+      "date": "2026-12-30",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "openvino: fixes, perf improvements, speculative decoding fixes, CPU offload, NPU vision input (#36281) * ggml-openvino : skip the compile lock on NPU cache hits With GGML_OPENVINO_RELEASE_WEIGHTS enabled, ov_graph_compute_static() used to take the shared compilation mutex after every inference to release the host weights. Even a cached decode that had alr... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-30/14-b13812.md"
+    },
+    {
+      "title": "b13815",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815",
+      "date": "2026-12-30",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "vulkan : use 2 rows for multi-column K-quant MMVQ on Intel Xe2 Mesa (#35836) * vulkan : use 2 rows for multi-column K-quant MMVQ on Intel Xe2 Mesa Assisted-by: Gemini * vulkan : use 2 rows for Q6_K MMVQ on Xe2 Mesa only from 4 columns Assisted-by: Claude Opus 5.6 --------- Co-authored-by: errikozz Co-authored-by: Ruben Ortlam **Website:** - **Attestations... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-30/15-b13815.md"
+    },
+    {
+      "title": "b13813",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13813",
+      "date": "2026-12-30",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "dflash : slice output rows in draft graphs to fix reserve buffer bloat (#33537) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://git... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-30/16-b13813.md"
+    },
+    {
+      "title": "b13810",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
+      "date": "2026-12-29",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "mtmd : use direct depthwise conv in mobilenetv5 (#36115) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13810/llama-b13810-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XC... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-29/17-b13810.md"
+    },
     {
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Hi HN - This is James and Kemal. In past lives we led Firebase and Tensorflow/JAX respectively. HN has been a particularly big part of my (James’) career and the trajectory I’ve taken would be meaningfully different without it. Thank you! Our team shipped a benchmark: KradleBench. We test AI in Minecraft Worlds. 1. The worlds are multi-agent. Humans and o... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-23/07-show-hn-kradlebench-multi-agent-ai-evals-in-minecraft.md"
-    },
-    {
-      "title": "Show HN: Sightline – Windows CLI for AI agents to capture UI and map DPI coords",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/sao-coding/sightline",
-      "date": "2026-11-25",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Show HN: Sightline – Windows CLI for AI agents to capture UI and map DPI coords (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-25/08-show-hn-sightline-windows-cli-for-ai-agents-to-capture-ui-and-map-dpi-.md"
-    },
-    {
-      "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.33093v1",
-      "date": "2026-11-24",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong. AIChipBench asks what LLM coding agents need to build such hardware correctly. Agents implement quantized Qwen3.5, Gemma 3... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-24/09-aichipbench-benchmarking-llm-agents-for-automated-ai-accelerator-desig.md"
-    },
-    {
-      "title": "Show HN: Free tool to collect invoices and spot forgotten subscriptions",
-      "source": "Hacker News Show HN",
-      "url": "https://spendgap.ai/",
-      "date": "2026-11-25",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "At my previous company, I spent hours every month going through our bank statements and looking for the invoice behind each charge. There are many invoice collectors, with varying accuracy, but AI makes this much better now. I also noticed that while checking the statements, I was subconsciously reviewing the tools we pay for. So I built a free tool that... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-25/10-show-hn-free-tool-to-collect-invoices-and-spot-forgotten-subscriptions.md"
-    },
-    {
-      "title": "Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage",
-      "source": "Hacker News Show HN",
-      "url": "https://masondata.ai/",
-      "date": "2026-11-24",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN! TLDR: we’ve built an open-source drop-in replacement for a postgres read-replica, powered by duckdb’s columnar compute engine. It’s very fast. And it looks like postgres. So, this started out as: let’s just connect Clickhouse to our postgres dbs and throw our analytics queries at it instead. That will speed everything up. But we quickly found that... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-24/11-show-hn-mason-a-lightweight-postgres-read-replica-built-on-columnar-st.md"
-    },
-    {
-      "title": "LiveSFO/fleet-source",
-      "source": "GitHub Search API",
-      "url": "https://github.com/LiveSFO/fleet-source",
-      "date": "2026-11-21",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Corresponding source (GPL) of the detailed aircraft models LiveSFO.com serves (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-21/12-livesfo-fleet-source.md"
-    },
-    {
-      "title": "Kynarain/SniRoute",
-      "source": "GitHub Search API",
-      "url": "https://github.com/Kynarain/SniRoute",
-      "date": "2026-11-22",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Kynarain/SniRoute Stars: 0 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-22/13-kynarain-sniroute.md"
-    },
-    {
-      "title": "thinkingmachines/TML-d24-varloop-research Image-Text-to-Text • 26B • Updated about 20 hours ago • 3.4k • 122",
-      "source": "Hugging Face Trending Models",
-      "url": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research",
-      "date": "2026-11-25",
-      "topic": "Local LLMs",
-      "type": "paper",
-      "read": false,
-      "summary": "thinkingmachines/TML-d24-varloop-research Image-Text-to-Text • 26B • Updated about 20 hours ago • 3.4k • 122 (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-25/14-thinkingmachines-tml-d24-varloop-research-image-text-to-text-26b-updat.md"
-    },
-    {
-      "title": "b12726",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12726",
-      "date": "2026-11-25",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "sycl: F8 e4m3 initial support SET_ROWS, CPY, ADD, MUL_MAT, MUL_MAT_ID (#31871) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12726/llama-b12726-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-25/15-b12726.md"
-    },
-    {
-      "title": "b12723",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12723",
-      "date": "2026-11-25",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "model : inkling2 graph with fewer ops in mix() and control() (#32948) Assisted-by: Claude Opus 5.5 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12723/llama-b12723-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.co... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-25/16-b12723.md"
-    },
-    {
-      "title": "b12722",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12722",
-      "date": "2026-11-25",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "opencl: add clc coopmat moe kernel for q4_0/q4_1/q4_k/q5_0/q5_1/q5_k/q6_k/mxfp4 (#32971) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12722/llama-b12722-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-25/17-b12722.md"
-    },
-    {
-      "title": "Agentic AI for Intent Management and Control in Autonomous Communication Networks",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.31223v1",
-      "date": "2026-11-23",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Artificial intelligence (AI)-driven automation will help future mobile networks translate high-level network intents into concrete network optimization or control actions. However, existing approaches often focus on intent management and orchestration, leaving the adaptation of underlying network optimization and control functions largely unaddressed. Thi... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-23/06-agentic-ai-for-intent-management-and-control-in-autonomous-communicati.md"
-    },
-    {
-      "title": "A Mixed-Methods Study of Personal Software Creation",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.31217v1",
-      "date": "2026-11-23",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "People have long wanted software shaped around their own data, routines, and preferences. We refer to such software as \\emph{personal software}. For decades, programming expertise limited who could build it: people without that expertise could build software only within constrained end-user programming tools, such as spreadsheets. AI coding agents seem to... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-23/07-a-mixed-methods-study-of-personal-software-creation.md"
     }
   ]
 }

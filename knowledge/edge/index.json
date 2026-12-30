@@ -1,10 +1,217 @@
 {
-  "last_checked_at": "2026-12-29T13:12:22.596Z",
+  "last_checked_at": "2026-12-30T12:25:09.716Z",
   "settings": {
     "max_cards": 3,
     "score_threshold": 65
   },
   "candidates": [
+    {
+      "id": "matrix7095/owlgate",
+      "name": "matrix7095/owlgate",
+      "url": "https://github.com/matrix7095/owlgate",
+      "date": "2026-12-30",
+      "source": "awesome-llm-agents",
+      "category": "awesome_lists",
+      "kind": "claude_skill",
+      "compatibility": 92,
+      "momentum": 63,
+      "risk": 24,
+      "integration_effort": 32,
+      "expected_gain": 87,
+      "composite": 79,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "Show HN: Agent Instincts – judgment reflexes for AI coding agents",
+          "date": "2026-12-12",
+          "topic": "AI agents",
+          "similarity": 0.388,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-12/07-show-hn-agent-instincts-judgment-reflexes-for-ai-coding-agents.md"
+        },
+        {
+          "title": "Show HN: Agent Threads",
+          "date": "2026-12-16",
+          "topic": "AI agents",
+          "similarity": 0.311,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-16/06-show-hn-agent-threads.md"
+        },
+        {
+          "title": "Show HN: Flowmaps – the logic layer for agents and developers",
+          "date": "2026-11-27",
+          "topic": "AI agents",
+          "similarity": 0.306,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-27/07-show-hn-flowmaps-the-logic-layer-for-agents-and-developers.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-30)",
+        "MIT license",
+        "17 GitHub stars",
+        "GitHub Actions/CI detected"
+      ],
+      "cons": [
+        "No obvious v1 warning, still review upstream code before use"
+      ],
+      "readme_quality": 100,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 1,
+      "dependency_files": [
+        {
+          "name": "package.json",
+          "summary": "deps @changesets/cli, @changesets/parse, @stryker-mutator/core, @stryker-mutator/vitest-runner, @types/node, ajv, esbuild, fast-check; scripts contracts:generate, contracts:check, i18n:compile, i18n:check, typecheck, build, build:shipped, test"
+        }
+      ],
+      "install_commands": [
+        "npm install -g owlgate",
+        "npm install -g https://github.com/matrix7095/owlgate/archive/refs/tags/v6.0.17.tar.gz"
+      ],
+      "risk_flags": [],
+      "why_it_matters": "You saved an article on 2026-12-12 about AI agents; this candidate overlaps with \"Show HN: Agent Instincts – judgment reflexes for AI coding agents\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-30/01-matrix7095-owlgate.md"
+    },
+    {
+      "id": "fozikio/cortex-engine",
+      "name": "Fozikio/cortex-engine",
+      "url": "https://github.com/Fozikio/cortex-engine",
+      "date": "2026-12-30",
+      "source": "GitHub Trending",
+      "category": "github_discovery",
+      "kind": "mcp_server",
+      "compatibility": 84,
+      "momentum": 78,
+      "risk": 40,
+      "integration_effort": 60,
+      "expected_gain": 87,
+      "composite": 74,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "molotow11/domain-recon-mcp",
+          "date": "2026-12-28",
+          "topic": "AI dev tools",
+          "similarity": 0.269,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-28/11-molotow11-domain-recon-mcp.md"
+        },
+        {
+          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+          "date": "2026-12-22",
+          "topic": "AI agents",
+          "similarity": 0.248,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-22/06-show-hn-i-built-an-rpg-where-ai-coding-agents-fight-each-other-over-mc.md"
+        },
+        {
+          "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+          "date": "2026-12-17",
+          "topic": "AI agents",
+          "similarity": 0.245,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-17/09-pluribusbench-can-ai-agents-competently-represent-your-interests-in-mu.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-30)",
+        "MIT license",
+        "52 GitHub stars",
+        "GitHub Actions/CI detected"
+      ],
+      "cons": [
+        "Integration may take more than a quick install",
+        "README mentions credentials or API tokens",
+        "README mentions telemetry/analytics"
+      ],
+      "readme_quality": 85,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 3,
+      "dependency_files": [
+        {
+          "name": "package.json",
+          "summary": "deps @fozikio/reflex, @modelcontextprotocol/sdk, better-sqlite3, yaml, @google-cloud/aiplatform, @google-cloud/firestore, @google-cloud/vertexai, @types/better-sqlite3; scripts build, dev, serve, test, test:watch, ci:local, docs:tools, verify:package"
+        }
+      ],
+      "install_commands": [
+        "npm install @fozikio/cortex-engine",
+        "npx fozikio init my-agent",
+        "npx fozikio serve   # starts MCP server",
+        "npx fozikio agent add researcher --description \"Research agent\"",
+        "npx fozikio agent add trader --description \"Trading signals\"",
+        "npx fozikio agent generate-mcp   # writes .mcp.json with scoped servers"
+      ],
+      "risk_flags": [
+        "README mentions credentials or API tokens",
+        "README mentions telemetry/analytics"
+      ],
+      "why_it_matters": "You saved an article on 2026-12-28 about AI dev tools; this candidate overlaps with \"molotow11/domain-recon-mcp\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-30/02-fozikio-cortex-engine.md"
+    },
+    {
+      "id": "gamegroupx/project-supervision",
+      "name": "gamegroupx/Project-Supervision",
+      "url": "https://github.com/gamegroupx/Project-Supervision",
+      "date": "2026-12-30",
+      "source": "GitHub Search API",
+      "category": "github_discovery",
+      "kind": "mcp_server",
+      "compatibility": 80,
+      "momentum": 45,
+      "risk": 24,
+      "integration_effort": 48,
+      "expected_gain": 87,
+      "composite": 71,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "aswin-kevin/orchestrix",
+          "date": "2026-11-18",
+          "topic": "AI dev tools",
+          "similarity": 0.304,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/13-aswin-kevin-orchestrix.md"
+        },
+        {
+          "title": "Show HN: Agent Threads",
+          "date": "2026-12-16",
+          "topic": "AI agents",
+          "similarity": 0.292,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-16/06-show-hn-agent-threads.md"
+        },
+        {
+          "title": "dgtlchika/trace-leftover",
+          "date": "2026-12-15",
+          "topic": "AI dev tools",
+          "similarity": 0.287,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-15/10-dgtlchika-trace-leftover.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2026-12-30)",
+        "MIT license",
+        "GitHub Actions/CI detected",
+        "README mentions tests or validation"
+      ],
+      "cons": [
+        "No obvious v1 warning, still review upstream code before use"
+      ],
+      "readme_quality": 100,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 3,
+      "dependency_files": [
+        {
+          "name": "pyproject.toml",
+          "summary": "python project; deps requires, build-backend, name, version, description, requires-python, dependencies, supervision"
+        }
+      ],
+      "install_commands": [
+        "git clone <本仓库> && cd Project-Supervision   # 或下载 Release 源码包",
+        "pip install -e .                                # 安装 supervision 命令（也可 pipx install . / python -m supervision）",
+        "pip install -e . pytest",
+        "pip install -e .",
+        "pip install"
+      ],
+      "risk_flags": [],
+      "why_it_matters": "You saved an article on 2026-11-18 about AI dev tools; this candidate overlaps with \"aswin-kevin/orchestrix\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-12-30/03-gamegroupx-project-supervision.md"
+    },
     {
       "id": "fournarin/claymation",
       "name": "fournarin/claymation",
@@ -19236,207 +19443,6 @@
       ],
       "why_it_matters": "You saved an article on 2026-08-28 about Local LLMs; this candidate overlaps with \"how to setup llama.cpp and blender to make lovely 3d stuff together\" and may turn that reading into a practical workflow improvement.",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-21/03-kotsur69-luna-core-hud.md"
-    },
-    {
-      "id": "opencoven/coven",
-      "name": "OpenCoven/coven",
-      "url": "https://github.com/OpenCoven/coven",
-      "date": "2026-09-20",
-      "source": "GitHub Trending",
-      "category": "github_discovery",
-      "kind": "agent_framework",
-      "compatibility": 89,
-      "momentum": 83,
-      "risk": 24,
-      "integration_effort": 52,
-      "expected_gain": 77,
-      "composite": 78,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Prime Agent: A Self-Improving RLM Harness",
-          "date": "2026-08-24",
-          "topic": "AI agents",
-          "similarity": 0.302,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-24/08-prime-agent-a-self-improving-rlm-harness.md"
-        },
-        {
-          "title": "pradverma94/ai-support-agent",
-          "date": "2026-09-13",
-          "topic": "AI dev tools",
-          "similarity": 0.299,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-09-13/12-pradverma94-ai-support-agent.md"
-        },
-        {
-          "title": "Show HN: Active Source of Truth for Your Coding Agents",
-          "date": "2026-08-23",
-          "topic": "AI agents",
-          "similarity": 0.28,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-23/07-show-hn-active-source-of-truth-for-your-coding-agents.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-20)",
-        "MIT license",
-        "49 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "No obvious v1 warning, still review upstream code before use"
-      ],
-      "readme_quality": 85,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 3,
-      "dependency_files": [
-        {
-          "name": "Cargo.toml",
-          "summary": "Rust project metadata detected"
-        }
-      ],
-      "install_commands": [
-        "npm install -g @opencoven/cli",
-        "cargo build -p coven-cli --locked",
-        "npm install -g @opencoven/coven-memory-dashboard"
-      ],
-      "risk_flags": [],
-      "why_it_matters": "You saved an article on 2026-08-24 about AI agents; this candidate overlaps with \"Prime Agent: A Self-Improving RLM Harness\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-20/01-opencoven-coven.md"
-    },
-    {
-      "id": "cloudgeni-ai/opengeni",
-      "name": "Cloudgeni-ai/opengeni",
-      "url": "https://github.com/Cloudgeni-ai/opengeni",
-      "date": "2026-09-20",
-      "source": "GitHub Trending",
-      "category": "github_discovery",
-      "kind": "agent_framework",
-      "compatibility": 72,
-      "momentum": 88,
-      "risk": 32,
-      "integration_effort": 36,
-      "expected_gain": 77,
-      "composite": 75,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Show HN: Self-hosted company OS, Claude Code and Codex agents in departments",
-          "date": "2026-09-09",
-          "topic": "AI agents",
-          "similarity": 0.281,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-09-09/06-show-hn-self-hosted-company-os-claude-code-and-codex-agents-in-departm.md"
-        },
-        {
-          "title": "Show HN: Maritime, a platform for running AI agents for $1 a month",
-          "date": "2026-08-18",
-          "topic": "AI agents",
-          "similarity": 0.273,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-18/08-show-hn-maritime-a-platform-for-running-ai-agents-for-1-a-month.md"
-        },
-        {
-          "title": "Show HN: Itsuki – open-source memory engine for AI agents (API and MCP)",
-          "date": "2026-08-29",
-          "topic": "AI agents",
-          "similarity": 0.267,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-29/06-show-hn-itsuki-open-source-memory-engine-for-ai-agents-api-and-mcp.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-20)",
-        "Apache-2.0 license",
-        "161 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "README mentions credentials or API tokens"
-      ],
-      "readme_quality": 100,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 1,
-      "dependency_files": [
-        {
-          "name": "package.json",
-          "summary": "package metadata could not be parsed"
-        }
-      ],
-      "install_commands": [
-        "git clone https://github.com/Cloudgeni-ai/opengeni.git"
-      ],
-      "risk_flags": [
-        "README mentions credentials or API tokens"
-      ],
-      "why_it_matters": "You saved an article on 2026-09-09 about AI agents; this candidate overlaps with \"Show HN: Self-hosted company OS, Claude Code and Codex agents in departments\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-20/02-cloudgeni-ai-opengeni.md"
-    },
-    {
-      "id": "thesamehosuh/xratu",
-      "name": "thesamehosuh/xratu",
-      "url": "https://github.com/thesamehosuh/xratu",
-      "date": "2026-09-20",
-      "source": "GitHub Trending",
-      "category": "github_discovery",
-      "kind": "local_model_tool",
-      "compatibility": 84,
-      "momentum": 58,
-      "risk": 32,
-      "integration_effort": 36,
-      "expected_gain": 77,
-      "composite": 72,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Show HN: Mnemosyne Local hierarchical memory engine for AI agents (MCP Native)",
-          "date": "2026-08-23",
-          "topic": "AI agents",
-          "similarity": 0.287,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-23/06-show-hn-mnemosyne-local-hierarchical-memory-engine-for-ai-agents-mcp-n.md"
-        },
-        {
-          "title": "Show HN: Ax-check.com – Can agents use your product?",
-          "date": "2026-09-17",
-          "topic": "AI agents",
-          "similarity": 0.267,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-09-17/09-show-hn-ax-check-com-can-agents-use-your-product.md"
-        },
-        {
-          "title": "Show HN: Open tool for testing your AI Agents (No LLM)",
-          "date": "2026-08-28",
-          "topic": "AI agents",
-          "similarity": 0.256,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-28/06-show-hn-open-tool-for-testing-your-ai-agents-no-llm.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-20)",
-        "Apache-2.0 license",
-        "4 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "README mentions credentials or API tokens"
-      ],
-      "readme_quality": 85,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 2,
-      "dependency_files": [
-        {
-          "name": "package.json",
-          "summary": "deps @modelcontextprotocol/sdk, cross-spawn, lucide-react, markdown-it, pdfjs-dist, shiki, ws, @playwright/test; scripts vscode:prepublish, compile, watch, watch:webview, build:webview, test:webview, test:e2e, test:sanitizer"
-        }
-      ],
-      "install_commands": [
-        "npm ci",
-        "npm run compile        # host bundle (esbuild) + webview (vite)",
-        "npm run test:webview",
-        "npm run deploy:staging"
-      ],
-      "risk_flags": [
-        "README mentions credentials or API tokens"
-      ],
-      "why_it_matters": "You saved an article on 2026-08-23 about AI agents; this candidate overlaps with \"Show HN: Mnemosyne Local hierarchical memory engine for AI agents (MCP Native)\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-20/03-thesamehosuh-xratu.md"
     }
   ]
 }
