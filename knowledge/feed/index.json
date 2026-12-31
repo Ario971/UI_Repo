@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:24:42.063Z",
+  "updated_at": "2026-12-31T12:47:26.245Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.49133v1",
+      "date": "2026-12-30",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This moti... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-30/06-do-we-need-agents-at-test-time-rethinking-agentic-vision-and-language-.md"
+    },
+    {
+      "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.49047v1",
+      "date": "2026-12-30",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rul... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-30/07-return-to-the-rules-black-box-llms-synthesizing-self-evolving-white-bo.md"
+    },
+    {
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.49042v1",
+      "date": "2026-12-30",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agen... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-30/08-asking-or-confirming-how-people-and-simulated-users-answer-ai-agents-c.md"
+    },
+    {
+      "title": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.48927v1",
+      "date": "2026-12-30",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply it to two games with different mechanics: a combat adventure and a trading g... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-30/09-ai-agents-replacing-human-players-application-in-game-balancing.md"
+    },
+    {
+      "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
+      "source": "Hacker News Show HN",
+      "url": "https://www.adashape.com",
+      "date": "2026-12-31",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hi HN, I've released version 0.4.0 of my 3D modeler which I discussed last time in https://news.ycombinator.com/item?id=47638498 . There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for x64). If you'd skip the homepage the download can be found here: https://github.com/AdaShape/ada... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-31/10-show-hn-adashape-0-4-a-3d-modeler-that-tries-to-be-uncomplicated.md"
+    },
+    {
+      "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
+      "source": "Hacker News Show HN",
+      "url": "https://news.ycombinator.com/item?id=51121498",
+      "date": "2026-12-30",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hi everyone, For 9+ years, I've been developing and maintaining HACK. It's the most feature-rich iOS, macOS and Android app for Hacker News. Last month, I made the biggest update to the iOS version and am grateful to have received very positive reactions from my users and beta testers. So, I figured I'd share here as many people might not be aware of it.... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-30/11-show-hn-hack-is-now-optimized-for-iphone-duo-plus-toggle-to-block-ai-p.md"
+    },
+    {
+      "title": "Show HN: A catalogue and marketplace for old computers, consoles and games",
+      "source": "Hacker News Show HN",
+      "url": "https://retrotechcollector.app",
+      "date": "2026-12-31",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I developed RetroTechCollector to help manage my old computers, video game consoles and games. The original spreadsheet had become several pages long and was just a nightmare to keep track of. I can now search for items, add them to my list and check what they have sold for. You can import your own spreadsheet (in CSV format) or bring your collection over... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-31/12-show-hn-a-catalogue-and-marketplace-for-old-computers-consoles-and-gam.md"
+    },
+    {
+      "title": "dhruvzignuts-dev/seatlock",
+      "source": "GitHub Search API",
+      "url": "https://github.com/dhruvzignuts-dev/seatlock",
+      "date": "2026-12-31",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "dhruvzignuts-dev/seatlock Stars: 0 (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-31/13-dhruvzignuts-dev-seatlock.md"
+    },
+    {
+      "title": "b13855",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13855",
+      "date": "2026-12-31",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "mtmd : use direct depthwise conv in yasa2 (#36261) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13855/llama-b13855-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramew... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-31/14-b13855.md"
+    },
+    {
+      "title": "b13854",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13854",
+      "date": "2026-12-31",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "jinja : support multiple attributes in sort (#36349) * jinja : support multiple attributes in sort Assisted-by: Claude Opus 5.6 * jinja : check equality before the next sort attribute Assisted-by: Claude Opus 5.6 --------- Co-authored-by: ethanm9720 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-o... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-31/15-b13854.md"
+    },
+    {
+      "title": "b13853",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13853",
+      "date": "2026-12-31",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "[FIX CI] CUDA: avoid F16 overflow of the flash attention accumulators (#36325) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13853/llama-b13853-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-31/16-b13853.md"
+    },
+    {
+      "title": "b13852",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13852",
+      "date": "2026-12-31",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "openvino: resolve view inputs in SSM_CONV (#36373) SSM_CONV now handles inputs that are views Assisted-by: Antigravity Co-authored-by: Mostafa Faheem **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13852/llama-b13852-bin-macos-arm64.tar.gz) - macOS Apple Silicon (ar... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-31/17-b13852.md"
+    },
     {
       "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
       "source": "arXiv cs.AI/cs.CL/cs.LG",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Radar sensing demands a pipeline that is well-thought-out across hardware and software. We ask whether an AI agent can automatically design radar sensing pipelines at a fraction of the time, cost, and expertise that current practice needs. We present AutoRSP, an agent that embeds radar-system-level structure through sub-agents mapped to five stack layers,... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-25/07-autorsp-an-ai-agent-for-radar-sensing-pipeline-design.md"
-    },
-    {
-      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.34646v1",
-      "date": "2026-11-25",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over established scientific methods. We introduce RE... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-25/08-ree-a-scientific-research-entrance-exam-for-ai-agents.md"
-    },
-    {
-      "title": "Evaluating More with Less: Black-Box Test Selection for AI Agents",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.34617v1",
-      "date": "2026-11-25",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Agentic software systems are increasingly used in development, where changes to the model, prompt, scaffold, tools, or execution environment require repeated testing. Test case selection (TCS) can reduce testing costs while providing estimates of agent performance or exposing failures early. Although TCS has been studied for deep neural networks and LLM c... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-25/09-evaluating-more-with-less-black-box-test-selection-for-ai-agents.md"
-    },
-    {
-      "title": "Show HN: Ribbon Architect – Endless ways to tie a gift ribbon",
-      "source": "Hacker News Show HN",
-      "url": "https://ribbonarchitect.com",
-      "date": "2026-11-24",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Ribbon Architect is available as a free iOS app and in the browser. Scan or measure a gift, browse pattern suggestions made for its exact proportions, or construct your own designs. Then step-by-step instructions show you how to lay the ribbon on your gift. Gifts are modeled as convex polyhedra, so many non-cuboid gift shapes, such as prisms, work too and... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-24/10-show-hn-ribbon-architect-endless-ways-to-tie-a-gift-ribbon.md"
-    },
-    {
-      "title": "Show HN: Cerulion – Harness for Robotics, Gemini 3.8 Flash Matches GPT-6 Astra",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/cerulion-inc/cerulion#harness-results",
-      "date": "2026-11-24",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN! I'm Lakshay, and at Cerulion we cooked up a harness for physical AI. Built on top of our deterministic runtime, we now have MCP tools that let any LLM see and move a robot. It closes the loop with measurements so a model doesn't try to guess its way through the task, and imbues common sense and robotics best practices into the workflow. We ran the... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-24/11-show-hn-cerulion-harness-for-robotics-gemini-3-8-flash-matches-gpt-6-a.md"
-    },
-    {
-      "title": "Got950/reviews-dashboard",
-      "source": "GitHub Search API",
-      "url": "https://github.com/Got950/reviews-dashboard",
-      "date": "2026-11-26",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Guest-review analytics for Azzurro Hotels — portfolio KPIs, trends, aspect themes, property comparison & AI insights. Next.js 15 · PostgreSQL · Booking.com (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-26/12-got950-reviews-dashboard.md"
-    },
-    {
-      "title": "aswin-kevin/orchestrix",
-      "source": "GitHub Search API",
-      "url": "https://github.com/aswin-kevin/orchestrix",
-      "date": "2026-11-18",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "AI agent framework for Go: an LLM agent harness SDK with streaming tool use, middleware, permissions, human-in-the-loop and pluggable backends for Claude, GPT and any OpenAI-compatible model. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/13-aswin-kevin-orchestrix.md"
-    },
-    {
-      "title": "v1.1.0",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
-      "date": "2026-11-26",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "## Overview llama.cpp v1.1.0 adds the Inkling 2 family (base, Mini and DSpark), Domyn Edge 4B, Zaya1 8B, RAON-1-mini and Hy4 flash, splits DFlash speculative decoding into separate draft methods, and deprecates the old `llama_batch` API in favour of `llama_batch_ext`. It brings a large set of TTS and audio models (Kokoro, Zonos3-Mini, tiny-voca, VoxCPM2,... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-26/14-v1-1-0.md"
-    },
-    {
-      "title": "b12777",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12777",
-      "date": "2026-11-26",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "CUDA: loop over ne2/ne3 in non-contiguous concat (#33006) The non-contiguous concat kernel mapped dst ne[2] and ne[3] directly to gridDim.y and gridDim.z, which are limited to 65535. Larger tensors made the launch fail with \"invalid configuration argument\". Cap the grid and loop over the remaining rows in the kernel. Fixes #32956 Assisted-by: Claude Opus... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-26/15-b12777.md"
-    },
-    {
-      "title": "b12776",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12776",
-      "date": "2026-11-26",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "CUDA: fix ROCm CI, do not pick the tile FA kernel for DKQ 576 with a GQA ratio not divisible by 4 (#33045) * CUDA: flash attention tile kernel for DKQ 576 with a GQA ratio of 2 The tile kernel for 576/512 only had variants for GQA ratios that are multiples of 4, while the kernel selection accepts any ratio from 2, so an MLA attention with a ratio of 2 abo... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-26/16-b12776.md"
-    },
-    {
-      "title": "b12774",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12774",
-      "date": "2026-11-26",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "sync : ggml **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel (x64)](https://github.com/ggml-org/llam... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-26/17-b12774.md"
-    },
-    {
-      "title": "Show HN: Brickie – Deploy sandboxes in your own AWS account",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/hatchet-dev/brickie",
-      "date": "2026-11-24",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hey HN, this is Alexander from Hatchet ( https://github.com/hatchet-dev/hatchet ). We’re releasing a new open-source project today called Brickie. Brickie lets you run sandboxes in your own cloud account, primarily targeting EKS on AWS. Sandboxes are an incredibly useful primitive for agentic applications. They serve two main functions: (1) a way for the... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-24/06-show-hn-brickie-deploy-sandboxes-in-your-own-aws-account.md"
-    },
-    {
-      "title": "Show HN: KradleBench – Multi-agent AI evals in Minecraft",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://www.kradle.ai?1",
-      "date": "2026-11-23",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN - This is James and Kemal. In past lives we led Firebase and Tensorflow/JAX respectively. HN has been a particularly big part of my (James’) career and the trajectory I’ve taken would be meaningfully different without it. Thank you! Our team shipped a benchmark: KradleBench. We test AI in Minecraft Worlds. 1. The worlds are multi-agent. Humans and o... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-23/07-show-hn-kradlebench-multi-agent-ai-evals-in-minecraft.md"
     }
   ]
 }
