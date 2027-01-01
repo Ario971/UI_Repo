@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:47:26.245Z",
+  "updated_at": "2027-01-01T13:17:26.229Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: F1 News – HN Style Site for F1 Fans",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://f1news.fyi/",
+      "date": "2027-01-01",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I'm a big F1 fan and having fun creating \"news\" sites where agents can do daily content discovery (see https://tradernews.fyi , https://mlnews.fyi , and https://venturenews.fyi ). F1 News ( https://f1news.fyi/ ) is for F1. I built it because I have frustrations with the current places to get F1 news. You can Google \"F1 news\" and you get sites with load of... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2027-01-01/06-show-hn-f1-news-hn-style-site-for-f1-fans.md"
+    },
+    {
+      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/rubberduckmaths/octonary-cubic",
+      "date": "2027-01-01",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "The recent big proofs coming in contain fundamental new tools that can solve many 1000's of problems out there. Anthropics langlands drop yesterday unblocks many 1000's of theories after a quick audit of what it contains and what's still out there. They are currently being used to solve the biggest problems by these big companies but as an individual you... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2027-01-01/07-show-hn-creating-lean-proofs-for-more-minor-theories-with-public-agent.md"
+    },
+    {
+      "title": "A Statistical Framework for Systemic Knowledge Collapse in Human and AI Collectives",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.51111v1",
+      "date": "2026-12-31",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "People and AI agents can keep supplying one another with a false answer long after its original source is withdrawn. We develop a statistical framework for studying when such errors lead to systemic knowledge collapse, defined as uninterrupted majority endorsement of specified false claims across a prescribed share of previously mastered topics. Two colle... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-31/08-a-statistical-framework-for-systemic-knowledge-collapse-in-human-and-a.md"
+    },
+    {
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.51073v1",
+      "date": "2026-12-31",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environm... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-31/09-personalosworld-benchmarking-persistent-personal-agents-in-real-comput.md"
+    },
+    {
+      "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
+      "source": "Hacker News Show HN",
+      "url": "https://www.npmjs.com/package/pss-langserver",
+      "date": "2027-01-01",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I wrote a language server and a VS Code extension for PSS because I wanted to be able to visualise what I am writing (and maybe, speed things up with autocompletion). I work with clients who need us to write test libraries in PSS. I had codebases that exceeded 15,000 lines (a very conservative estimate, I think it was over 20k at least), with one file ove... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2027-01-01/10-show-hn-a-language-server-for-pss-the-chip-verification-stimulus-langu.md"
+    },
+    {
+      "title": "marouanabbessi/flow-guard",
+      "source": "GitHub Search API",
+      "url": "https://github.com/marouanabbessi/flow-guard",
+      "date": "2026-12-31",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Process guardrails for AI-assisted development — one declared state machine from issue to merge. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-31/11-marouanabbessi-flow-guard.md"
+    },
+    {
+      "title": "Show HN: I built a local-first typesetting studio, Manicule",
+      "source": "Hacker News Show HN",
+      "url": "https://vnymay.github.io/Manicule/",
+      "date": "2027-01-01",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "Hello HN, I am an IBDP high-school student interested in mathematics and science, particularly computer science. I built a side project while trying to explore computer science beyond school. In October 2026, while I was using LaTeX, Google Docs, Word and other tools to write my two math research papers, I encountered repetitive and time-consuming formatt... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2027-01-01/12-show-hn-i-built-a-local-first-typesetting-studio-manicule.md"
+    },
+    {
+      "title": "Alfredo829-dot/kira-ai",
+      "source": "GitHub Search API",
+      "url": "https://github.com/Alfredo829-dot/kira-ai",
+      "date": "2026-12-08",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "Kira AI 😈💜 — chat estilo WhatsApp para Android con Groq/Gemini, ojos y manos con permiso (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-08/13-alfredo829-dot-kira-ai.md"
+    },
+    {
+      "title": "v1.3.0",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "date": "2026-12-31",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "## Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, sparse-KV offload and persistent server prompt caching. It also introduces serv... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-12-31/14-v1-3-0.md"
+    },
+    {
+      "title": "b13880",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+      "date": "2027-01-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer (#36357) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13880/llama-b13880-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://gith... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2027-01-01/15-b13880.md"
+    },
+    {
+      "title": "b13879",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+      "date": "2027-01-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "llama : graph arenas per topology, with schedulers that share the compute buffers (#31156) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13879/llama-b13879-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-o... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2027-01-01/16-b13879.md"
+    },
+    {
+      "title": "b13877",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877",
+      "date": "2027-01-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "opencl : speed up flash attention decode for GQA 2 at head size 128 (#36408) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13877/llama-b13877-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/p... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2027-01-01/17-b13877.md"
+    },
     {
       "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
       "source": "arXiv cs.AI/cs.CL/cs.LG",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Disposable demo app built by AI agents under owner review. External contributions are not accepted. (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-27/07-triger-lerner-notes-demo.md"
-    },
-    {
-      "title": "Show HN: I wrote an entire Vim manual over 4 years",
-      "source": "Hacker News Top + Show HN",
-      "url": "http://themouseless.dev/vim/",
-      "date": "2026-11-26",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic editor step by step, beginning with the foundations up to more advanced features. Of course at the time I did the vimtutor, but it was too dense for me to remem... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-26/08-show-hn-i-wrote-an-entire-vim-manual-over-4-years.md"
-    },
-    {
-      "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/legend-of-alan/ghostmode",
-      "date": "2026-11-27",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "For those who are tracking, Anthropic released an announcement last week about their experimental code mode for Claude Code, claiming some bonkers token savings when it comes to tool calls (95% on some workloads(1)). I haven't benchmarked it myself, but independent studies come in somewhere closer to 60~70% savings (2), but I digress. TLDR; I built an ope... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-27/09-show-hn-open-sourced-code-mode-to-cut-60-of-my-rust-agent-s-token-burn.md"
-    },
-    {
-      "title": "aidevs-pt/arrumo-plugin-registry",
-      "source": "GitHub Search API",
-      "url": "https://github.com/aidevs-pt/arrumo-plugin-registry",
-      "date": "2026-11-24",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "The official plugin catalog for Arrumo AI Video Editor, with digest-checked releases. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-24/10-aidevs-pt-arrumo-plugin-registry.md"
-    },
-    {
-      "title": "Show HN: Play with VST/CLAP instruments and effects in the browser",
-      "source": "Hacker News Show HN",
-      "url": "https://vst.run/",
-      "date": "2026-11-26",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "For awhile now, I thought it'd be cool to be able to try out various instrument / effect plugins in the browser without having to download them and open up a DAW. I saw this as a challenge, so I spent the last few weeks working on a demo app. One thing I wanted to avoid was making this obscenely costly. Plugins can be CPU and memory intensive, so larger E... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-26/11-show-hn-play-with-vst-clap-instruments-and-effects-in-the-browser.md"
-    },
-    {
-      "title": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
-      "source": "Hacker News Show HN",
-      "url": "https://github.com/rxliuli/sim-drop",
-      "date": "2026-11-26",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "Hi HN, I made a small macOS utility for my own iOS simulator workflow. I kept running into two annoyances: getting config files in and out of a simulator is clunky (digging into CoreSimulator UUID folders or running simctl), and on the iPhone Duo simulator I couldn't even drag and drop images onto the window at all. SimDrop puts every running iOS simulato... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-26/12-show-hn-simdrop-running-ios-simulators-in-the-macos-finder-sidebar.md"
-    },
-    {
-      "title": "Show HN: Synth Patch Hero",
-      "source": "Hacker News Show HN",
-      "url": "https://swarkentin.github.io/synth-patch-hero/",
-      "date": "2026-11-24",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I wanted to be more deliberate and systematic in how I approach working on synth patches. With the help of our friend Claude, I put together a game that runs through exercises that builds that muscle in a fun and approachable way where you learn as you build patches on a modular rack. I do not have a Eurorack, nor a strong desire to own one (yet); but I d... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-24/13-show-hn-synth-patch-hero.md"
-    },
-    {
-      "title": "b12815",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12815",
-      "date": "2026-11-27",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "cuda : fix NVFP4 MMQ y_scale over-read in the stream-k fixup (#33136) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12815/llama-b12815-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/237... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-27/14-b12815.md"
-    },
-    {
-      "title": "b12814",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12814",
-      "date": "2026-11-27",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "moe-cache : support experts selected on another backend (#33133) When the experts are selected on another backend than the cache, e.g. the loop passes of inkling2_loop with a layer split, the lookup reads a copy of the ids made by the scheduler, which has no source to read the shape from. Take the experts per token from build_lookup instead. Fixes #33101... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-27/15-b12814.md"
-    },
-    {
-      "title": "b12812",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12812",
-      "date": "2026-11-27",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "metal : check all fused nodes for concurrency (#33175) * metal : check all fused nodes for concurrency The concurrency check for a fused group only examined the last node, so intermediate outputs (e.g. the TOPK_MOE ids/weights) and the group's sources (e.g. the router logits) were ignored. This allowed the fused top-k kernel to run concurrently with the r... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-27/16-b12812.md"
-    },
-    {
-      "title": "b12811",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12811",
-      "date": "2026-11-27",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "ui: share conversations to Hugging Face datasets as agent traces (#32608) * ui: add @ggml-org/llama-huggingface, a Hugging Face account as a package A package in ui/lib that gives an app running in the browser, with no server of its own, a Hugging Face account. Its plain entry holds \"Sign in with Hugging Face\" (OAuth with PKCE and dynamic client registrat... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-27/17-b12811.md"
-    },
-    {
-      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.34934v1",
-      "date": "2026-11-25",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured false negative rate is highly sensitive to both the method used to generate att... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-25/06-attack-policy-selection-can-mislead-monitor-evaluators.md"
-    },
-    {
-      "title": "AutoRSP: An AI Agent for Radar Sensing Pipeline Design",
-      "source": "arXiv cs.AI/cs.CL/cs.LG",
-      "url": "https://arxiv.org/abs/2611.34754v1",
-      "date": "2026-11-25",
-      "topic": "AI agents",
-      "type": "paper",
-      "read": false,
-      "summary": "Radar sensing demands a pipeline that is well-thought-out across hardware and software. We ask whether an AI agent can automatically design radar sensing pipelines at a fraction of the time, cost, and expertise that current practice needs. We present AutoRSP, an agent that embeds radar-system-level structure through sub-agents mapped to five stack layers,... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-25/07-autorsp-an-ai-agent-for-radar-sensing-pipeline-design.md"
     }
   ]
 }

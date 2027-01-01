@@ -1,0 +1,228 @@
+---
+id: "fullclip634/nexusagent"
+name: "Fullclip634/NexusAgent"
+url: "https://github.com/Fullclip634/NexusAgent"
+date: "2027-01-01"
+source: "GitHub Trending"
+category: "github_discovery"
+kind: "mcp_server"
+compatibility: 94
+momentum: 45
+risk: 32
+integration_effort: 64
+expected_gain: 87
+composite: 71
+replacement_target: ""
+related_articles: [{"title":"dingjiai/agent-onboard","date":"2026-12-14","topic":"AI dev tools","similarity":0.257,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-14/13-dingjiai-agent-onboard.md"},{"title":"Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors","date":"2026-12-09","topic":"AI agents","similarity":0.24,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-09/08-show-hn-comemor-stop-coding-agents-from-re-debugging-the-same-repo-err.md"},{"title":"Show HN: Minimail – A Gmail client for multiple accounts and AI agents","date":"2026-12-08","topic":"AI agents","similarity":0.223,"file":"/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-08/07-show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents.md"}]
+pros: ["Recently updated (2027-01-01)","MIT license","GitHub Actions/CI detected","README mentions tests or validation"]
+cons: ["Integration may take more than a quick install","README mentions credentials or API tokens"]
+readme_quality: 100
+has_ci: true
+has_tests: true
+setup_steps_count: 4
+dependency_files: [{"name":"package.json","summary":"deps @babel/parser, @monaco-editor/react, @tauri-apps/api, @tauri-apps/plugin-dialog, @tauri-apps/plugin-process, @tauri-apps/plugin-store, @tauri-apps/plugin-updater, @xterm/addon-fit; scripts dev, build, test, preview, tauri, typecheck, lint, audit:deps"}]
+install_commands: ["npm install","npm run tauri dev      # run in development","npm run tauri build    # build an installer/bundle","npm run lint                                          # Biome check (src; `npx biome check src tests` also lints the test files)","npm test                                              # Vitest unit tests","npm run build                                         # tsc -b + Vite production build"]
+risk_flags: ["README mentions credentials or API tokens"]
+status: "new"
+---
+
+# Fullclip634/NexusAgent
+
+Desktop app for working with AI coding assistant CLIS: Claude Code, Codex, Antigravity, OpenCode, Copilot, CodeBuddy, Grok Build, Cursor, Cline, and direct APIs — with MCP, reviewable diffs, and signed in-app updates.
+
+URL: https://github.com/Fullclip634/NexusAgent
+
+## Why it matters
+You saved an article on 2026-12-14 about AI dev tools; this candidate overlaps with "dingjiai/agent-onboard" and may turn that reading into a practical workflow improvement.
+
+## Pros
++ Recently updated (2027-01-01)
++ MIT license
++ GitHub Actions/CI detected
++ README mentions tests or validation
+
+## Cons
+- Integration may take more than a quick install
+- README mentions credentials or API tokens
+
+## Repository Inspection
+README quality: 100/100
+CI detected: yes
+Tests mentioned: yes
+Setup steps estimate: 4
+
+Dependency files:
+- package.json: deps @babel/parser, @monaco-editor/react, @tauri-apps/api, @tauri-apps/plugin-dialog, @tauri-apps/plugin-process, @tauri-apps/plugin-store, @tauri-apps/plugin-updater, @xterm/addon-fit; scripts dev, build, test, preview, tauri, typecheck, lint, audit:deps
+
+Install commands found:
+- npm install
+- npm run tauri dev      # run in development
+- npm run tauri build    # build an installer/bundle
+- npm run lint                                          # Biome check (src; `npx biome check src tests` also lints the test files)
+- npm test                                              # Vitest unit tests
+- npm run build                                         # tsc -b + Vite production build
+
+Risk flags:
+- README mentions credentials or API tokens
+
+## Install
+Nothing runs automatically. Review the upstream README before running any install command.
+
+## README
+# NexusAgent
+
+A desktop app for working with AI coding assistants. It runs on Windows, macOS, and Linux (Tauri v2) and connects either to the local AI apps you already have — Claude Code, Codex, GitHub Copilot, OpenCode, Kilo Code, CodeBuddy, Cline, Gemini, Pi, Hermes Agent, Cursor CLI, Grok Build CLI, and Google Antigravity — or to direct API providers and local OpenAI-compatible servers.
+
+Version: 0.22.4 · License: MIT ([LICENSE](LICENSE)) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
+
+## Screenshots
+
+![NexusAgent overview: chat with a task checklist, reviewable diff and goal strip; Automation settings with scheduled tasks and an encrypted LAN remote-control QR code; MCP server settings; and the model switcher including Cursor CLI and Grok Build CLI](docs/screenshots/overview.png)
+
+| Main view, light theme | MCP servers: stdio, Streamable HTTP, and legacy SSE |
+| --- | --- |
+| ![NexusAgent main view in light theme with a task checklist, reviewable diff and goal strip](docs/screenshots/main-light.png) | ![MCP server settings showing stdio, HTTP, and SSE transports](docs/screenshots/mcp-settings-dark.png) |
+| **Project workspace** | **Model and CLI switcher** |
+| ![Workspace tab with a project file tree](docs/screenshots/workspace-dark.png) | ![Model switcher listing local AI apps — including Cursor CLI and Grok Build CLI — and direct API providers](docs/screenshots/model-switcher-dark.png) |
+| **Local AI apps: Cursor CLI and Grok Build CLI** | **Diagnostics report** |
+| ![Settings Local AI apps tab showing the Cursor CLI and Grok Build CLI cards with their official install commands and sign-in hints, alongside the other local AI apps](docs/screenshots/local-apps-dark.png) | ![Settings Diagnostics tab with the copyable report of version, connections, local AI apps — including Cursor CLI and Grok Build CLI — and recent errors](docs/screenshots/diagnostics-dark.png) |
+| **Automation: scheduled tasks and encrypted LAN remote control** | **`/goal` and the slash command menu** |
+| ![Automation settings showing scheduled tasks and an active remote-control QR code with certificate fingerprint](docs/screenshots/automation-dark.png) | ![Slash command menu listing /goal above the composer with the active goal strip](docs/screenshots/slash-goal-dark.png) |
+| **`/goal` running: automatic checkpoints, live activity and Stop** | **Approval dialog for a tool call, with a reviewable diff** |
+| ![Chat running a long-running goal with checkpoint notes, live command activity, the goal strip and the Stop button](docs/screenshots/goal-loop-dark.png) | ![Approval dialog asking to allow a write_file call, showing the old and new file contents with Deny, Allow for this session and Allow once buttons](docs/screenshots/approval-dark.png) |
+| **Mirrored phone view (390 px wide)** | **Right panel: Git status, branch and changed files** |
+| ![Phone-sized NexusAgent UI mirrored from the desktop, with the goal strip, chat and composer](docs/screenshots/phone-mirror-dark.png) | ![Right panel Git tab showing the current branch and modified and added files](docs/screenshots/git-panel-dark.png) |
+| **Agent & Behavior settings** | **Main view, dark theme** |
+| ![Settings Agent & Behavior tab with permission modes, approvals and response settings](docs/screenshots/settings-general-dark.png) | ![NexusAgent main view in dark theme](docs/screenshots/main-dark.png) |
+
+Screenshots show a sample workspace and conversation; Automation (scheduled tasks and remote control), the running goal, the approval dialog, the mirrored phone view and the Cursor CLI / Grok Build CLI entries are shown with sample data. The Local AI apps capture shows the two new CLI install cards (Cursor CLI and Grok Build CLI); the model-switcher, Diagnostics and overview captures list them next to the other local AI apps.
+
+## What it does
+
+- Chat in threads with streaming replies, Markdown, code blocks, **copy buttons on every prompt and reply** (hover a message to reveal the copy icon; always visible on touch), **edit & resend / regenerate / fork / delete** actions on messages, file and image attachments, and a context-window meter. Edit & resend rewrites that user turn and drops later turns; regenerate reruns from the previous prompt; fork copies the conversation up to that message into a new thread. Attach files from your computer with the attach menu (one picker for text, images up to 1.8 MB each, PDF and Office files up to 10 MB each, and other files; up to 4 images, 4 PDFs and 12 attachments per message), drag and drop anywhere in the window, or paste: text files and Word/Excel/PowerPoint text are inlined, images are sent as vision input, PDFs are sent natively to Claude and Gemini (and as extracted text to other API providers), and video/audio files are passed to local AI apps by path.
+- Run threads independently: start a task in one thread, switch to another and keep working, or send follow-up messages while the current turn is still running. Follow-ups are queued (and can be removed before they run); **Stop** cancels the active turn and clears its queue.
+- **`/goal` — long-running objectives:** `/goal <objective>` attaches a durable goal to the current thread and starts a goal contract: define a verifiable stopping condition, research before acting, work in verified checkpoints, never claim something is verified without running the check, and end replies with `GOAL_COMPLETE` (done) or `GOAL_BLOCKED: <reason>`. Replies without a marker automatically start the next numbered checkpoint (up to 25) with a continuation prompt; the composer shows a `Goal · active · checkpoint n/25` strip. `/goal` shows the objective, status and note; `/goal pause`, `/goal resume` and `/goal clear` control the loop. A goal pauses automatically when you press Stop or the run errors, persists on the thread, and is included in the LAN mirror so `/goal` also works from the phone.
+- Run a thread in its own Git worktree: the branch button next to **New Thread** creates a linked worktree (and branch) next to the repository so parallel threads edit separate folders. The thread list and title bar show the worktree branch, and deleting the thread removes the worktree when it is clean while always keeping the branch.
+- Pick a model or CLI from a switcher that shows each provider's official mark — Claude, Claude Code, OpenAI/Codex, Gemini, DeepSeek, Antigravity, OpenCode, Kilo Code, Copilot, CodeBuddy, Cline, Pi, Hermes Agent, Cursor, Grok Build, Groq, OpenRouter, Ollama, LM Studio, and more. The same icons carry through Settings, the sidebar CLI panel, message headers, and the thread list.
+- See what the agent is doing: each reply shows a live activity timeline of tools, commands, file edits, searches, MCP calls, and task updates, with running/done/error states and durations. Approvals show which thread they belong to.
+- Monitor token usage and limits: the composer gauge opens a usage panel with the context-window limit and current usage (and whether it came from Settings, the CLI model catalog, a runtime report, or a family estimate), per-thread input/output/cached totals, and account limit windows for Claude Code, Codex, and Antigravity CLI — updated live during replies and refreshable on demand.
+- Model, effort, and flag choices adapt to what is actually available. Direct API connections load their model catalog from the provider's `/models` endpoint (refresh on demand, cached for 24h) and keep user-added model IDs. Local CLIs report installed models, effort levels, and supported flags from the installed binary's own `--help`/catalog output. Anything a provider does not expose can be added in Settings — custom models, effort levels, model/effort flag overrides, run timeout, context window, and a reasoning-parameters mode — so new CLI releases and API models do not require a code change.
+- Connection status is explicit: the sidebar and Settings show **Connected**, **Sign in needed**, **Installed** (unverified), **Check failed**, or **Not installed** for every CLI. A connected CLI shows **Sign out** and **Switch account** buttons with a progress indicator; sign-out runs the CLI's logout command (`claude auth logout`, `codex logout`, `agy logout`, `hermes logout`, `cursor-agent logout`), opens the interactive logout in a terminal for OpenCode/Kilo Code/Pi (`auth logout`), or clears stored credential files for CLIs without a logout command (Grok Build: `~/.grok/auth.json`), then re-probes auth, models and usage.
+- Install a missing CLI without leaving Settings: NexusAgent checks whether npm is available and, after you confirm, runs the official `npm install -g` command for Claude Code, Codex, OpenCode, Kilo Code, Copilot, CodeBuddy, Cline, Gemini, or Pi — streaming the npm output with a Cancel button, then re-detecting the CLI automatically. If npm is missing, the card links to Node.js; CLIs distributed as vendor install scripts (Antigravity, Hermes Agent, Cursor CLI, Grok Build CLI) keep the copyable command and docs link instead of running a remote script.
+- Follow multi-step work with a live task checklist in the chat; it updates as the agent works and is saved with the thread.
+- Work in a project folder you choose. The assistant can read, search, edit, and run commands through built-in tools; direct API chats also get built-in `web_search` and `web_fetch` tools (keyless DuckDuckGo search and a Rust-side page fetcher that blocks local/private addresses, with a 10s timeout, 2 MB cap and HTML-to-text) behind the same approval flow as `run_command`. Anthropic, OpenAI (Responses API) and Gemini connections can optionally use the provider's server-side web search instead (Settings → Claude (or OpenAI / Gemini) → Advanced settings → **Use provider-native web search**); when unsupported or off, the built-in tools are used. Edits appear as reviewable diffs you can apply, undo, or edit by hand.
+- **Subagents in direct API chats:** mention `@explore`, `@plan`, `@general` or a custom `@agent`, use `/subagent <agent> <task>`, or switch on the **Subagents** chip in the composer. Subagents run in their own fresh context with a scoped tool list, inherit the thread's permission mode and workspace, and return a summary shown as an expandable row in the activity timeline (task, steps, result, model, tokens, worktree). **Off by default for automatic delegation:** turn on Settings → Agent & Behavior → *Let the model spawn subagents automatically* to let the model delegate on its own. Custom agents are Markdown files in `.agents/agents/<name>.md` (project, shared with Antigravity) or `~/.nexus/agents/<name>.md` (user) with `name`, `description`, optional `tools`, `model`, `permissionMode`, `maxTurns`, `isolation: worktree`, `mcpServers` (allow-list) and `skills` (preloaded into the subagent prompt). **Background runs:** the Agent tool's `run_in_background: true` returns immediately, shows the subagent in the Active agents strip until it finishes, then posts its result to the thread. **Nesting:** a subagent can delegate one level deeper (max depth 2). **Isolation:** `isolation: worktree` runs the subagent in a fresh Git worktree and reports the branch/path (kept when it has changes, removed when clean). Prompt approvals inside a subagent show "Subagent: <name>", subagent token usage counts toward the turn, and up to 4 run in parallel. Local AI apps manage their own subagents; NexusAgent only displays them ("Subagent · <name>" rows) from Claude Code `Task`/`Agent`, Codex `collab_tool_call` and Antigravity `invoke_subagent`.
+- **Skills:** `SKILL.md` workflows are discovered from `.agents/skills`, `.codex/skills`, `.claude/skills`, `.nexus/skills` and `.gemini/skills` in the workspace and home folder. Settings → Agent & Behavior → **Skills** lists each skill with its scope (Project/User), source folder, path and description, lets you turn skills on or off, copy the path, reveal the folder and reload; the composer `/` menu lists enabled skills, and running `/skill-name` shows a **Skill · name** chip above the message. Disabled skills are hidden from the model catalog, the slash menu and invocation.
+- Choose how much the assistant may do without asking: Plan (read-only), Ask, Auto-edit, or Full auto (asks only for sensitive actions). Direct API chats, Claude Code, CodeBuddy, and Codex ask in the approval dialog; other local AI apps run headless and deny unapproved actions. Settings → Agent & Behavior shows a plain summary for each mode, with per-CLI flags under Details.
+- Open the right panel for **Artifacts** (live HTML/SVG/Markdown previews), **Code** (file editor and diff viewer for workspace files and proposed edits), **Git** (status, branches, worktrees) and **Tasks** (background shell commands). Toggle it with `Ctrl/Cmd + Shift + B`; `Ctrl/Cmd + Shift + C` is left to terminal/browser copy.
+- Open a built-in terminal at the bottom of the chat with the title-bar button or `Ctrl+Backquote`: a real PTY shell in the project folder (PowerShell on Windows, `$SHELL` on macOS/Linux) with tabs, restart, clickable links, and copy.
+- Press `Ctrl/Cmd + K` for the command palette (search commands, threads, files and workspace text; shortcut keycaps shown inline); `Ctrl/Cmd + Shift + K` focuses the message box.
+- Add MCP servers — local stdio processes or remote Streamable HTTP / legacy SSE endpoints — to give Direct API chats and the Claude Code, CodeBuddy, GitHub Copilot, Codex, and OpenCode CLIs extra tools; Gemini, Kilo, Pi, Hermes, Antigravity, and Cline keep their own MCP configuration. Servers you name after a known service (GitHub, Slack, Notion, PostgreSQL, Playwright, …) show that service's mark in Settings and in the activity timeline, with a generic plug for anything unrecognized.
+- Add a browser in one click: Settings → MCP Servers → **Browser automation** adds **Playwright Browser** or **Chrome DevTools** (both open source, run locally through `npx`) so the assistant can open pages, click, take screenshots, and read console logs under the normal approval prompt. The MCP client starts them in the active thread's workspace, including worktree threads.
+- **Scheduled tasks** (Settings → Automation): save prompts as local tasks that run every 1–10080 minutes or daily at a chosen time. Tasks persist on this device, run only while NexusAgent is open (checked every ~20 s, first check after 8 s), create its own background thread named `⏱ <task name>` (never the empty thread you are typing in, and without switching the desktop's active thread or touching staged attachments) and send the prompt through the normal pipeline. Pause/resume, Run now (which runs immediately without moving the next scheduled time) and Delete are available; each task shows its next run and the outcome of the last run. A run is skipped with a recorded reason when another scheduled run is active or no model is connected.
+- **Remote control over LAN** (Settings → Automation, or the command palette's “Remote control & scheduled tasks”): start a local HTTPS server (port 1024–65535) and connect from a phone on the same Wi-Fi by scanning the QR code or opening the tokenized link. Each session uses a fresh in-memory self-signed certificate whose SHA-256 fingerprint is shown in Settings; the link's token authenticates the first page load and is then held in an HttpOnly, Secure, SameSite=Strict cookie (API clients may also send `X-Remote-Token`). The phone opens the **real NexusAgent UI** mirrored live from the desktop — thread list, chat with Markdown/code, composer, and the goal strip. From the phone you can send prompts and queued follow-ups, press Stop, create/select/rename/delete threads, change the active thread's **permission mode, model, reasoning effort and Agent/Chat mode** (sent to the desktop and applied only while the phone's thread still matches the desktop's active thread), answer approvals (Allow once / Always / Deny, bound to that prompt's request id so stale or replayed taps are ignored) and run `/goal`. Settings on the phone are **read-only** and never accept API keys; attachments can only be sent from the desktop. The mirror snapshot never contains API keys or MCP secrets (connected providers get a placeholder so the phone shows them as ready), and strips image/document blobs, tool transcripts, diff originals and the before/after file contents in detected-file cards (only path and status are mirrored; opening a diff stays desktop-only). The LAN link is local-only, with no relay or cloud account; until remote control is stopped, anyone with the link can send prompts, change the model or permissions, and approve tool actions.
+- Export the active conversation to a Markdown file from the command palette (`Export conversation to Markdown file…`, desktop save dialog, 8 MB cap) — the same transcript as “Copy conversation as Markdown”.
+- Upgrade safely: before an older saved-state schema is migrated, NexusAgent writes a key-free `backup_pre_migration` snapshot of the old data; API keys are stripped from it and never leave the OS keychain.
+- Store API keys in the OS keychain (Windows Credential Manager, macOS Keychain, Linux libsecret) rather than the app's JSON state or localStorage (the browser preview used for UI development stores keys in localStorage only).
+- Start from a first-run checklist on an empty thread: open a project folder, connect a local AI app or API key, then send the first message. An installed CLI only counts as ready once its sign-in state is not reported as signed out or failed.
+- Get unstuck without a model: **Help & getting started** opens from the checklist, the setup banner, and Settings, and covers setup, providers vs. CLIs, permission modes, panels, MCP, shortcuts, Settings tab by tab, a glossary, and common problems. Settings itself explains its jargon fields and, until a model is connected, opens with a two-option starting point (local AI app or API key). The assistant can look up the same guide on demand through its `get_app_help` tool, so asking how NexusAgent works gets accurate answers without carrying the whole guide in every prompt.
+- Update in-app from Settings → Agent & Behavior → Check for updates on Windows, macOS, and Linux: NexusAgent checks the latest release, downloads the signed package for your platform, verifies its signature, installs it, and restarts.
+
+## Install
+
+Download the file for your platform from [Releases](https://github.com/Fullclip634/NexusAgent/releases). Every installer/package (`.exe`, `.dmg`, `.AppImage`, `.deb`) has a matching `.sha256` file, and the same hashes are collected in `SHA256SUMS.txt`; updater signatures live in the matching `.sig` files and `latest.json`.
+
+| Platform | Download | Notes |
+| --- | --- | --- |
+| Windows (x64) | `NexusAgent_<version>_x64-setup.exe` | NSIS installer. The WebView2 bootstrapper is embedded and only downloads the runtime if it is missing. |
+| macOS (Apple silicon + Intel) | `NexusAgent_<version>_universal.dmg` | Universal app. Not Developer ID signed, so right-click → **Open** the first time. |
+| Linux (x64) | `NexusAgent_<version>_amd64.AppImage` or `.deb` | AppImage is portable; the `.deb` installs on Debian/Ubuntu. |
+
+Verify the download before running it:
+
+```powershell
+# Windows (PowerShell)
+Get-FileHash .\NexusAgent_*_x64-setup.exe -Algorithm SHA256
+```
+
+```bash
+# Linux
+sha256sum -c NexusAgent_*_amd64.AppImage.sha256
+# macOS
+shasum -a 256 -c NexusAgent_*_universal.dmg.sha256
+```
+
+Compare the output with the matching `.sha256` file or `SHA256SUMS.txt`.
+
+The Windows installer is Authenticode-signed only when a signing certificate is configured; macOS builds are unsigned and not notarized. Expect Windows SmartScreen ("More info → Run anyway") or Gatekeeper ("right-click → Open") on unsigned builds. Neither warning means the download is unsafe, but verify the checksum before overriding it.
+
+In-app updates use **Settings → Agent & Behavior → Check for updates**: NexusAgent reads the signed `latest.json` from the latest GitHub release, downloads the package for your platform, verifies its signature, installs it, and restarts.
+
+### Build from source
+
+Requires Node.js 22+, Rust stable, and the Tauri v2 system dependencies for your platform (on Linux: `libwebkit2gtk-4.1-dev libgtk-3-dev librsvg2-dev libssl-dev pkg-config`; `bubblewrap` is optional).
+
+```bash
+npm install
+npm run tauri dev      # run in development
+npm run tauri build    # build an installer/bundle
+```
+
+npm 12+ blocks remote tarball dependencies and dependency install scripts by default. This repo's `.npmrc` sets `allow-remote=root` for the SheetJS CDN tarball, and `package.json` `allowScripts` approves the three trusted install scripts (`@biomejs/biome`, `esbuild`, `fsevents`) from the lockfile, so `npm ci` / `npm install` work without extra flags on npm 10–12 (on npm 11.2–11.13 expect a harmless `Unknown project config "allow-remote"` warning; npm 10.x and npm 11.14+ are silent).
+
+## Limits
+
+- Claude Code, CodeBuddy, and Codex route Ask and Auto-edit permission prompts to NexusAgent's approval dialog by default through a loopback bridge (MCP permission tool for Claude Code, `PreToolUse` hook for CodeBuddy, `PermissionRequest` hook for Codex). Turn the bridge off in Settings → Agent & Behavior to restore headless auto-deny. Other local AI apps run headless, so their approval prompts are denied by the CLI and reported in chat. Direct API chats use the same approval dialog.
+- Antigravity CLI integration is verified against `agy` 1.6.4: stream-json stdin/stdout, `--mode accept-edits|auto|plan`, `--dangerously-skip-permissions`, and `--conversation` resume. Older builds fall back to `-p` prompt delivery. `agy models` effort slugs (`<model>-<effort>`) are grouped into one model plus its effort tiers, and runs pass a base model with `--effort` so the two never conflict. Account limits read the grouped `agy usage --json` format (`command.data.groups[].buckets[]`) as well as legacy flat buckets, and sign-in checks fall back to stored credentials when the CLI probe times out.
+- Kilo Code CLI is an OpenCode fork: `kilo run --format json` shares OpenCode's event stream, `kilo models --verbose` its catalog (including `~` alias ids and reasoning variants), and `-s` / `--variant` / `--auto` its session, effort and permission flags.
+- Pi CLI runs as `pi -p --mode json`, with `--thinking` effort levels from `--help`, `pi --list-models` for the catalog, and `--session-id` resume. Pi has no permission system: every permission mode runs tools with your user permissions.
+- Hermes Agent CLI uses `hermes chat --format stream-json` when the installed build supports it and falls back to plain `-Q` output on builds without `--format`. Non-interactive runs set `HERMES_INTERACTIVE=1` so dangerous-command prompts fail closed (denied) instead of auto-approving; Full auto passes `--yolo`.
+- Cursor CLI runs as `cursor-agent -p --output-format stream-json --stream-partial-output --trust -- "<prompt>"` (binary aliases `cursor-agent` / `agent`), parsing the documented stream-json events (`system` init, `assistant` deltas — only the timestamped, non-duplicate events — `tool_call`, and the terminal `result`). Plan uses `--mode plan`, Ask uses `--mode ask` (read-only Q&A), Auto-edit uses the default agent mode (shell prompts denied headless) and Full auto passes `--force`; the prompt follows `--` so a leading `-` is never an option, and sessions resume with `--resume <id>` placed before it. Models come from `cursor-agent models` (`<id> - <display name>`), and sign-in state from `cursor-agent status --format json` (falling back to `~/.cursor/auth.json` and `CURSOR_API_KEY`).
+- Grok Build CLI runs as `grok --output-format streaming-json --no-auto-update --single="<prompt>"`, parsing the streaming-json events (`text`, `thought`, `tool_call`, `tool_call_update`, per-response `usage` accumulated across the turn, `end` with the session id, and `error`), with a `--output-format json` fallback. Plan uses `--permission-mode plan`, Ask is Grok's headless default (no flag), Auto-edit grants edits with `--allow Edit --allow Write`, and Full auto passes `--always-approve`; `--single=<prompt>` is attached with `=` so a leading `-` is never parsed as a flag, and sessions resume with `--resume <id>`. Models come from `grok models` (`* id (default)` / `- id`), reasoning effort from `--reasoning-effort` (or `--effort`) values, and sign-in state from `~/.grok/auth.json` or `XAI_API_KEY`.
+- Codex reasoning effort comes from `codex debug models` and is passed as `--effort` when `codex exec --help` lists it, otherwise as the `-c model_reasoning_effort=<level>` config override.
+- Gemini CLI models are read from `gemini --list-models -o json` (text-table fallback, then built-in aliases when the probe fails), and API effort tiers come from the model catalog (`reasoning.supported_efforts`, or DeepSeek's `effort.supported_levels`) before falling back to family defaults. Catalog display names are shown in pickers, and typed aliases such as `DeepSeek V4.1 Flash` resolve to the provider's API model id.
+- OpenCode sign-in is detected from `opencode auth list --format json`, the text table, the legacy `providers list`, or `auth.json`, so a terminal `opencode auth login` is recognized in the app.
+- CLI model/effort/flag discovery is best-effort against the installed version. When a CLI changes its flags or a model is not reported, set the flag overrides, custom models, or effort levels in Settings → Local AI apps. Local AI apps run without a default timeout; set a per-app timeout in minutes if you want one.
+- MCP supports local stdio servers and remote Streamable HTTP or legacy SSE endpoints. NexusAgent passes its servers to Claude Code, CodeBuddy, GitHub Copilot, Codex, and OpenCode; Antigravity (`agy mcp add`), Cline (`cline mcp`), Gemini, Kilo (`kilo mcp`), Pi (`pi mcp`), and Hermes (`hermes mcp`) keep their own MCP configuration.
+- Legacy SSE MCP servers are not bridged to Codex because Codex configures streamable HTTP only.
+- Sign-out fallbacks when no terminal/CLI logout is available clear only credential data: OpenCode/Kilo `auth.json` under the data directory, Copilot `~/.copilot/config.json`, CodeBuddy `.credentials.json`/`credentials.json`, Cline removes only secret fields from `~/.cline/data/settings/providers.json`, Gemini `~/.gemini/oauth_creds.json` and `google_accounts.json`, Pi `~/.pi/agent/auth.json`.
+- Secret-file protection is best-effort. NexusAgent asks before most secret access (`.env`, keys, `.npmrc`, and shell commands that reference them), but this is not a guarantee for every route and not a sandbox.
+- `run_command` uses a bubblewrap sandbox only on Linux when `bwrap` is installed; inside it the shell is confined to the workspace and has no network access (read-only and read-write commands alike). Elsewhere it runs in the workspace folder with path checks and is not an OS sandbox.
+- The built-in terminal is a full shell running as your user, not a sandbox: commands you type there are not filtered by the permission mode or the agent shell guards. Switching or clearing the workspace closes its terminals, and all shells are killed when the app exits.
+- The Linux keyring needs `secret-tool` and an unlocked Secret Service keyring. Without it, saving keys fails with an error instead of writing plaintext.
+- Remote control limits: it is LAN-only (same network; routers with client isolation or a guest network will block it), the desktop app must stay open and awake, and the phone must accept the self-signed certificate warning once per device/browser. The phone is a mirror plus remote for the active chat: desktop-only surfaces (terminal, inspector/editor, Git panel, checkpoints, Settings, scheduled-task editing, attachments and API keys) are not available there; the phone polls desktop state about every 0.7 s, and desktop streamed updates are throttled to about 4 snapshots per second (a phone action's result therefore appears on the next poll). The mirror sends the active thread's last 80 messages (12,000 characters each, truncated beyond that) and a single preview message for other threads, within a 400,000-character budget that first removes the other threads' previews and then drops the oldest active messages. Server-side caps: 64 concurrent connections (16 per IP), 16 KB request headers, 64 KB request bodies, 8,000-character phone prompts and a 2 MB state snapshot. Stopping remote control rotates the token and invalidates the old cookie. Plain HTTP is refused; there is no cloud relay, account, or CA-trusted certificate.
+- Scheduled-task limits: tasks run only while the app is open and are scheduled on this machine (no background daemon or OS service); the timer ticks every 20 s (first tick after 8 s), so a task can start up to ~20 s after its due time. Scheduling supports intervals of 1–10080 minutes or one daily `HH:MM` time; each run creates its own background thread with the app's default model/provider, so a missing model or an already-running scheduled task skips the run with that reason recorded. `/goal` limits: the loop depends on the model ending replies with the exact `GOAL_COMPLETE` or `GOAL_BLOCKED: <reason>` marker (recognised in the last four non-empty lines, allowing common Markdown emphasis); every automatic checkpoint is a full additional model turn that consumes tokens; `/goal resume` continues from the current checkpoint count; a goal stops auto-continuing while the app is closed; queued user follow-ups run before the next checkpoint.
+- Paid APIs and real CLI binaries are not exercised in CI; tests use fixtures, loopback servers and a mocked Tauri bridge (including the HTTPS remote-control integration test and the mirrored-UI Playwright tests).
+- Subagents in direct API chats need an open workspace folder, run at most 4 foreground turns at a time, can nest one level deep (max depth 2), and inherit the thread's permission mode and workspace (a custom agent can only request the stricter Plan mode). Automatic delegation is off by default; custom agents load only from `.agents/agents/` and `~/.nexus/agents/`. Background subagents keep running after the parent turn and post their result as a new thread message; an isolated worktree is kept when it has changes (review/merge from its branch) and removed when clean; subagent edits outside an isolated worktree become pending diffs on the turn. Resuming or messaging a finished subagent and per-agent hooks/memory are not supported; `mcpServers` only narrows the parent's enabled MCP servers. Local AI apps manage their own subagents and NexusAgent only displays their activity rows.
+- OpenRouter requests send optional app attribution headers (`HTTP-Referer`, `X-OpenRouter-Title`), show the actual routed model reported in the stream (e.g. for `openrouter/free`), replay `reasoning_details` blocks on assistant tool-call turns, and honor catalog `expiration_date` (expired models get an **Expired** badge), `reasoning.mandatory` and `reasoning.default_enabled`.
+- Skills are files only (no in-app marketplace/installer): add a `SKILL.md` under one of the supported workspace or home folders and press Reload. Disabling a skill hides it from the model catalog, the `/` menu and `/skill-name`; the restriction is stored in settings by `SKILL.md` path.
+- Spreadsheet attachments (`.xlsx`) are parsed with SheetJS CE 0.20.3 installed from SheetJS's official CDN tarball (`https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz`), not the outdated npm registry build; this fixes GHSA-4r6h-8v6p-xvw6 and GHSA-5pgg-2g8v-p4x9 and `npm audit --omit=dev` reports 0 vulnerabilities.
+- Linux packages are built on Ubuntu 22.04 (glibc 2.35) so the AppImage and `.deb` run on distributions at least that recent. macOS builds are universal but unsigned and not notarized.
+
+## Brand icons
+
+Provider icons are bundled inline (SVGs, plus one 48 px PNG data URI for the Hermes Agent mascot), so they render offline and stay within the app's CSP. Monochrome marks (OpenAI, OpenCode, Kilo Code, Pi, Cline, LM Studio, Ollama, Cursor, and the xAI mark for Grok Build) use `currentColor`; color marks keep their official brand colors and gradients.
+
+All marks remain trademarks of their respective owners and are used only to identify the provider a thread is talking to. NexusAgent is not affiliated with or endorsed by them. Sources and licenses are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Development
+
+```bash
+npm run lint                                          # Biome check (src; `npx biome check src tests` also lints the test files)
+npm test                                              # Vitest unit tests
+npm run build                                         # tsc -b + Vite production build
+node .github/scripts/verify-frontend-build.mjs        # bundle smoke check (dist/index.html points at real files)
+npx playwright install chromium                       # once, for the Playwright suite
+npm run test:visual                                   # build + Playwright tests (UI, phone mirror, 390px layout)
+cd src-tauri && cargo fmt --all -- --check && cargo clippy --all-targets --locked -- -D warnings && cargo test --locked
+```
+
+CI runs lint, unit tests (including the accessibility smoke), the production build and the bundle smoke check, plus formatting, Clippy and Rust tests on Linux, macOS and Windows, and a Playwright job that builds the frontend and runs the UI/mirror tests. Separate workflows audit production npm and Rust dependencies (`Dependency audits`) and track CI/release failures. The Playwright remote-control tests use a mocked desktop bridge and a loopback HTTPS server; they do not need a phone or real API keys.
+
+## Releasing
+
+1. Update the version in `package.json`, `package-lock.json` (2 places), `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` (the `nexus-agent` entry), `src-tauri/tauri.conf.json` and `README.md`, and add the matching `## [x.y.z]` section to `CHANGELOG.md` (release notes are extracted from it by `.github/scripts/updater-manifest.mjs`).
+2. Run the checks above, open a PR, and wait for the required checks (Frontend, Rust on Ubuntu/Windows/macOS, Visual Playwright) to pass before merging — `main` is protected. After the merge, tag that commit and push the tag: `git tag -a vX.Y.Z -m "vX.Y.Z" && git push origin vX.Y.Z`.
+3. The **Build & Release** workflow (triggered by the tag) builds the Windows NSIS installer, the macOS universal dmg, and the Linux AppImage/deb, smoke-checks each package, merges their updater fragments into `latest.json`, and publishes the GitHub Release. The tag must match the version in `package.json`.
+4. Signing is optional and driven by repository secrets. Windows Authenticode uses `WINDOWS_CERTIFICATE_BASE64` and `WINDOWS_CERTIFICATE_PASSWORD`; macOS Developer ID signing and notarization use `APPLE_CERTIFICATE`, `APPLE_CERTIFICATE_PASSWORD`, `APPLE_SIGNING_IDENTITY`, `APPLE_ID`, `APPLE_PASSWORD`, and `APPLE_TEAM_ID`. Without them the workflow builds unsigned installers and prints a warning explaining what users will see.
+

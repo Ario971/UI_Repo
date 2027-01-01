@@ -1,0 +1,12 @@
+---
+title: "Show HN: I built a local-first typesetting studio, Manicule"
+source: "Hacker News Show HN"
+url: "https://vnymay.github.io/Manicule/"
+date: "2027-01-01"
+topic: "AI dev tools"
+type: "article"
+read: false
+summary: "Hello HN, I am an IBDP high-school student interested in mathematics and science, particularly computer science. I built a side project while trying to explore computer science beyond school. In October 2026, while I was using LaTeX, Google Docs, Word and other tools to write my two math research papers, I encountered repetitive and time-consuming formatt... (Local summary fallback used.)"
+---
+
+Hello HN, I am an IBDP high-school student interested in mathematics and science, particularly computer science. I built a side project while trying to explore computer science beyond school. In October 2026, while I was using LaTeX, Google Docs, Word and other tools to write my two math research papers, I encountered repetitive and time-consuming formatting challenges, such as typesetting equations, creating graphs and organising tables. So I just started building my own markup language and CLI app that produces clean, well-formatted PDFs. I originally called it Essay Builder. It was doing its job just fine for me, so I thought I could share it with my friends and other students around the world. However, I realised that most people wouldn't want to learn a custom markup language and use a terminal just to write a document. So I started developing a graphical editor called Studio, keeping my original markup language underneath. I eventually renamed the project Manicule. I had a huge amount of help from Claude Code throughout these three months of development, particularly with building the editor, expanding its functionality beyond academic writing and improving its performance, since my first build was pretty slow. I guess I got a little carried away, because Manicule now has over 400 built-in blocks, ranging from mathematical graphs and molecular to circuit diagrams and geographical maps. You can organise your ideas, manage research sources, replay your writing history and even reopen exported PDFs with their editable source intact. It's completely free and open source, and I'd genuinely love to hear what you think of it, especially what to improve or what would prevent you from using it yourself. Try it: https://vnymay.github.io/Manicule/app/ Website and downloads: https://vnymay.github.io/Manicule/ Source: https://github.com/VNyMay/Manicule
