@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:17:26.229Z",
+  "updated_at": "2027-01-02T11:50:09.685Z",
   "topics": [
     {
       "name": "AI agents",
@@ -15,6 +15,138 @@
     }
   ],
   "articles": [
+    {
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/calebj0seph/yonder",
+      "date": "2027-01-01",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU. I have my agents offload these tasks to my dev boxes, where they need to sync the changed code on every command. None of the existing tooling for this quite worked for me (rsyn... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2027-01-01/06-show-hn-yonder-fast-real-time-code-sync-over-ssh-for-remote-dev-boxes.md"
+    },
+    {
+      "title": "Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0)",
+      "source": "Hacker News Top + Show HN",
+      "url": "https://github.com/Nguyenybin2015/wardori",
+      "date": "2027-01-02",
+      "topic": "AI agents",
+      "type": "article",
+      "read": false,
+      "summary": "Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0) (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2027-01-02/07-show-hn-wardori-fail-closed-appsec-brake-for-ai-agents-go-apache-2-0.md"
+    },
+    {
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.51061v1",
+      "date": "2026-12-31",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We sh... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-31/08-evolving-physics-simulators-via-next-frame-prediction-with-agent-swarm.md"
+    },
+    {
+      "title": "Peacodec: Automatic Compressor Discovery with AI",
+      "source": "arXiv cs.AI/cs.CL/cs.LG",
+      "url": "https://arxiv.org/abs/2612.51042v1",
+      "date": "2026-12-31",
+      "topic": "AI agents",
+      "type": "paper",
+      "read": false,
+      "summary": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a target modality, a rate-fidelity specification, and a time budget, Peacodec g... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-31/09-peacodec-automatic-compressor-discovery-with-ai.md"
+    },
+    {
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "source": "Hacker News Show HN",
+      "url": "https://bigwide.net/",
+      "date": "2026-12-31",
+      "topic": "AI dev tools",
+      "type": "article",
+      "read": false,
+      "summary": "I'm Tim, creator of the Big Wide network project (bigwide.net). This summer I came across rss.chat, a project by Dave Winer that showed how to make comments available via RSS. No RSS reader supported it at the time, but I liked the idea. One thing was missing, though: to write a comment, you still had to visit the website and log in. I wanted to be able t... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-31/10-show-hn-big-wide-a-social-network-built-on-rss.md"
+    },
+    {
+      "title": "shamithanr14-sudo/Face-Attend-Pro",
+      "source": "GitHub Search API",
+      "url": "https://github.com/shamithanr14-sudo/Face-Attend-Pro",
+      "date": "2027-01-02",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "AI-Powered Face Recognition Attendance Management System (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2027-01-02/11-shamithanr14-sudo-face-attend-pro.md"
+    },
+    {
+      "title": "moedalameh/immrsv-island",
+      "source": "GitHub Search API",
+      "url": "https://github.com/moedalameh/immrsv-island",
+      "date": "2026-12-29",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "An app that puts your MacBook's notch to use. Tell your AI agent to set it up. Made by IMMRSV. (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-29/12-moedalameh-immrsv-island.md"
+    },
+    {
+      "title": "AlybitDev/bloodser",
+      "source": "GitHub Search API",
+      "url": "https://github.com/AlybitDev/bloodser",
+      "date": "2027-01-02",
+      "topic": "AI dev tools",
+      "type": "release_notes",
+      "read": false,
+      "summary": "A sharp, scriptable terminal file manager and dual-pane TUI written in Blood (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2027-01-02/13-alybitdev-bloodser.md"
+    },
+    {
+      "title": "b13895",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "date": "2027-01-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "chat : pass add_generation_prompt to Jinja when false (#36520) * chat : pass add_generation_prompt to Jinja when false Assisted-by: OpenAI Codex * tests : remove --------- Co-authored-by: Alde Rojas **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13895/llama-b13895-... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2027-01-01/14-b13895.md"
+    },
+    {
+      "title": "b13894",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13894",
+      "date": "2027-01-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ (#36172) * CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ Assisted-by: Gemini 4 Neon * cuda : keep AMD MXFP4 MMVQ configs at vdr=2 Per review: - restore AMD/HIP MMVQ configs for MXFP4 back to vdr=2 - add in-bounds comment in ggml_cuda_load_mxfp4_block - use __ldg for the five aligned 32-bi... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2027-01-01/15-b13894.md"
+    },
+    {
+      "title": "b13893",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13893",
+      "date": "2027-01-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "jinja : unify string default filter with default_value (#36493) Replace the duplicate string default handler with default_value so keyword arguments and undefined fallbacks work on strings too, and validate kwargs. Assisted-by: Gemini Hydrogen **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/lla... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2027-01-01/16-b13893.md"
+    },
+    {
+      "title": "b13888",
+      "source": "llama.cpp releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13888",
+      "date": "2027-01-01",
+      "topic": "Local LLMs",
+      "type": "release_notes",
+      "read": false,
+      "summary": "jinja : count characters instead of bytes in string length, index, slice and loops (#36396) * jinja : count characters instead of bytes in string length, index, slice and loops Assisted-by: Claude Opus 5.6 * jinja : simplify UTF-8 character helpers Assisted-by: Claude Opus 5.6 * jinja : move the comment on UTF-8 characters to the functions it describes As... (Local summary fallback used.)",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2027-01-01/17-b13888.md"
+    },
     {
       "title": "Show HN: F1 News – HN Style Site for F1 Fans",
       "source": "Hacker News Top + Show HN",
@@ -4282,138 +4414,6 @@
       "read": false,
       "summary": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.) Running so many different accounts meant that I couldn't use claude.ai artifacts anymore, because the browser has to be signed in to the same account in order to acc... (Local summary fallback used.)",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-28/06-show-hn-fleetlayer-framework-for-running-many-ai-agents-on-multiple-ma.md"
-    },
-    {
-      "title": "Show HN: Flowmaps – the logic layer for agents and developers",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://flowmaps.ai/",
-      "date": "2026-11-27",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "Hi everyone, I've spent the last few months building a tool called Flowmaps. It's the logic layer for agents and developers. It sits between your team and your codebase and constantly builds and maintains a logical map of what the code does. Agents are already writing a large volume of code. The bottleneck has become the process of understanding what it d... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-27/07-show-hn-flowmaps-the-logic-layer-for-agents-and-developers.md"
-    },
-    {
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
-      "date": "2026-11-28",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-28/08-show-hn-luciole-mono-terminal-font-designed-for-legibility.md"
-    },
-    {
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "date": "2026-11-27",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting posi... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-27/09-show-hn-bouncemarket-a-live-prediction-market-game-for-a-bouncing-ball.md"
-    },
-    {
-      "title": "krazydev001/RepoPilot",
-      "source": "GitHub Search API",
-      "url": "https://github.com/krazydev001/RepoPilot",
-      "date": "2026-11-28",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "RepoPilot — open-source repository tooling. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-28/10-krazydev001-repopilot.md"
-    },
-    {
-      "title": "Kernel-Hunter/vesper",
-      "source": "GitHub Search API",
-      "url": "https://github.com/Kernel-Hunter/vesper",
-      "date": "2026-11-18",
-      "topic": "AI dev tools",
-      "type": "release_notes",
-      "read": false,
-      "summary": "All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-18/11-kernel-hunter-vesper.md"
-    },
-    {
-      "title": "Show HN: Analysis of Hacker News predictions since 2008",
-      "source": "Hacker News Show HN",
-      "url": "https://hnpredictions.com/",
-      "date": "2026-11-24",
-      "topic": "AI dev tools",
-      "type": "article",
-      "read": false,
-      "summary": "I've always been curious about market and technology predictions so I made HN Predictions. I made it (prompted) in Antigravity using Gemini 4 Neon (High) orchestrator, and it took about 4 to 6 hours. Everything is hosted on Google Cloud and uses Vertex API and various Gemini models (still experimenting and comparing costs vs effectiveness) to analyze and... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-24/12-show-hn-analysis-of-hacker-news-predictions-since-2008.md"
-    },
-    {
-      "title": "b12830",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12830",
-      "date": "2026-11-28",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "chat : Allow K2 Horizon tool call during thought (#32993) Allow tool calls that would otherwise appear inside reasoning/thinking blocks for K2 Horizon. K2 Horizon models can emit tool calls without closing the thinking block. Without this fix the parser would only stop on explicit end tag, and the tool call was lost without executing. With this PR we now... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-28/13-b12830.md"
-    },
-    {
-      "title": "b12831",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12831",
-      "date": "2026-11-28",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "ggml-cpu: optimize s390x vector intrinsic (#32253) Signed-off-by: Aaron Teo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12831/llama-b12831-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pu... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-28/14-b12831.md"
-    },
-    {
-      "title": "b12828",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12828",
-      "date": "2026-11-28",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "model : expand Inkling 2 tau after embeddings (#33186) * model : inkling2 expand tau after the embeddings * model : build inkling2 embeddings before tau **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12828/llama-b12828-bin-macos-arm64.tar.gz) - macOS Apple Silicon... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-28/15-b12828.md"
-    },
-    {
-      "title": "b12827",
-      "source": "llama.cpp releases",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12827",
-      "date": "2026-11-28",
-      "topic": "Local LLMs",
-      "type": "release_notes",
-      "read": false,
-      "summary": "CUDA: consistent ncols2 selection for mma FA (#32626) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12827/llama-b12827-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Int... (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-11-28/16-b12827.md"
-    },
-    {
-      "title": "Show HN: Grind, my OpenDocument native office suite built in Rust",
-      "source": "Hacker News Top + Show HN",
-      "url": "https://github.com/fwilhe2/grind",
-      "date": "2026-11-26",
-      "topic": "AI agents",
-      "type": "article",
-      "read": false,
-      "summary": "I was frustrated with the LibreOffice UX for a long time, and since AI agents have arrived I finally could build an alternative that works well enough for me in my spare time. The feature set is intentionally limited, I'd be curious what people think of it. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-26/06-show-hn-grind-my-opendocument-native-office-suite-built-in-rust.md"
-    },
-    {
-      "title": "triger-lerner/notes-demo",
-      "source": "GitHub Trending",
-      "url": "https://github.com/triger-lerner/notes-demo",
-      "date": "2026-11-27",
-      "topic": "AI agents",
-      "type": "release_notes",
-      "read": false,
-      "summary": "Disposable demo app built by AI agents under owner review. External contributions are not accepted. (Local summary fallback used.)",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-11-27/07-triger-lerner-notes-demo.md"
     }
   ]
 }

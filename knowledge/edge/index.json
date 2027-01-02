@@ -1,10 +1,201 @@
 {
-  "last_checked_at": "2027-01-01T13:17:55.947Z",
+  "last_checked_at": "2027-01-02T11:50:31.733Z",
   "settings": {
     "max_cards": 3,
     "score_threshold": 65
   },
   "candidates": [
+    {
+      "id": "emasoft/perfect-skill-suggester",
+      "name": "Emasoft/perfect-skill-suggester",
+      "url": "https://github.com/Emasoft/perfect-skill-suggester",
+      "date": "2027-01-02",
+      "source": "GitHub Search API",
+      "category": "github_discovery",
+      "kind": "claude_skill",
+      "compatibility": 92,
+      "momentum": 53,
+      "risk": 32,
+      "integration_effort": 48,
+      "expected_gain": 87,
+      "composite": 74,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "Foreseas/Poneglyph",
+          "date": "2026-12-13",
+          "topic": "AI dev tools",
+          "similarity": 0.256,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-13/13-foreseas-poneglyph.md"
+        },
+        {
+          "title": "dgtlchika/trace-leftover",
+          "date": "2026-12-15",
+          "topic": "AI dev tools",
+          "similarity": 0.214,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-15/10-dgtlchika-trace-leftover.md"
+        },
+        {
+          "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+          "date": "2026-12-08",
+          "topic": "AI agents",
+          "similarity": 0.208,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-08/07-show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2027-01-02)",
+        "MIT license",
+        "3 GitHub stars",
+        "GitHub Actions/CI detected"
+      ],
+      "cons": [
+        "README includes remote script execution pattern"
+      ],
+      "readme_quality": 100,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 8,
+      "dependency_files": [
+        {
+          "name": "pyproject.toml",
+          "summary": "python project; deps name, version, description, requires-python, dependencies, pyyaml, ruff, mypy"
+        }
+      ],
+      "install_commands": [
+        "claude plugin marketplace add emasoft-plugins --url https://github.com/Emasoft/emasoft-plugins",
+        "claude plugin install perfect-skill-suggester@emasoft-plugins --scope user",
+        "claude --plugin-dir ./perfect-skill-suggester",
+        "claude plugin marketplace update emasoft-plugins",
+        "claude plugin uninstall perfect-skill-suggester@emasoft-plugins",
+        "claude plugin install perfect-skill-suggester@emasoft-plugins"
+      ],
+      "risk_flags": [
+        "README includes remote script execution pattern"
+      ],
+      "why_it_matters": "You saved an article on 2026-12-13 about AI dev tools; this candidate overlaps with \"Foreseas/Poneglyph\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2027-01-02/01-emasoft-perfect-skill-suggester.md"
+    },
+    {
+      "id": "chenyaqiang1123/dsh-agent-factory",
+      "name": "chenyaqiang1123/dsh-agent-factory",
+      "url": "https://github.com/chenyaqiang1123/dsh-agent-factory",
+      "date": "2027-01-02",
+      "source": "GitHub Trending",
+      "category": "github_discovery",
+      "kind": "mcp_server",
+      "compatibility": 92,
+      "momentum": 45,
+      "risk": 24,
+      "integration_effort": 52,
+      "expected_gain": 87,
+      "composite": 73,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "Intervened partial replay for multi-turn agent trajectory repair",
+          "date": "2026-12-10",
+          "topic": "AI agents",
+          "similarity": 0.322,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-10/08-intervened-partial-replay-for-multi-turn-agent-trajectory-repair.md"
+        },
+        {
+          "title": "zingi603/contract-evidence-agent",
+          "date": "2026-11-30",
+          "topic": "AI dev tools",
+          "similarity": 0.294,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-11-30/13-zingi603-contract-evidence-agent.md"
+        },
+        {
+          "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+          "date": "2026-12-16",
+          "topic": "AI dev tools",
+          "similarity": 0.241,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-12-16/10-show-hn-arden-open-source-local-first-personal-agent-for-mac.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2027-01-02)",
+        "MIT license",
+        "GitHub Actions/CI detected",
+        "README mentions tests or validation"
+      ],
+      "cons": [
+        "No obvious v1 warning, still review upstream code before use"
+      ],
+      "readme_quality": 100,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 1,
+      "dependency_files": [
+        {
+          "name": "pyproject.toml",
+          "summary": "python project; deps requires, build-backend, name, version, description, readme, requires-python, license"
+        }
+      ],
+      "install_commands": [
+        "git clone https://github.com/chenyaqiang1123/dsh-agent-factory.git",
+        "pip install -e \".[ui]\"          # optional extra: playwright"
+      ],
+      "risk_flags": [],
+      "why_it_matters": "You saved an article on 2026-12-10 about AI agents; this candidate overlaps with \"Intervened partial replay for multi-turn agent trajectory repair\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2027-01-02/02-chenyaqiang1123-dsh-agent-factory.md"
+    },
+    {
+      "id": "sdt-side/sdt-video-engine",
+      "name": "sdt-side/sdt-video-engine",
+      "url": "https://github.com/sdt-side/sdt-video-engine",
+      "date": "2027-01-02",
+      "source": "GitHub Trending",
+      "category": "github_discovery",
+      "kind": "agent_framework",
+      "compatibility": 75,
+      "momentum": 52,
+      "risk": 32,
+      "integration_effort": 36,
+      "expected_gain": 77,
+      "composite": 68,
+      "replacement_target": null,
+      "related_articles": [
+        {
+          "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+          "date": "2026-12-12",
+          "topic": "AI agents",
+          "similarity": 0.231,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-12/06-show-hn-i-left-ai-agents-running-for-15-days-to-build-a-video-codec.md"
+        },
+        {
+          "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+          "date": "2026-12-17",
+          "topic": "AI agents",
+          "similarity": 0.186,
+          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-12-17/09-frontiercutbench-benchmarking-ai-agents-for-professional-video-editing.md"
+        }
+      ],
+      "pros": [
+        "Recently updated (2027-01-02)",
+        "MIT license",
+        "2 GitHub stars",
+        "GitHub Actions/CI detected"
+      ],
+      "cons": [
+        "README mentions credentials or API tokens"
+      ],
+      "readme_quality": 100,
+      "has_ci": true,
+      "has_tests": true,
+      "setup_steps_count": 2,
+      "dependency_files": [],
+      "install_commands": [
+        "npx skills add sdt-side/sdt-video-engine --skill sdt-video-engine",
+        "git clone https://github.com/sdt-side/sdt-video-engine.git"
+      ],
+      "risk_flags": [
+        "README mentions credentials or API tokens"
+      ],
+      "why_it_matters": "You saved an article on 2026-12-12 about AI agents; this candidate overlaps with \"Show HN: I left AI agents running for 15 days to build a video codec\" and may turn that reading into a practical workflow improvement.",
+      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2027-01-02/03-sdt-side-sdt-video-engine.md"
+    },
     {
       "id": "igrbible/ruach_studio",
       "name": "igrbible/Ruach_Studio",
@@ -19224,214 +19415,6 @@
       "risk_flags": [],
       "why_it_matters": "You saved an article on 2026-09-23 about AI agents; this candidate overlaps with \"Show HN: Visually orchestrate Claude Code AI agents\" and may turn that reading into a practical workflow improvement.",
       "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-24/03-gerev-ghidra-iterative-re.md"
-    },
-    {
-      "id": "agentclientprotocol/claude-agent-acp",
-      "name": "agentclientprotocol/claude-agent-acp",
-      "url": "https://github.com/agentclientprotocol/claude-agent-acp",
-      "date": "2026-09-23",
-      "source": "GitHub Search API",
-      "category": "github_discovery",
-      "kind": "mcp_server",
-      "compatibility": 92,
-      "momentum": 100,
-      "risk": 27,
-      "integration_effort": 32,
-      "expected_gain": 95,
-      "composite": 88,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Show HN: Agent Chaperone – Screen AI agent tool calls and results with Jev",
-          "date": "2026-09-21",
-          "topic": "AI dev tools",
-          "similarity": 0.332,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-09-21/10-show-hn-agent-chaperone-screen-ai-agent-tool-calls-and-results-with-je.md"
-        },
-        {
-          "title": "pradverma94/ai-support-agent",
-          "date": "2026-09-13",
-          "topic": "AI dev tools",
-          "similarity": 0.305,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-09-13/12-pradverma94-ai-support-agent.md"
-        },
-        {
-          "title": "Show HN: Proliferate- open-source, self-hostable Codex for any coding agent",
-          "date": "2026-08-21",
-          "topic": "AI agents",
-          "similarity": 0.245,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-21/07-show-hn-proliferate-open-source-self-hostable-codex-for-any-coding-age.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-23)",
-        "Apache-2.0 license",
-        "2565 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "No obvious v1 warning, still review upstream code before use"
-      ],
-      "readme_quality": 85,
-      "has_ci": true,
-      "has_tests": false,
-      "setup_steps_count": 1,
-      "dependency_files": [
-        {
-          "name": "package.json",
-          "summary": "deps @agentclientprotocol/sdk, @anthropic-ai/claude-agent-sdk, zod, @anthropic-ai/sdk, @eslint/js, @tsconfig/node22, @types/node, @typescript-eslint/eslint-plugin; scripts build, start, dev, example:simple-client, lint, lint:fix, format, format:check"
-        }
-      ],
-      "install_commands": [
-        "npm install @agentclientprotocol/claude-agent-acp@preview"
-      ],
-      "risk_flags": [],
-      "why_it_matters": "You saved an article on 2026-09-21 about AI dev tools; this candidate overlaps with \"Show HN: Agent Chaperone – Screen AI agent tool calls and results with Jev\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-23/01-agentclientprotocol-claude-agent-acp.md"
-    },
-    {
-      "id": "numtide/llm-agents.nix",
-      "name": "numtide/llm-agents.nix",
-      "url": "https://github.com/numtide/llm-agents.nix",
-      "date": "2026-09-23",
-      "source": "awesome-claude-code",
-      "category": "awesome_lists",
-      "kind": "agent_framework",
-      "compatibility": 80,
-      "momentum": 100,
-      "risk": 30,
-      "integration_effort": 48,
-      "expected_gain": 85,
-      "composite": 80,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Show HN: Visually orchestrate Claude Code AI agents",
-          "date": "2026-09-23",
-          "topic": "AI agents",
-          "similarity": 0.232,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-09-23/08-show-hn-visually-orchestrate-claude-code-ai-agents.md"
-        },
-        {
-          "title": "Show HN: Open tool for testing your AI Agents (No LLM)",
-          "date": "2026-08-28",
-          "topic": "AI agents",
-          "similarity": 0.232,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-28/06-show-hn-open-tool-for-testing-your-ai-agents-no-llm.md"
-        },
-        {
-          "title": "Show HN: Heimdall – Trust-verified knowledge layer for AI coding agents",
-          "date": "2026-08-22",
-          "topic": "AI agents",
-          "similarity": 0.205,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI agents/2026-08-22/08-show-hn-heimdall-trust-verified-knowledge-layer-for-ai-coding-agents.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-23)",
-        "MIT license",
-        "1996 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "README mentions credentials or API tokens",
-        "README mentions telemetry/analytics"
-      ],
-      "readme_quality": 100,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 4,
-      "dependency_files": [
-        {
-          "name": "pyproject.toml",
-          "summary": "python project; deps name, version, description, requires-python, python_version, strict, warn_return_any, warn_unused_configs"
-        }
-      ],
-      "install_commands": [
-        "claude-code"
-      ],
-      "risk_flags": [
-        "README mentions credentials or API tokens",
-        "README mentions telemetry/analytics"
-      ],
-      "why_it_matters": "You saved an article on 2026-09-23 about AI agents; this candidate overlaps with \"Show HN: Visually orchestrate Claude Code AI agents\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-23/02-numtide-llm-agents-nix.md"
-    },
-    {
-      "id": "syngnat/gonavi",
-      "name": "Syngnat/GoNavi",
-      "url": "https://github.com/Syngnat/GoNavi",
-      "date": "2026-09-23",
-      "source": "awesome-mcp",
-      "category": "awesome_lists",
-      "kind": "mcp_server",
-      "compatibility": 67,
-      "momentum": 100,
-      "risk": 38,
-      "integration_effort": 60,
-      "expected_gain": 95,
-      "composite": 76,
-      "replacement_target": null,
-      "related_articles": [
-        {
-          "title": "Show HN: DataZen – a local-first client for cross-database workflows",
-          "date": "2026-08-29",
-          "topic": "AI dev tools",
-          "similarity": 0.283,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-08-29/10-show-hn-datazen-a-local-first-client-for-cross-database-workflows.md"
-        },
-        {
-          "title": "Show HN: MCP Tool Definition Quality Score (TDQS) Spec",
-          "date": "2026-09-03",
-          "topic": "AI dev tools",
-          "similarity": 0.239,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/AI dev tools/2026-09-03/10-show-hn-mcp-tool-definition-quality-score-tdqs-spec.md"
-        },
-        {
-          "title": "how to setup llama.cpp and blender to make lovely 3d stuff together",
-          "date": "2026-08-28",
-          "topic": "Local LLMs",
-          "similarity": 0.236,
-          "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/feed/Local LLMs/2026-08-28/16-how-to-setup-llama-cpp-and-blender-to-make-lovely-3d-stuff-together.md"
-        }
-      ],
-      "pros": [
-        "Recently updated (2026-09-23)",
-        "Apache-2.0 license",
-        "1905 GitHub stars",
-        "GitHub Actions/CI detected"
-      ],
-      "cons": [
-        "Integration may take more than a quick install",
-        "README mentions credentials or API tokens",
-        "README mentions telemetry/analytics",
-        "May require elevated privileges"
-      ],
-      "readme_quality": 100,
-      "has_ci": true,
-      "has_tests": true,
-      "setup_steps_count": 3,
-      "dependency_files": [
-        {
-          "name": "go.mod",
-          "summary": "module GoNavi-Wails"
-        }
-      ],
-      "install_commands": [
-        "go install github.com/wailsapp/wails/v2/cmd/wails@v2.15.0",
-        "git clone https://github.com/Syngnat/GoNavi.git",
-        "docker compose --env-file docker.cli.env -f docker-compose.cli.yml run --rm gonavi-cli list-connections",
-        "go build .",
-        "docker compose --env-file docker.web-server.env -f docker-compose.web-server.yml up -d",
-        "docker compose --env-file docker.web-server.env -f docker-compose.web-server.yml up -d --force-recreate"
-      ],
-      "risk_flags": [
-        "README mentions credentials or API tokens",
-        "README mentions telemetry/analytics",
-        "May require elevated privileges"
-      ],
-      "why_it_matters": "You saved an article on 2026-08-29 about AI dev tools; this candidate overlaps with \"Show HN: DataZen – a local-first client for cross-database workflows\" and may turn that reading into a practical workflow improvement.",
-      "file": "/home/runner/work/UI_Repo/UI_Repo/knowledge/edge/candidates/2026-09-23/03-syngnat-gonavi.md"
     }
   ]
 }
